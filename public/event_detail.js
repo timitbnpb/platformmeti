@@ -126,7 +126,8 @@ async function muatTiket() {
   if (!d.terdaftar) return lupakan();
   if (!el.isConnected) return;
   el.innerHTML = tiketHtml(d);
-  qrSvg(d.kode).then((svg) => {
+  // QR berisi alamat halaman acara ini supaya kamera bawaan HP panitia membukanya (lihat dariPindaian). Lewat fragmen: kode tiket tidak ikut ke log server.
+  qrSvg(`${location.origin}/event/${encodeURIComponent(slug)}#kode=${encodeURIComponent(d.kode)}`).then((svg) => {
     const q = document.getElementById("evTkQr");
     if (q) q.innerHTML = svg;
     dompet().then((m) => m.simpanTiket({ slug, judul: B.judulTampil, tanggal: B.tanggal, akhir: B.akhir || B.tanggal, lokasi: lokasiTeks(B), nama: API.akun.nama, jumlah: d.jumlah, kode: d.kode, svg, disimpan: new Date().toISOString() }))
@@ -228,7 +229,7 @@ async function gambar() {
   isi.innerHTML = `<div class="ev-detail-kisi"><div class="ev-utama"><figure class="ev-besar">${posterHtml(B, "ev-poster-besar")}${B.poster ? `<figcaption class="jm-bantu">${esc(t("ev.poster.hak", { hak: B.poster.hak }))}${urlAman(B.poster.url_sumber) ? ` <a href="${esc(B.poster.url_sumber)}" target="_blank" rel="noopener noreferrer">${esc(t("ev.poster.sumber"))}</a>` : ""}</figcaption>` : ""}</figure><div id="evBagian">${hantuHtml(3)}</div></div>${panelHtml()}</div>`;
   document.querySelector(".ev-rsvp").outerHTML = rsvpHtml() || '<div class="ev-rsvp"></div>';
   document.querySelector(".ev-rsvp").insertAdjacentHTML("afterend", '<div id="evAcara"></div><div id="evTiket" aria-live="polite"></div>'); nanti(muatTiket); nanti(muatAcm);
-  if (B.usul && B.milik) { document.getElementById("evTiket").insertAdjacentHTML("afterend", '<div id="evKelola"></div>'); import("/event_pembuat.js").then((m) => m.pasangPembuat(document.getElementById("evKelola"), slug, API)).catch(() => {}); }
+  if (B.usul && B.milik) { document.getElementById("evTiket").insertAdjacentHTML("afterend", '<div id="evKelola"></div>'); import("/event_pembuat.js").then((m) => m.pasangPembuat(document.getElementById("evKelola"), slug, API, PINDAI)).catch(() => {}); }
   tik(); clearInterval(WAKTU); WAKTU = setInterval(tik, 1000);
   qrSvg(urlMutlak(B)).then((s) => { const q = document.getElementById("evQr"); if (q) q.innerHTML = s; }, () => {});
   for (const [id, daftar] of [["evPen", B.daftarPen], ["evMit", B.daftarMitra]]) {
@@ -241,8 +242,19 @@ async function gambar() {
   if (aturAcara()) import("/kiriman.js").then((m) => m.pasangStan(document.getElementById("evStan"), { id: slug })).catch(() => {});
 }
 
+/* Dibuka dari QR tiket: admin ke dialog hadir di /admin, pembuat acara ke kotak kodenya di halaman ini. Fragmen dibuang sekali dibaca. */
+let PINDAI = "";
+function dariPindaian(peran) {
+  const kode = new URLSearchParams(location.hash.slice(1)).get("kode");
+  if (!kode) return false;
+  if (peran === "admin" || peran === "super") { location.replace(`/admin?tab=event#hadir=${encodeURIComponent(slug)}&kode=${encodeURIComponent(kode)}`); return true; }
+  history.replaceState(null, "", location.pathname + location.search);
+  PINDAI = kode; return false;
+}
+
 async function main() {
   const saya = await mulaiHalaman();
+  if (dariPindaian(saya?.peran)) return;
   const isi = document.getElementById("isi");
   isi.innerHTML = hantuHtml(6);
   pasangSalin(); pasangPemutar();

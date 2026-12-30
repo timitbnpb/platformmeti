@@ -102,7 +102,7 @@ export {
   JENIS_DAFTAR, KUNCI_ATUR_DAFTAR, pengaturanDaftarBaca, pengaturanDaftarAdmin, pengaturanDaftarSimpan,
   pendaftaranBaru, pendaftaranFotoSet, pendaftaranLacak, pendaftaranBuktiTambah, pendaftaranDaftar, pendaftaranRincian,
   pendaftaranFotoKunci, pendaftaranBuktiKunci, pendaftaranPutus, pendaftaranBuktiPutus, onlineBuat, onlineBaca,
-  onlineSelesai
+  onlineSelesai, buktiBayanganAntre,
 } from "./hak/pendaftaran.js";
 export {
   sosmedDaftar, sosmedSimpan, sosmedLinkedin

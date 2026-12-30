@@ -3,6 +3,7 @@ import { tekanAngka, K_ANON_STAT } from "../anon.js";
 import { gerbangMasuk, hitungSatu, tanpaTabel } from "./inti.js";
 import { kueriGabung, SUARA_BELUM } from "./kabar.js";
 import { konsTenggatDaftar } from "./konsultasi.js";
+import { STATUS_EF } from "./kta.js";
 import { wibTgl } from "./statistik.js";
 
 /* ========================= Gelombang 5, fitur 91: beranda per peran (tanpa tabel baru) ========================= */
@@ -39,7 +40,7 @@ export async function berandaSaya(env, akun, kini_ = Date.now()) {
   const hari = wibTgl(kini_), h14 = wibTgl(kini_ + 14 * 86400e3);
   const prov = peran === "wilayah" ? akun.cakupan_prov ?? null : null;
   const [kta, tenggat, masuk, org, antrean, aktif, menunggu] = await Promise.all([
-    tanpaTabel(async () => (await env.DB.prepare("SELECT jenis, status, berlaku_sampai FROM kta WHERE akun_id = ? ORDER BY id DESC LIMIT 1").bind(akun.id).first()) ?? null, true),
+    tanpaTabel(async () => (await env.DB.prepare(`SELECT jenis, nomor_kta, ${STATUS_EF} AS status, berlaku_sampai FROM kta WHERE akun_id = ? ORDER BY id DESC LIMIT 1`).bind(akun.id).first()) ?? null, true),
     konsTenggatDaftar(env, akun, { dari: hari, sampai: h14 }, kini_).then((r) => r ?? []),
     tanpaTabel(() => hn(env, "SELECT COUNT(*) AS n FROM perkenalan WHERE target_akun = ? AND status = 'menunggu_target'", akun.id), true).then((n) => n ?? 0),
     tanpaTabel(async () => (await env.DB.prepare("SELECT organisasi_id, peran_org, status FROM org_anggota WHERE akun_id = ? AND status IN ('aktif','tertahan') ORDER BY organisasi_id LIMIT 10").bind(akun.id).all()).results, true).then((r) => r ?? []),

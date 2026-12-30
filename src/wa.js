@@ -2,6 +2,7 @@
 // Mesin perintah (jawabPerintah) MURNI: data masuk, teks keluar; diuji tanpa WhatsApp. Kalimat bebas ke Tanya data.
 import * as hak from "./hak.js";
 import { bacaBody, Galat, ipHash, json, PRIVAT, samaTetap } from "./util.js";
+import { bacaGabung } from "./isian_saji.js";
 import { muatData, tanya } from "./tanya.js";
 import { alatNasional, alatProyek, alatProvinsi, alatRegulasi, cariProvinsi, rata, TAK_PAHAM } from "./tanya_alat.js";
 import { adaLonceng, kelasTenggat } from "../public/inti/tenggat.js";
@@ -85,9 +86,7 @@ export function teksTanya(d, dasar = "") {
 
 const BERKAS_WA = { kalender: "kalender", berita: "berita", konsultasi: "konsultasi" };
 async function muatWa(env) {
-  const tambah = await Promise.all(Object.entries(BERKAS_WA).map(async ([k, f]) => {
-    try { const r = await env.ASSETS.fetch(new Request(`https://aset.internal/data/${f}.json`)); return [k, r.ok ? (await r.json()).baris || [] : []]; } catch { return [k, []]; }
-  }));
+  const tambah = await Promise.all(Object.entries(BERKAS_WA).map(async ([k, f]) => [k, (await bacaGabung(env, "https://aset.internal", f))?.baris || []]));
   return { ...(await muatData(env)), ...Object.fromEntries(tambah) };
 }
 

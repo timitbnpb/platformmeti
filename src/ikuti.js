@@ -2,6 +2,7 @@
 // D1 hanya lewat hak.js. Surel belum ada: ringkasanMingguan(env, akun) disiapkan agar cron surel kelak memanggil fungsi yang sama.
 import * as hak from "./hak.js";
 import { namaProvinsi } from "./meti_wilayah.js";
+import { bacaGabung } from "./isian_saji.js";
 import { bacaPotret, bacaBody, gagal, json, perlu, PRIVAT } from "./util.js";
 
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
@@ -14,7 +15,7 @@ const sahJenisRef = (jenis, ref) => hak.JENIS_IKUTI.includes(jenis) && typeof re
 // Data potret statis lewat ASSETS (sama dengan profil.js); gagal baca = daftar kosong, ringkasan tetap jalan dari D1.
 // ponytail: berita.json (~200 KB) di-parse per panggilan ringkasan; cache isolate bila CPU menjadi masalah.
 async function muatBaris(env, nama) {
-  return (await bacaPotret(env, "https://aset.internal", nama))?.baris || [];
+  return (await bacaGabung(env, "https://aset.internal", nama))?.baris || [];
 }
 
 /** Perubahan 7 hari terakhir pada entitas yang diikuti. Item: { tipe: portal|koreksi|berita|regulasi, jenis, ref, waktu(detik), judul?, url?, kolom?, jenis_ajuan? }. null = fitur belum aktif. */

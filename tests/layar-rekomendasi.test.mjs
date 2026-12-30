@@ -6,7 +6,7 @@ import { buatEnv, minta } from "./_bantu.mjs";
 import worker from "../src/worker.js";
 import { sha, acak } from "../src/util.js";
 import { norm, jerami, cari, sorot } from "../public/inti/cari_rumus.js";
-import { ringkasAnggota, urutanSeksi } from "../public/saya_cocok.js";
+import { ringkasAnggota } from "../public/saya_cocok.js";
 import { susunDraf, simpanDraf, bacaDraf, hapusDraf, kirimFoto } from "../public/inti/daftar_draf.js";
 
 const baca = (f) => readFileSync(new URL("../" + f, import.meta.url), "utf8");
@@ -97,10 +97,4 @@ test("45: draf menyimpan isian dan langkah; tanpa berkas, sandi, persetujuan, at
   data.set("jm-daftar-draf", "rusak{");
   assert.equal(bacaDraf(toko), null);
   assert.equal(bacaDraf(null), null);
-});
-
-test("46: akun yang belum mengikuti apa pun melihat saran paling atas; selainnya urutan lama", () => {
-  assert.deepEqual(urutanSeksi(true).slice(0, 2), ["saran", "baru"]);
-  assert.deepEqual(urutanSeksi(false), ["anggota", "baru", "ikuti", "untuk", "cocok", "koreksi", "surel", "saran"]);
-  assert.deepEqual([...urutanSeksi(true)].sort(), [...urutanSeksi(false)].sort());
 });

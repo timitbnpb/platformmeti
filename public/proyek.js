@@ -27,6 +27,7 @@ import { statusProyek } from "/inti/status_proyek.js";
 import "/inti/tip_grafik.js";
 import { aktif, barisRinci, terbarukan } from "/inti/agregat_proyek.js";
 import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
+import { pasangBasi } from "/inti/umur.js";
 
 const $ = (id) => document.getElementById(id);
 const TAHUN = new Date().getFullYear();
@@ -59,6 +60,7 @@ let DATA, PROG;
 try {
   const [p, g, tp] = await Promise.all([ambil("/data/proyek.json"), ambil("/data/program.json"), ambil("/data/proyek_terpadu.json")]);
   DATA = { dibangun_pada: tp.dibangun_pada, baris: barisRinci(tp, p) }; PROG = g;
+  pasangBasi(isi, p.dibangun_pada, (n) => t("umur.basi", { tanggal: tanggal(p.dibangun_pada), n: angka(n) }), 45); // umur sumbernya, bukan tanggal gabungannya dibangun
 } catch (e) {
   isi.innerHTML = `<div class="jm-kartu">${galatHtml("jaringan")}</div>`;
   isi.querySelector("[data-aksi=ulang]").addEventListener("click", () => location.reload());

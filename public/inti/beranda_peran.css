@@ -1,7 +1,7 @@
 /* Modul beranda per peran (G45-1303). Hanya token tema. */
 .bp-bagian{padding:8px 0 0}
 .bp-bagian[hidden]{display:none}
-.bp-kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.bp-kisi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
 .bp-kartu{display:grid;grid-template-rows:auto 1fr auto;gap:10px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
 @media (min-width:700px){.bp-lebar{grid-column:span 2}}
 .bp-kh{display:flex;align-items:center;gap:10px;min-width:0}

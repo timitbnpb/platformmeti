@@ -5,11 +5,14 @@ import { t, ada, tanggal, tanggalDariUnix, jam } from "/i18n.js";
 import { esc, api, nanti, hantuHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
 import { kepalaTab, ubinKepala, keadaan, aman, semuaHalaman } from "/admin_umum.js";
 import { pasangTabel } from "/admin_tabel.js";
-import { SPEK, KELOMPOK, periksaIsian, tautanSah } from "/inti/isian/spek.js";
+import { SPEK, KELOMPOK, periksaIsian, tautanSah, cariJenis, jenisTerakhir, catatJenis } from "/inti/isian/spek.js";
+import { pasangDraf } from "/inti/borang.js";
+import { cariHtml } from "/inti/komponen.js";
+import { uraiTempelan } from "/inti/tempel_tabel.js";
 import * as borang from "/inti/isian/borang_isian.js";
-import { uraiCsv, templatCsv, periksaKepala, barisIsian, MAKS_BARIS } from "/admin_isian_csv.js";
+import { templatCsv, periksaKepala, samakanKepala, barisIsian, MAKS_BARIS } from "/admin_isian_csv.js";
 
-const { labelJenis, labelMedan, nilaiTeks, nilaiSekarang, kirimIsian, galatKirimTeks, galatIsianTeks, pasangBorangIsian } = borang;
+const { labelJenis, labelMedan, labelOpsi, nilaiTeks, nilaiSekarang, kirimIsian, galatKirimTeks, galatIsianTeks, pasangBorangIsian } = borang;
 const STATUS = ["menunggu", "terbit", "ditolak", "ditarik"], BUKTI = ["klaim", "media", "kajian", "resmi"]; // sama dengan ISIAN_STATUS dan ISIAN_BUKTI di src/hak/isian.js
 const PIL = { menunggu: "jm-pil-warn", terbit: "jm-pil-ok", ditolak: "jm-pil-bad", ditarik: "jm-pil-bad" };
 const MAKS_CSV = 1024 * 1024; // batas badan POST /api/isian/massal
@@ -57,26 +60,35 @@ export function bukaBorangIsian(o) {
     <div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama">${ikon("centang", 16)}<span>${esc(t("ais.borang.kirim"))}</span></button><button type="button" class="jm-tbl" data-tutup>${esc(t("jm.batal"))}</button></div></form>`;
   const b = pasangBorangIsian(d.querySelector("[data-isi]"), kode, { cara, nilai }), st = d.querySelector(".bo-status"), tbl = d.querySelector("[type=submit]");
   d.querySelector("[name=_sumber_url]").value = sumber_url; d.querySelector("[name=_catatan]").value = catatan;
-  d.addEventListener("click", (e) => { if (e.target.closest("[data-tutup]")) d.close(); });
+  let draf;
+  d.addEventListener("click", (e) => { if (e.target.closest("[data-tutup]")) { draf.buang(); d.close(); } });
   d.addEventListener("close", () => d.remove());
   d.addEventListener("submit", async (e) => {
     e.preventDefault();
     const v = b.baca();
     if (!v) { st.innerHTML = b.umum().length ? pesanHtml("galat", b.umum()[0]) : ""; return; }
     tbl.disabled = true; tbl.setAttribute("aria-busy", "true"); st.innerHTML = "";
-    try { await kirim(v); d.close(); }
+    try { await kirim(v); draf.buang(); d.close(); }
     catch (g) { const lain = g.rinci?.length ? b.tandai(g.rinci) : []; st.innerHTML = pesanHtml("galat", lain[0] || galatKirimTeks(g)); }
     finally { tbl.disabled = false; tbl.removeAttribute("aria-busy"); }
   });
   document.body.append(d); d.showModal();
+  draf = pasangDraf(d, `isian:${kode}:${cara}:${o.sasaran ?? ""}`);
+  if (draf.pulih) st.innerHTML = pesanHtml("info", t("bo.draf_pulih"));
   return d;
 }
 
 export function panelIsian(panel) {
   const S = { baris: [], ctl: null, pilih: null, csv: null };
   let tabel = null, tabelCsv = null;
-  const jenisHtml = () => KELOMPOK.map((k) => `<optgroup label="${esc(t("is.k." + k.kode))}">${[...SPEK.values()].filter((s) => s.kelompok === k.kode).map((s) => `<option value="${esc(s.kode)}">${esc(labelJenis(s.kode))}</option>`).join("")}</optgroup>`).join("");
+  const opsiJenisHtml = (kode) => `<option value="${esc(kode)}">${esc(labelJenis(kode))}</option>`;
+  const grupHtml = (judul, kode) => (kode.length ? `<optgroup label="${esc(judul)}">${kode.map((k) => opsiJenisHtml(k)).join("")}</optgroup>` : "");
+  const jenisHtml = (q = "") => {
+    const cocok = cariJenis(q, labelJenis);
+    return (q ? "" : grupHtml(t("isd.terakhir"), jenisTerakhir(localStorage))) + KELOMPOK.map((k) => grupHtml(t("is.k." + k.kode), cocok.filter((x) => SPEK.get(x).kelompok === k.kode))).join("");
+  };
   panel.innerHTML = `${kepalaTab("tabel", "ais.ey", "ais.j", "ais.d")}
+    ${cariHtml({ id: "aiCari", label: t("isd.cari_jenis") })}
     <div class="jm-medan"><label for="aiJenis">${esc(t("ais.jenis"))}</label><select class="jm-pilih" data-ikon="daftar" id="aiJenis" aria-describedby="aiJenisB">${jenisHtml()}</select><p class="jm-bantu" id="aiJenisB">${esc(t("ais.jenis.d"))}</p></div>
     <div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-aksi="isi">${ikon("tambah", 16)}${esc(t("ais.isi_langsung"))}</button><button type="button" class="jm-tbl" data-aksi="csv">${ikon("unggah", 16)}${esc(t("ais.csv.buka"))}</button>
       <dialog class="jm-dlg bo-dlg" id="aiTinjau" aria-labelledby="aiTinjauJ"></dialog><dialog class="jm-dlg bo-dlg" id="aiCsv" aria-labelledby="aiCsvJ"></dialog></div>
@@ -84,13 +96,18 @@ export function panelIsian(panel) {
   const $ = (i) => panel.querySelector("#" + i), dlg = $("aiTinjau"), dlgCsv = $("aiCsv");
   const kabar = (jenis, teks) => { $("aiPesan").innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
   const jenisKini = () => $("aiJenis").value;
+  $("aiCari").addEventListener("input", (e) => {
+    const s = $("aiJenis"), lama = s.value, q = e.target.value.trim();
+    s.innerHTML = jenisHtml(cariJenis(q, labelJenis).length ? q : ""); // tanpa hasil: daftar penuh, bukan daftar kosong
+    s.value = [...s.options].some((o) => o.value === lama) ? lama : s.options[0].value;
+  });
 
   panel.addEventListener("click", (e) => {
     const b = e.target.closest("button[data-aksi]"), a = b?.dataset.aksi;
     if (!a) return;
     if (a === "ulang") muat();
-    else if (a === "isi") isiLangsung();
-    else if (a === "csv") bukaCsv();
+    else if (a === "isi") { catatJenis(localStorage, jenisKini()); isiLangsung(); }
+    else if (a === "csv") { catatJenis(localStorage, jenisKini()); bukaCsv(); }
     else if (a === "tinjau") tinjau(S.baris.find((r) => String(r.id) === b.dataset.id));
     else if (a === "tutup") b.closest("dialog").close();
     else if (a === "templat") unduhTemplat();
@@ -98,7 +115,14 @@ export function panelIsian(panel) {
     else if (a === "sunting") sunting();
     else if (["terbit", "tolak", "tarik"].includes(a)) putus(a);
   });
+  let tunda = 0;
   dlgCsv.addEventListener("change", (e) => { if (e.target.id === "aiCsvBerkas") bacaCsv(e.target.files[0]); });
+  dlgCsv.addEventListener("input", (e) => {
+    if (e.target.id !== "aiCsvTempel") return;
+    clearTimeout(tunda);
+    dlgCsv.querySelector('[data-aksi="kirim-csv"]').disabled = true; // baris lama tidak boleh terkirim selagi teksnya berubah
+    tunda = setTimeout(() => { $("aiCsvBerkas").value = ""; olahCsv(e.target.value); }, 400);
+  });
   muat();
 
   /* ---------------- antrean dan riwayat ---------------- */
@@ -217,6 +241,7 @@ export function panelIsian(panel) {
       <details><summary>${esc(t("ais.csv.kolom"))}</summary><div class="jm-gulir" tabindex="0" role="region" aria-label="${esc(t("ais.csv.kolom"))}"><table class="jm-tabel" data-urut="tidak"><thead><tr>${["ais.csv.k.kolom", "ais.b.medan", "ais.csv.k.jenis", "ais.csv.k.pilihan"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead>
         <tbody>${spek.medan.filter((m) => m.jenis !== "gambar").map((m) => `<tr><th scope="row"><code>${esc(m.nama)}</code></th>${selHtml(t("ais.b.medan"), labelMedan(m.nama) + (m.wajib ? ` (${t("ais.csv.wajib")})` : ""))}${selHtml(t("ais.csv.k.jenis"), t("ais.csv.t." + m.jenis))}${selHtml(t("ais.csv.k.pilihan"), opsi(m))}</tr>`).join("")}</tbody></table></div></details>
       <div class="jm-medan"><label for="aiCsvBerkas">${esc(t("ais.csv.berkas"))}</label><input class="jm-isian" type="file" id="aiCsvBerkas" accept=".csv,text/csv" aria-describedby="aiCsvB"><p class="jm-bantu" id="aiCsvB">${esc(t("ais.csv.berkas.d"))}</p></div>
+      <div class="jm-medan"><label for="aiCsvTempel">${esc(t("ais.csv.tempel"))}</label><textarea class="jm-isian" id="aiCsvTempel" rows="5" spellcheck="false" aria-describedby="aiCsvTB"></textarea><p class="jm-bantu" id="aiCsvTB">${esc(t("ais.csv.tempel.d"))}</p></div>
       <div id="aiCsvP" aria-live="polite"></div><div id="aiCsvHasil"></div>
       <label class="jm-cek bo-cek"><input type="checkbox" id="aiCsvTerbit"><span>${esc(t("ais.csv.terbit"))}</span></label>
       <div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-aksi="kirim-csv" disabled>${ikon("unggah", 16)}<span>${esc(t("ais.csv.kirim"))}</span></button><button type="button" class="jm-tbl" data-aksi="tutup">${esc(t("jm.tutup"))}</button></div></div>`;
@@ -230,21 +255,27 @@ export function panelIsian(panel) {
   }
   const pesanCsv = (jenis, teks) => { $("aiCsvP").innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
   async function bacaCsv(f) {
+    const tempel = $("aiCsvTempel");
+    if (f) tempel.value = "";
+    if (f && f.size > MAKS_CSV) { olahCsv(""); return pesanCsv("galat", t("ais.csv.besar")); }
+    olahCsv(f ? await f.text().catch(() => "\n") : "");
+  }
+  /* berkas CSV dan tempelan dari Excel/Sheets lewat jalur yang sama */
+  function olahCsv(teks) {
     const tbl = dlgCsv.querySelector('[data-aksi="kirim-csv"]'), spek = spekCsv();
     S.csv.baris = []; tbl.disabled = true; tabelCsv = null; $("aiCsvHasil").replaceChildren(); pesanCsv("ok", "");
-    if (!f) return;
-    if (f.size > MAKS_CSV) return pesanCsv("galat", t("ais.csv.besar"));
+    if (!teks) return;
+    if (teks.length > MAKS_CSV) return pesanCsv("galat", t("ais.csv.besar"));
     $("aiCsvHasil").innerHTML = hantuHtml(3);
-    let baris;
-    try { baris = uraiCsv(await f.text()); } catch (e) { baris = []; }
     nanti(() => {
       $("aiCsvHasil").replaceChildren();
-      const [kepala, ...isi] = baris, salahKepala = kepala ? periksaKepala(spek, kepala) : [];
+      const [mentah, ...isi] = uraiTempelan(teks), labelKolom = (n) => (n[0] === "_" ? t(LUAR[n.slice(1)]) : labelMedan(n));
+      const kepala = mentah && samakanKepala(spek, mentah, labelKolom), salahKepala = kepala ? periksaKepala(spek, kepala) : [];
       if (!isi.length) return pesanCsv("galat", t("ais.csv.kosong"));
       if (salahKepala.length) return pesanCsv("galat", t("ais.csv.kepala", { daftar: salahKepala.map((g) => `${g.medan} (${galatTeksIsian(g.kode)})`).join(", ") }));
       if (isi.length > MAKS_BARIS) return pesanCsv("galat", t("ais.csv.banyak", { n: isi.length, maks: MAKS_BARIS }));
       S.csv.baris = isi.map((sel, i) => {
-        const usul = barisIsian(spek, kepala, sel), galat = [...periksaIsian(S.csv.kode, usul.isi, usul.cara).galat];
+        const usul = barisIsian(spek, kepala, sel, labelOpsi), galat = [...periksaIsian(S.csv.kode, usul.isi, usul.cara).galat];
         if (!tautanSah(usul.sumber_url)) galat.push({ medan: "_sumber_url", kode: usul.sumber_url ? "tautan" : "wajib" });
         return { id: i + 1, usul, galat };
       });

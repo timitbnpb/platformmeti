@@ -1,5 +1,5 @@
 /* "Terakhir dilihat" (butir 93): riwayat halaman profil yang dibuka di perangkat ini. Hanya localStorage, tidak pernah dikirim ke server,
-   bisa dihapus dari menu akun. Bagian atas murni (diuji tests/terakhir.test.mjs); pembungkus penyimpanan di bawah menelan galat mode privat. */
+   tampil dan bisa dihapus di panel cari (inti/cari_riwayat.js). Bagian atas murni (diuji tests/g3b-murni.test.mjs); pembungkus penyimpanan di bawah menelan galat mode privat. */
 export const KUNCI_LIHAT = "jm.lihat.terakhir", MAKS_LIHAT = 8;
 const PROFIL = /^\/(o|p|wilayah|meti-wilayah|teknologi|program|topik|event|orang|anggota)\/[^/]+\/?$/;
 

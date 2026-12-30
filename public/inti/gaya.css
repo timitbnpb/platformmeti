@@ -69,11 +69,11 @@ main:has(.jm-hantu){min-height:100vh}
 .jm-kaki-alamat a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 
 /* keadaan komponen (DS §6.0) */
-.jm-hantu{display:grid;gap:10px}
+.jm-hantu{display:grid;gap:10px;grid-column:1/-1}
 .jm-hantu i{display:block;height:44px;border-radius:var(--r-sm);background:var(--surface);animation:jm-denyut 1.4s ease-in-out infinite}
 @keyframes jm-denyut{50%{opacity:.5}}
 .jm-kosong,.jm-galat{display:grid;justify-items:center;gap:10px;padding:28px 12px;text-align:center;color:var(--ink2)}
-.jm-kosong .jm-ik{width:32px;height:32px;color:var(--accent)}
+.jm-kosong .jm-ik:not(.jm-tbl *){width:32px;height:32px;color:var(--accent)}
 .jm-galat{color:var(--bad)}
 .jm-galat .jm-ik{width:32px;height:32px}
 .jm-galat p{color:var(--ink)}

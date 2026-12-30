@@ -10,6 +10,7 @@ const RE_ID = /^\d{1,12}$/, RE_TOKEN = /^[0-9a-f]{64}$/, RE_TANGGAL = /^\d{4}-\d
 const JENIS = ["individu", "utama", "perusahaan", "organisasi", "koperasi", "baru-registrasi"];
 const STATUS = ["aktif", "pasif", "nonaktif", "tidak-ditemukan", "wafat"];
 const TANDA = ["ganda", "bukan-orang", "hapus"];
+const PERAN_BANYAK = ["anggota", "pengurus"]; // admin, super, kurator, dan wilayah tidak pernah diberikan lewat jalur massal
 const MAKS_BARIS = 5000, MAKS_MASSAL = 50, BERLAKU_AKTIVASI = 72 * 3600, BERLAKU_CALON = 14 * 86400;
 const SALAH = () => new Galat("masukan_salah", 422);
 
@@ -223,7 +224,7 @@ export function pesanWa(telepon, pesan) {
   const n = nomorWa(telepon);
   return { pesan_wa: pesan, url_wa: n ? `https://wa.me/${n}?text=${encodeURIComponent(pesan)}` : null };
 }
-const pesanAkun = (nama, tautan) => `Halo ${nama}, akun anggota METI Anda sudah dibuat. Buat sandi Anda lewat tautan ini dalam 72 jam: ${tautan}`;
+const pesanAkun = (nama, tautan, jenis = "anggota ") => `Halo ${nama}, akun ${jenis}METI Anda sudah dibuat. Buat sandi Anda lewat tautan ini dalam 72 jam: ${tautan}`;
 async function batasMassal(env, akun, biaya = "am", maks = 10) {
   if ((await hak.catatLaju(env, `koreksi:${biaya}${akun.id}`, 3600)) > maks) throw new Galat("laju_terlampaui");
 }
@@ -250,6 +251,29 @@ async function akunMassal(req, env, ctx, p) {
     const { id: akunId } = await hak.tulis(env, akun, "akun", "tambah", { surel: s.surel.toLowerCase(), nama, peran: "anggota" }, null, { aktivasi_hash: t.hash, aktivasi_sampai: t.sampai, ipHash: ip });
     await hak.massalTaut(env, akun, id, akunId, true);
     hasil.push({ anggota_id: id, nama, status: "dibuat", akun_id: akunId, tautan: t.tautan, berlaku_sampai: t.sampai, ...pesanWa(s.telepon, pesanAkun(nama, t.tautan)) });
+  }
+  return json({ hasil }, 201, PRIVAT);
+}
+
+// Akun dari tempelan spreadsheet: { peran: "anggota" | "pengurus", butir: [{ nama, surel }] }. Peran hanya dari daftar tetap; peran per baris diabaikan.
+async function akunTempel(req, env, ctx, p) {
+  const akun = await pengelola(env, p);
+  const b = await bacaBody(req, 16384);
+  const butir = Array.isArray(b.butir) ? b.butir : [];
+  if (!PERAN_BANYAK.includes(b.peran) || !butir.length || butir.length > MAKS_MASSAL) throw SALAH();
+  await batasMassal(env, akun);
+  const ip = await ipHash(env, req).catch(() => null), hasil = [], surelJadi = new Set();
+  for (const x of butir) {
+    const nama = teks(x?.nama, 120), surel = String(x?.surel ?? "").trim().toLowerCase();
+    const sah = surel.length <= 120 && RE_EMAIL.test(surel);
+    const lewat = !nama ? "tanpa_nama" : !sah ? "tanpa_surel" : surelJadi.has(surel) ? "surel_ganda" : null;
+    if (lewat) { hasil.push({ nama: nama ?? surel, status: lewat }); continue; }
+    surelJadi.add(surel);
+    const t = await tautanAktivasi(req);
+    let id;
+    try { ({ id } = await hak.tulis(env, akun, "akun", "tambah", { surel, nama, peran: b.peran }, null, { aktivasi_hash: t.hash, aktivasi_sampai: t.sampai, ipHash: ip })); }
+    catch (e) { if (e?.kode !== "konflik") throw e; hasil.push({ nama, status: "sudah_punya_akun" }); continue; }
+    hasil.push({ nama, status: "dibuat", akun_id: id, tautan: t.tautan, berlaku_sampai: t.sampai, pesan_wa: pesanAkun(nama, t.tautan, ""), url_wa: null });
   }
   return json({ hasil }, 201, PRIVAT);
 }
@@ -357,6 +381,7 @@ export const rute = {
 
   "GET /api/admin/akun-massal": async (req, env, ctx, p) => json({ baris: await hak.massalDaftar(env, perlu(p, ADM)) }, 200, PRIVAT),
   "POST /api/admin/akun-massal": akunMassal,
+  "POST /api/admin/akun-massal/pengurus": akunTempel,
   "POST /api/admin/akun-massal/:id/ulang": kirimUlang,
   "POST /api/admin/akun-massal/:id/dikirim": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM);

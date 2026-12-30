@@ -195,6 +195,15 @@ export const rute = {
   // Beranda admin: semua hitungan antrean dalam satu panggilan (COUNT terindeks).
   "GET /api/admin/ringkas": async (req, env, ctx, p) => { const akun = perlu(p, ADM), u = new URL(req.url).searchParams; return json(await hak.ringkasAdmin(env, akun, Date.now(), { dari: u.get("dari") ?? undefined, sampai: u.get("sampai") ?? undefined }), 200, PRIVAT); },
 
+  // Kartu Persiapan di Hari ini: ya atau tidak per langkah hari pertama, tanpa satu pun data pribadi. Tabel belum ada = belum beres.
+  // ponytail: tiga daftar dibaca utuh hanya untuk tahu ada isinya; ganti dengan COUNT di hak bila basisnya besar.
+  "GET /api/admin/persiapan": async (req, env, ctx, p) => {
+    const akun = perlu(p, ADM);
+    const [atur, anggota, pengurus, undangan, kta, tagihan] = await Promise.all([hak.pengaturanDaftarBaca(env), hak.basisAda(env),
+      hak.akunDaftarAdmin(env, akun, { peran: "pengurus" }), hak.massalDaftar(env, akun), hak.ktaDaftar(env, akun), hak.tagihanDaftar(env, akun)]);
+    return json({ rekening: !!atur.rekening_nomor, anggota, akun: !!pengurus.akun?.length, kirim: !!undangan?.some((u) => u.status !== "belum dikirim"), kta: !!kta?.length, tagihan: !!tagihan?.baris?.length }, 200, PRIVAT);
+  },
+
   // Kotak masuk kurasi terpadu (0034): butir D1 yang menunggu + penugasan. Butir statis dibaca klien dari JSON publik.
   "GET /api/admin/kotak": async (req, env, ctx, p) => json(await (new URL(req.url).searchParams.get("hitung") === "1" ? hak.kotakHitung : hak.kotakAdmin)(env, perlu(p, ADM)), 200, PRIVAT),
   "PUT /api/admin/kotak/tugas": async (req, env, ctx, p) => {

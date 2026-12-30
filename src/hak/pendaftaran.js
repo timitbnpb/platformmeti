@@ -12,6 +12,13 @@ const KOLOM_LIST_DAFTAR = "id, jenis, status, nama, organisasi, kota, prov, baya
 const SETUJU_WILAYAH = "pendaftaran setuju, tautan dari pusat";
 export const PERLU_TAUTAN = `(status = 'disetujui' AND EXISTS (SELECT 1 FROM akun a JOIN jejak s ON s.tabel = 'pendaftaran' AND s.baris_id = CAST(pendaftaran.id AS TEXT) AND json_extract(s.ke, '$.ringkas') = '${SETUJU_WILAYAH}'
   WHERE a.id = pendaftaran.akun_id AND a.status = 'menunggu' AND NOT EXISTS (SELECT 1 FROM jejak t WHERE t.tabel = 'akun' AND t.baris_id = CAST(a.id AS TEXT) AND t.id > s.id AND json_extract(t.ke, '$.ringkas') LIKE 'tautan aktivasi baru%')))`;
+// Disetujui tetapi akunnya belum membuat sandi: admin bisa mengirim ulang tautan aktivasi.
+const BELUM_AKTIVASI = "(status = 'disetujui' AND EXISTS (SELECT 1 FROM akun a WHERE a.id = pendaftaran.akun_id AND a.status = 'menunggu'))";
+// Bukti bayar dari surel yang sudah terdaftar tidak punya baris D1 (catatan bayangan di R2, src/daftar.js). Antreannya dibaca dari jejak:
+// 'kirim' yang belum punya 'tinjau' untuk baris_id "<tokenHash>-<n>" yang sama.
+export const BUKTI_BAYANGAN = "j.tabel = 'bukti_bayangan' AND j.aksi = 'kirim' AND NOT EXISTS (SELECT 1 FROM jejak k WHERE k.tabel = 'bukti_bayangan' AND k.baris_id = j.baris_id AND k.aksi = 'tinjau')";
+// ponytail: 40 catatan tertua per muat (tiap catatan satu baca R2); sisanya muncul begitu yang tua diputus.
+export const buktiBayanganAntre = async (env) => (await env.DB.prepare(`SELECT substr(j.baris_id, 1, 64) AS th FROM jejak j WHERE ${BUKTI_BAYANGAN} GROUP BY th ORDER BY MIN(j.id) LIMIT 40`).all()).results.map((r) => r.th);
 const jejakPend = (env, siapa, peran, aksi, id, ke, kondisi = "") =>
   env.DB.prepare(`INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, ?, 'pendaftaran', ?, ? ${kondisi}`).bind(siapa, peran, aksi, String(id), JSON.stringify(ke));
 
@@ -56,11 +63,12 @@ export async function pendaftaranFotoSet(env, tokenHash, kunci) {
 }
 // Pendaftar melihat statusnya sendiri lewat token: tanpa HP/surel/rinci, hanya yang perlu untuk membayar.
 export async function pendaftaranLacak(env, tokenHash) {
-  const p = await env.DB.prepare("SELECT id, jenis, status, nama, bayar, iuran, catatan_admin, dibuat FROM pendaftaran WHERE token_hash = ?").bind(tokenHash).first();
+  const p = await env.DB.prepare("SELECT id, jenis, status, nama, bayar, iuran, catatan_admin, dibuat, diputus_pada, (SELECT status FROM akun WHERE akun.id = pendaftaran.akun_id) AS st_akun FROM pendaftaran WHERE token_hash = ?").bind(tokenHash).first();
   if (!p) return null;
   const [b, at] = [(await env.DB.prepare("SELECT id, status, catatan, tipe, dibuat FROM pendaftaran_bukti WHERE pendaftaran_id = ? ORDER BY id DESC").bind(p.id).all()).results, await pengaturanDaftarBaca(env)];
-  const { id, catatan_admin, ...pub } = p;
-  return { pendaftaran: { ...pub, catatan: p.status === "ditolak" ? catatan_admin : null }, bukti: b,
+  const { id, catatan_admin, diputus_pada, st_akun, ...pub } = p;
+  // Kunci tambahan hanya untuk yang disetujui: bentuk jawaban "menunggu" tetap sama dengan catatan bayangan.
+  return { pendaftaran: { ...pub, catatan: p.status === "ditolak" ? catatan_admin : null, ...(p.status === "disetujui" && { diputus_pada, akun_aktif: st_akun === "aktif" }) }, bukti: b,
     rekening: { bank: at.rekening_bank, nomor: at.rekening_nomor, nama: at.rekening_nama, catatan: at.rekening_catatan }, _id: id };
 }
 export async function pendaftaranBuktiTambah(env, tokenHash, { kunci, tipe, ukuran }) {
@@ -80,19 +88,19 @@ export async function pendaftaranDaftar(env, akun, { status = "menunggu", jenis 
   if (jenis) { w.push("jenis = ?"); b.push(jenis); }
   if (prov) { w.push("prov = ?"); b.push(prov); }
   const h = Math.min(Math.max(Number(hal) || 1, 1), 10000);
-  const kolom = lingkup ? KOLOM_LIST_DAFTAR : `${KOLOM_LIST_DAFTAR}, ${PERLU_TAUTAN} AS perlu_tautan`;
+  const kolom = lingkup ? KOLOM_LIST_DAFTAR : `${KOLOM_LIST_DAFTAR}, ${PERLU_TAUTAN} AS perlu_tautan, ${BELUM_AKTIVASI} AS belum_aktivasi`;
   return tanpaTabel(async () => {
     const [r, t, hit] = await env.DB.batch([
       env.DB.prepare(`SELECT ${kolom} FROM pendaftaran WHERE ${w.join(" AND ")} ORDER BY id DESC LIMIT ? OFFSET ?`).bind(...b, HALAMAN_ADM, (h - 1) * HALAMAN_ADM),
       env.DB.prepare(`SELECT COUNT(*) AS n FROM pendaftaran WHERE ${w.join(" AND ")}`).bind(...b),
       env.DB.prepare("SELECT status, COUNT(*) AS n FROM pendaftaran WHERE ?1 IS NULL OR prov = ?1 GROUP BY status").bind(lingkup)]);
-    return { baris: lingkup ? r.results : r.results.map((x) => ({ ...x, perlu_tautan: !!x.perlu_tautan })), total: t.results[0].n, hitung: Object.fromEntries(hit.results.map((x) => [x.status, x.n])) };
+    return { baris: lingkup ? r.results : r.results.map((x) => ({ ...x, perlu_tautan: !!x.perlu_tautan, belum_aktivasi: !!x.belum_aktivasi })), total: t.results[0].n, hitung: Object.fromEntries(hit.results.map((x) => [x.status, x.n])) };
   });
 }
 export async function pendaftaranRincian(env, akun, id, lingkup = null) {
   gerbangLingkup(akun, lingkup, gerbangPend);
   if (!RE_ID.test(String(id))) throw salah("id tidak sah");
-  const p = await env.DB.prepare("SELECT id, jenis, status, nama, surel, hp, organisasi, kota, prov, rinci, foto_kunci IS NOT NULL AS ada_foto, bayar, iuran, tanpa_lunas, catatan_admin, akun_id, dibuat, diputus_pada FROM pendaftaran WHERE id = ?1 AND (?2 IS NULL OR prov = ?2)").bind(Number(id), lingkup).first();
+  const p = await env.DB.prepare(`SELECT id, jenis, status, nama, surel, hp, organisasi, kota, prov, rinci, foto_kunci IS NOT NULL AS ada_foto, bayar, iuran, tanpa_lunas, catatan_admin, akun_id, dibuat, diputus_pada, ${BELUM_AKTIVASI} AS belum_aktivasi FROM pendaftaran WHERE id = ?1 AND (?2 IS NULL OR prov = ?2)`).bind(Number(id), lingkup).first();
   if (!p) return null;
   if (lingkup) await jejakPend(env, akun.id, akun.peran, "tinjau", p.id, { ringkas: "admin wilayah membuka data pendaftar" }).run(); // memuat surel dan telepon
   let rinci = {}; try { rinci = JSON.parse(p.rinci); } catch { /* rusak = kosong */ }
@@ -118,10 +126,10 @@ function tautBasis(env, id, oleh, n) {
     env.DB.prepare(`INSERT INTO anggota_basis (id, akun_id, nama, surel, jenis) SELECT ?4, p.akun_id, p.nama, p.surel, ${JENIS} ${DARI}`).bind(id, oleh, n, "am_" + acak(6)),
   ];
 }
-// Setujui: akun anggota 'menunggu' + tautan aktivasi (hash dari rute) dalam SATU batch; tanpa lunas = bertanda. Tolak: alasan wajib.
-export async function pendaftaranPutus(env, akun, id, aksi, { catatan = null, aktivasiHash = null, aktivasiSampai = null } = {}, lingkup = null) {
+// lacak = tautan lacak baru dari pusat (yang lama langsung mati). Setujui: akun anggota 'menunggu' + tautan aktivasi (hash dari rute) dalam SATU batch; tanpa lunas = bertanda. Tolak: alasan wajib.
+export async function pendaftaranPutus(env, akun, id, aksi, { catatan = null, aktivasiHash = null, aktivasiSampai = null, lacakHash = null } = {}, lingkup = null) {
   gerbangLingkup(akun, lingkup, gerbangPend);
-  if (!["setuju", "tolak"].includes(aksi)) throw salah("aksi tidak dikenal");
+  if (!["setuju", "tolak", "lacak"].includes(aksi) || (aksi === "lacak" && (lingkup || !lacakHash))) throw salah("aksi tidak dikenal");
   if (!RE_ID.test(String(id))) throw salah("id tidak sah");
   const n = kini();
   // Admin wilayah: hanya provinsinya, dan menyetujui hanya yang iurannya sudah dinyatakan lunas oleh pusat.
@@ -135,6 +143,12 @@ export async function pendaftaranPutus(env, akun, id, aksi, { catatan = null, ak
       const [u] = await env.DB.batch([
         env.DB.prepare("UPDATE pendaftaran SET status = 'ditolak', catatan_admin = ?, diputus_pada = ?, diputus_oleh = ? WHERE id = ? AND status = 'menunggu'").bind(catatan, n, akun.id, Number(id)),
         jejakPend(env, akun.id, akun.peran, "tinjau", id, { ringkas: "pendaftaran tolak" }, "WHERE changes() > 0")]);
+      return { ubah: u.meta.changes };
+    }
+    if (aksi === "lacak") {
+      const [u] = await env.DB.batch([
+        env.DB.prepare("UPDATE pendaftaran SET token_hash = ? WHERE id = ?").bind(lacakHash, Number(id)),
+        jejakPend(env, akun.id, akun.peran, "tinjau", id, { ringkas: "tautan lacak baru" }, "WHERE changes() > 0")]);
       return { ubah: u.meta.changes };
     }
     if (!aktivasiHash) throw salah("tautan aktivasi wajib");

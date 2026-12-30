@@ -138,6 +138,7 @@
       "GET /api/admin/pengaturan-daftar": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/pengumuman": "tests/pengumuman-saran.test.mjs",
       "GET /api/admin/perkenalan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/persiapan": "tests/admin-sederhana.test.mjs",
       "GET /api/admin/pesan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/pesan-belum": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/pesan/:id": "tests/e2e/rute-peran.test.mjs",
@@ -235,6 +236,7 @@
       "GET /api/iklan/:id/buka": "tests/iklan.test.mjs",
       "GET /api/iklan/gambar/:id": "tests/iklan.test.mjs",
       "GET /api/ikuti": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/kabar-langsung": "tests/admin-sederhana.test.mjs",
       "GET /api/ikuti/ringkasan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/isian/berkas/:kunci": "tests/isian.test.mjs",
       "GET /api/isian/saya": "tests/isian.test.mjs",
@@ -478,6 +480,7 @@
       "POST /api/admin/akun-massal": "tests/anggota-keanggotaan.test.mjs",
       "POST /api/admin/akun-massal/:id/dikirim": "tests/anggota-keanggotaan.test.mjs",
       "POST /api/admin/akun-massal/:id/ulang": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/admin/akun-massal/pengurus": "tests/admin-sederhana.test.mjs",
       "POST /api/admin/akun/:id/aktivasi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/akun/:id/matikan-dua-langkah": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/akun/:id/sandi-sementara": "tests/e2e/rute-peran.test.mjs",
@@ -513,6 +516,7 @@
       "POST /api/admin/koreksi/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kotak-aman/:id/buka": "tests/kotak-aman.test.mjs",
       "POST /api/admin/kta": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/kta/banyak": "tests/admin-sederhana.test.mjs",
       "POST /api/admin/kta/masa": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/meti-wilayah/ajuan/:id/syarat": "tests/wilayah-lengkap.test.mjs",
       "POST /api/admin/meti-wilayah/ajuan/:id/tahap": "tests/e2e/rute-peran.test.mjs",
@@ -547,6 +551,7 @@
       "POST /api/admin/naskah-kebijakan/:id/berkas": "tests/naskah-kebijakan.test.mjs",
       "POST /api/admin/naskah-kebijakan/:id/izin": "tests/naskah-kebijakan.test.mjs",
       "POST /api/admin/pendaftaran/:id/setujui": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/pendaftaran/:id/tautan-lacak": "tests/daftar.test.mjs",
       "POST /api/admin/pendaftaran/:id/tolak": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/pendaftaran/bukti/:bid": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/pengumuman": "tests/pengumuman-saran.test.mjs",
@@ -2624,6 +2629,19 @@
           "wilayah"
         ]
       },
+      "GET /api/admin/persiapan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/admin/pesan": {
         "benar": [
           "admin",
@@ -3871,6 +3889,19 @@
         ]
       },
       "GET /api/ikuti": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/kabar-langsung": {
         "benar": [
           "anggota",
           "pengurus",
@@ -7034,6 +7065,19 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/akun-massal/pengurus": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/akun/:id/aktivasi": {
         "benar": [
           "admin",
@@ -7502,6 +7546,19 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/kta/banyak": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/kta/masa": {
         "benar": [
           "admin",
@@ -7919,6 +7976,19 @@
         ]
       },
       "POST /api/admin/pendaftaran/:id/setujui": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/pendaftaran/:id/tautan-lacak": {
         "benar": [
           "pengurus",
           "admin",

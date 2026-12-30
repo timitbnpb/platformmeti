@@ -1,13 +1,20 @@
 /* /admin Anggota METI: formulir tambah/ubah (modal tengah). Aturan sama dengan periksaAnggota() di src/direktori.js; server tetap menghakimi. */
 import { t, ada } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
+import { PROV } from "/inti/prov_singkat.js";
+import { namaOrganisasi } from "/inti/tautan_org.js";
 
-export const TH_FORM = ["2022", "2023", "2024", "2025"];
+/** Tahun iuran: 2022 sampai tahun depan. Server menerima sampai 2030 (src/direktori.js TAHUN_IURAN). */
+export const tahunIuran = (kini = new Date().getFullYear()) => Array.from({ length: Math.min(kini + 1, 2030) - 2021 }, (_, i) => String(2022 + i));
+export const TH_FORM = tahunIuran();
 const MAKS = { nama: 200, instansi: 200, jabatan: 200, provinsi: 100, surel: 120, telepon: 25, situs: 200, catatan: 500 };
 const lab = (awalan, v) => (ada(awalan + v) ? t(awalan + v) : v);
 
 const medan = (id, kunci, isi, galat, lebar) => `<div class="jm-medan${lebar ? " jm-lebar" : ""}"><label for="f_${id}">${esc(t(kunci))}</label>${isi}<small class="jm-adm-gl" id="g_${id}" role="alert">${esc(galat || "")}</small></div>`;
-const teks = (id, v, tipe = "text") => `<input class="jm-isian" id="f_${id}" name="${id}" type="${tipe}" maxlength="${MAKS[id]}" autocomplete="off" value="${esc(v || "")}">`;
+const teks = (id, v, tipe = "text", saran = "") => `<input class="jm-isian" id="f_${id}" name="${id}" type="${tipe}" maxlength="${MAKS[id]}" autocomplete="off" value="${esc(v || "")}"${saran ? ` list="${esc(saran)}"` : ""}>`;
+const daftarSaranHtml = (id, nama) => `<datalist id="${esc(id)}">${nama.map((n) => `<option value="${esc(n)}"></option>`).join("")}</datalist>`;
+/** Saran nama lembaga dari direktori; dipanggil sesudah formulir tampil. Gagal dimuat = isian bebas seperti biasa. */
+export const pasangSaran = (akar) => namaOrganisasi().then((b) => { const d = akar.querySelector("#mSaranOrg"); if (d) d.innerHTML = b.map(([, n]) => `<option value="${esc(n)}"></option>`).join(""); }).catch(() => {});
 
 // r = baris yang disunting (atau null untuk tambah); bayar = fungsi layar untuk status iuran
 export function formHtml(r, { jenis, status, bayar }) {
@@ -19,15 +26,16 @@ export function formHtml(r, { jenis, status, bayar }) {
       ${medan("nama", "adm.anggota.k.nama", teks("nama", v.nama), "", true)}
       ${medan("jenis", "adm.anggota.f.jenis", `<select data-ikon="jenis" class="jm-pilih" id="f_jenis" name="jenis">${opsi(jenis, "adm.anggota.jenis.", v.jenis || jenis[0])}</select>`)}
       ${medan("status", "adm.anggota.f.status", `<select data-ikon="status" class="jm-pilih" id="f_status" name="status">${opsi(status, "adm.anggota.status.", v.status || "aktif")}</select>`)}
-      ${medan("instansi", "adm.anggota.k.instansi", teks("instansi", v.instansi))}
+      ${medan("instansi", "adm.anggota.k.instansi", teks("instansi", v.instansi, "text", "mSaranOrg"))}
       ${medan("jabatan", "adm.anggota.k.jabatan", teks("jabatan", v.jabatan))}
-      ${medan("provinsi", "adm.anggota.k.provinsi", teks("provinsi", v.provinsi))}
+      ${medan("provinsi", "adm.anggota.k.provinsi", teks("provinsi", v.provinsi, "text", "mSaranProv"))}
       ${medan("surel", "adm.anggota.k.surel", teks("surel", v.surel, "email"))}
       ${medan("telepon", "adm.anggota.k.telepon", teks("telepon", v.telepon, "tel"))}
       ${medan("situs", "adm.anggota.k.situs", teks("situs", Array.isArray(v.situs) ? v.situs[0] : v.situs, "url"), "", true)}
       <fieldset class="jm-lebar jm-adm-iuran"><legend>${esc(t("adm.anggota.form.iuran"))}</legend>${TH_FORM.map((th) => `<label><input type="checkbox" name="iuran" value="${th}"${r && bayar(r, th) ? " checked" : ""}> ${th}</label>`).join("")}<small class="jm-adm-gl" id="g_iuran" role="alert"></small></fieldset>
       ${medan("catatan", "adm.anggota.k.catatan", `<textarea class="jm-isian" id="f_catatan" name="catatan" rows="2" maxlength="${MAKS.catatan}"></textarea>`, "", true)}
     </div>
+    <datalist id="mSaranOrg"></datalist>${daftarSaranHtml("mSaranProv", Object.values(PROV).map((p) => p[0]))}
     <small class="jm-adm-gl" id="g__" role="alert"></small>
     <div class="jm-aksi jm-lebar"><button type="submit" class="jm-tbl jm-tbl-utama" id="mFormKirim">${esc(t("jm.simpan"))}</button><button type="button" class="jm-tbl" data-m="form-tutup">${esc(t("jm.batal"))}</button></div>
   </form>`;

@@ -1,7 +1,8 @@
 // diskusi.js: diskusi artikel (0064): suka, komentar, balasan, lapor, moderasi. Rute tipis: validasi, batas laju, lalu hak.js.
 import * as hak from "./hak.js";
 import { hanyaKunci, pilih, teks } from "./portal.js";
-import { bacaBody, bacaPotret, Galat, gagal, json, perlu, PRIVAT } from "./util.js";
+import { bacaGabung } from "./isian_saji.js";
+import { bacaBody, Galat, gagal, json, perlu, PRIVAT } from "./util.js";
 
 const ADM = ["admin", "super"];
 export const DISKUSI_JENIS = ["berita", "siaran", "isu", "regulasi", "proyek"];
@@ -11,7 +12,7 @@ const POTRET = { berita: "berita", siaran: "siaran_pers", isu: "isu", regulasi: 
 // Sasaran harus ada di data publik. Dipanggil hanya saat menulis, sesudah batas laju. Data tak terbaca = cukup pola id.
 // ponytail: berkas sampai ~600 KB diurai per tulisan; simpan Set id per isolat bila CPU jadi masalah.
 const adaSasaran = async (env, req, akun, jenis, id) => {
-  if ((await bacaPotret(env, req, POTRET[jenis]))?.baris?.some((x) => x.id === id) ?? true) return true;
+  if ((await bacaGabung(env, req, POTRET[jenis]))?.baris?.some((x) => x.id === id) ?? true) return true;
   // siaran terbitan admin tidak ada di berkas statis (public/siaran_umum.js butirAdmin)
   return jenis === "siaran" && (await hak.baca(env, akun, "berita_meti", { where: { ref: id } }).catch(() => [])).some((r) => Number(r.terbit) === 1);
 };

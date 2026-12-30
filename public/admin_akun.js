@@ -2,16 +2,26 @@
    Hak ditegakkan server (jagaSasaran); layar hanya tidak menampilkan yang bukan haknya.
    Sandi sementara dan tautan aktivasi hanya hidup di DOM laci: tampil sekali, dibuang saat laci ditutup.
    INP: laci dan dialog terbuka seketika dengan kerangka; isinya menyusul. */
-import { t, ada, angka, tanggal, tanggalDariUnix, jam } from "/i18n.js";
+import { t, ada, angka, tanggal, tanggalDariUnix, jam, kamusMalas } from "/i18n.js";
 import { esc, api, ikon, hantuHtml, galatTeks, pesanHtml } from "/inti/umum.js";
 import { pasangTabel } from "/admin_tabel.js";
 import { kepalaTab, keadaan } from "/admin_umum.js";
 import { PROV } from "/inti/prov_singkat.js";
+import { jendelaBorang } from "/inti/borang.js";
+import { uraiTempelan } from "/inti/tempel_tabel.js";
 
 const PERAN = ["anggota", "pengurus", "kurator", "wilayah", "admin", "super"];
 const STATUS = ["menunggu", "aktif", "nonaktif"];
 const DOMAIN = "metiires.or.id";
 const ATAS = ["admin", "super"];
+const MAKS_TEMPEL = 50; // sama dengan batas server; peran yang boleh lewat jalur ini hanya anggota dan pengurus
+
+/** Tempelan (nama dan surel, urutan bebas; kolom nomor urut atau telepon dilewati) menjadi [{ nama, surel }]. Baris judul dibuang; orang tanpa surel tetap ikut supaya disebut di hasil. */
+export function butirAkun(teks) {
+  const baris = uraiTempelan(teks);
+  if (baris.length && !baris[0].some((s) => s.includes("@")) && baris[0].some((s) => /^(nama|name|surel|e-?mail)\b/i.test(s))) baris.shift();
+  return baris.map((b) => ({ nama: b.find((s) => s && !s.includes("@") && !/^[\d\s+().-]+$/.test(s)) ?? "", surel: b.find((s) => s.includes("@")) ?? "" }));
+}
 
 /* Cermin jagaSasaran dan aturan peran di server. saya = { id, peran }. */
 export function hakBaris(saya, r) {
@@ -58,7 +68,7 @@ export function panelAkun(panel, { peran: peranSaya, kabari }) {
   panel.innerHTML = `<div id="tabAkun">${kepalaTab("orang", "ak.ey", "ak.j", "ak.d")}
     <section id="akAju" aria-live="polite"></section>
     <section id="akLepas" aria-live="polite"></section>
-    <div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-a="baru">${ikon("tambah", 18)}<span>${esc(t("admin.buat"))}</span></button></div>
+    <div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-a="baru">${ikon("tambah", 18)}<span>${esc(t("admin.buat"))}</span></button><button type="button" class="jm-tbl" data-a="banyak">${ikon("salin", 18)}<span>${esc(t("ak.banyak"))}</span></button></div>
     <div id="akDaftar"></div>
     <dialog class="jm-lembar jm-ak-lembar" id="akLaci" aria-labelledby="akJ"></dialog>
     <dialog class="jm-modal" id="akTanya" aria-labelledby="akTanyaJ"></dialog></div>`;
@@ -316,6 +326,28 @@ export function panelAkun(panel, { peran: peranSaya, kabari }) {
     if (galat) pesanLaci("galat", galat);
   }
 
+  /* ---------- tambah banyak: tempel dari spreadsheet; tautan dikirim lewat antrean yang sama dengan akun anggota ---------- */
+  async function bukaBanyak() {
+    const [kelola] = await Promise.all([import("/admin_anggota_kelola.js"), kamusMalas("/admin_anggota_kelola.js")]);
+    jendelaBorang({
+      judul: t("ak.banyak"), tombol: t("admin.buat"), ikonTombol: "tambah",
+      isiHtml: () => `<p class="jm-bantu">${esc(t("ak.banyak_d", { n: angka(MAKS_TEMPEL) }))}</p>`,
+      medan: [{ nama: "peran", label: "admin.f.peran", jenis: "pilih", wajib: true, nilai: "pengurus", opsi: [["pengurus", labelPeran("pengurus")], ["anggota", labelPeran("anggota")]] },
+        { nama: "tempel", label: "ak.banyak_tempel", jenis: "panjang", wajib: true, maks: 12000, bantu: "ak.banyak_tempel_b" }],
+      kirim: async (v) => {
+        const butir = butirAkun(v.tempel);
+        if (!butir.length) throw { teks: t("ak.banyak_kosong") };
+        if (butir.length > MAKS_TEMPEL) throw { teks: t("ak.banyak_lebih", { n: angka(MAKS_TEMPEL) }) };
+        const { hasil } = await api("/api/admin/akun-massal/pengurus", { metode: "POST", badan: { peran: v.peran, butir } });
+        const jadi = hasil.filter((x) => x.status === "dibuat"), lain = hasil.filter((x) => x.status !== "dibuat");
+        kelola.bukaTautan(t("akg.a.hasil_j", { n: angka(jadi.length) }), jadi, {
+          lainHtml: lain.length ? `<h3>${esc(t("akg.a.hasil_lain"))}</h3><ul>${lain.map((x) => `<li>${esc(x.nama)}: ${esc(t("akg.a.h." + x.status))}</li>`).join("")}</ul>` : "",
+          tutup: () => tabel.muatUlang(),
+        });
+      },
+    });
+  }
+
   /* ---------- peristiwa ---------- */
   host.addEventListener("click", async (e) => {
     const b = e.target.closest("button");
@@ -327,6 +359,7 @@ export function panelAkun(panel, { peran: peranSaya, kabari }) {
     switch (b.dataset.a) {
       case "buka": bukaAkun(b.dataset.id); break;
       case "baru": bukaBaru(); break;
+      case "banyak": bukaBanyak(); break;
       case "tutup": tutupLaci(); break;
       case "salin": salin(); break;
       case "setuju": case "tolak": putus(b.dataset.a, b.dataset.id); break;

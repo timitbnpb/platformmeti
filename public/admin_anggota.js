@@ -6,9 +6,8 @@ import { t, ada, kamusMalas } from "/i18n.js";
 import { esc, api, nanti, hantuHtml, galatHtml, galatTeks, ikon } from "/inti/umum.js";
 import { pasangTabel } from "/admin_tabel.js";
 import { namaBaku } from "/inti/nama_baku.js";
-import { formHtml, bacaForm, tampilGalat } from "/admin_anggota_form.js";
+import { formHtml, bacaForm, tampilGalat, pasangSaran, TH_FORM as TAHUN } from "/admin_anggota_form.js";
 
-const TAHUN = ["2022", "2023", "2024", "2025"];
 const JENIS = ["individu", "utama", "perusahaan", "organisasi", "koperasi", "baru-registrasi"];
 const ORG = ["utama", "perusahaan", "organisasi", "koperasi"];
 const aman = (u) => (/^https?:\/\//i.test(u) ? u : "");
@@ -188,6 +187,7 @@ function daftarAnggota(panel, { boleh, kabari }) {
     dlg.innerHTML = formHtml(r, { jenis: JENIS, status: STATUS, bayar });
     if (!dlg.open) dlg.showModal();
     dlg.querySelector("#f_nama").focus();
+    pasangSaran(dlg);
   }
   async function simpan(form) {
     const { badan, galat } = bacaForm(form);

@@ -1,19 +1,23 @@
 // siaran.js: /siaran-pers/<id>. Cangkang statis (public/siaran-pers-rinci.html) + judul, deskripsi, og:* per artikel disuntik di server
 // supaya pratinjau tautan terbaca. Bacaan atas JSON statis, tanpa D1. Semua nilai di-escape. Id tak dikenal = null (404).
-import { bacaPotret, halamanHtml } from "./util.js";
+import { halamanHtml } from "./util.js";
+import { bacaGabung, versiBerkas } from "./isian_saji.js";
 const RE_ID = /^[A-Za-z0-9_-]{2,60}$/;
 const SITUS = "Direktori METI";
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-let indeks = null; // ponytail: cache per isolat; data baru terbaca setelah isolat daur ulang.
+let indeks = null; // per isolat; dibaca ulang bila artikel baru masuk dari situs METI (versi berganti)
 
 async function muatIndeks(env, url) {
-  if (indeks) return indeks;
-  const d = await bacaPotret(env, url, "siaran_pers");
-  if (!d) throw new Error("data-siaran_pers");
-  return (indeks = new Map(d.baris.map((x) => [x.id, x])));
+  const versi = await versiBerkas(env, "siaran_pers");
+  if (indeks?.versi !== versi) {
+    const d = await bacaGabung(env, url, "siaran_pers");
+    if (!d) throw new Error("data-siaran_pers");
+    indeks = { versi, peta: new Map(d.baris.map((x) => [x.id, x])) };
+  }
+  return indeks.peta;
 }
 
-/** Benar bila id adalah artikel di data statis siaran_pers. */
+/** Benar bila id adalah artikel di siaran_pers.json, termasuk yang baru diambil dari situs METI. */
 export const adaSiaran = (env, url, id) => muatIndeks(env, url).then((m) => m.has(id), () => false);
 
 export const judulSiaran = (x) => (x.jenis === "liputan_media" ? `${x.media} | ${x.judul}` : x.judul);

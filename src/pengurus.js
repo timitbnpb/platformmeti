@@ -91,7 +91,10 @@ export const rute = {
     const { d, medan } = periksa({ status: pilih(["ditetapkan", "dibatalkan"]), putusan: teks(5, 1000, true) }, b, { wajib: ["status", "putusan"] });
     return medan.length ? salahMedan(medan) : ok(await hak.putusanPutus(env, akun, id, d.status, d.putusan));
   }),
-  "GET /api/keanggotaan/keputusan-saya": async (req, env, ctx, p) => json({ baris: await hak.putusanSaya(env, perlu(p, MASUK)) }, 200, PRIVAT),
+  "GET /api/keanggotaan/keputusan-saya": async (req, env, ctx, p) => {
+    const akun = perlu(p, MASUK), [baris, anggota] = await Promise.all([hak.putusanSaya(env, akun), hak.terkaitAnggota(env, akun)]);
+    return json({ baris, anggota }, 200, PRIVAT);
+  },
   "POST /api/keanggotaan/berhenti": tulis(MASUK, async ({ env, akun, b }) => {
     const { d, medan } = periksa({ alasan: teks(10, 1000, true) }, b, { wajib: ["alasan"] });
     if (medan.length) return salahMedan(medan);

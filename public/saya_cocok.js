@@ -1,7 +1,7 @@
 /* saya_cocok.js: logika murni dasbor "METI untuk saya" (/saya). Tanpa DOM (impor hanya modul murni), jadi diuji langsung oleh tests/saya.test.mjs.
    Cocok = aturan sederhana yang bisa dijelaskan ke pengguna (alasan ikut dikembalikan): sasaran dari kategori organisasi, sektor dari kepakaran + keahlian + topik yang diikuti. */
 
-import { tagihanBuka } from "./inti/tagihan_buka.js";
+import { tagihanBuka, statusKta, sisaHari, AMBANG_KTA_HARI } from "./inti/tagihan_buka.js";
 
 // Kategori organisasi (organisasi.json kategori.kode) -> sasaran pemohon di skema pendanaan (pendanaan.json sasaran[]).
 export const SASARAN_KATEGORI = {
@@ -98,27 +98,15 @@ export function kelengkapan(p) {
   ];
 }
 
-/** Item ringkasan (/api/ikuti/ringkasan) -> peta "jenis|ref" ke item terbaru. */
-export function terbaruPerEntitas(items) {
-  const m = new Map();
-  for (const it of items) { const k = it.jenis + "|" + it.ref; if (!m.has(k) || it.waktu > m.get(k).waktu) m.set(k, it); }
-  return m;
-}
-
 /** Ringkasan keanggotaan (butir 61) dari jawaban API yang sudah ada: /api/kta/saya, /api/iuran, /api/akademi/nilai, /api/event.
     Sumber yang tak tersedia (undefined/null jawaban) tidak menghasilkan kunci, sehingga kartunya tidak tampil; tidak ada status karangan.
-    kta: undefined = API gagal, null = akun belum terhubung ke kartu. hariIni "YYYY-MM-DD". Ambang "segera habis" 60 hari. */
-export const AMBANG_KTA_HARI = 60;
+    kta: undefined = API gagal, null = akun belum terhubung ke kartu. hariIni "YYYY-MM-DD". Ambang "segera habis" di inti/tagihan_buka.js. */
 export function ringkasAnggota({ kta, iuran, tagihan, akademi, event, kalender = [], hariIni }) {
-  const sisa = (tgl) => { const n = (Date.parse(tgl) - Date.parse(hariIni)) / 864e5; return tgl && Number.isFinite(n) ? Math.round(n) : null; };
   const out = {};
   if (kta === null) out.kta = { st: "belum" };
-  else if (kta) {
-    const n = sisa(kta.berlaku_sampai);
-    out.kta = { st: kta.status === "tertunda" || kta.status === "dicabut" ? kta.status : n != null && n < 0 ? "habis" : n != null && n <= AMBANG_KTA_HARI ? "segera" : "aktif", sampai: kta.berlaku_sampai || null, sisa: n, nomor: kta.nomor_kta || null };
-  }
+  else if (kta) out.kta = statusKta(kta, hariIni);
   if (iuran && (iuran.kta || iuran.riwayat?.some((r) => r.status === "menunggu" || r.status === "lunas"))) {   // tanpa KTA: status iuran belum diketahui
-    const rw = Array.isArray(iuran.riwayat) ? iuran.riwayat : [], lunas = rw.find((r) => r.status === "lunas"), n = sisa(iuran.kta?.berlaku_sampai);
+    const rw = Array.isArray(iuran.riwayat) ? iuran.riwayat : [], lunas = rw.find((r) => r.status === "lunas"), n = sisaHari(iuran.kta?.berlaku_sampai, hariIni);
     out.iuran = { st: rw.some((r) => r.status === "menunggu") ? "menunggu" : !iuran.boleh ? (lunas ? "lunas" : "tanpa") : n != null && n <= AMBANG_KTA_HARI ? "perlu" : lunas ? "lunas" : "belum", tarif: iuran.tarif ?? null, lunasPada: lunas?.dibuat ?? null };
   }
   // tagihan terbuka mengalahkan status perpanjangan mandiri; tagihan tidak terbaca (null) = jangan pernah bilang lunas
@@ -145,9 +133,4 @@ export function langkahAwal({ kta, ikut, event }) {
   if (kta === undefined || !ikut || !event) return null;
   const l = [["kta", !!kta, "/kta"], ["ikuti", ikut.some((x) => x.jenis === "topik" || x.jenis === "provinsi"), "/topik"], ["acara", (event.saya || []).some((x) => x.status === "terdaftar"), "/kalender"]];
   return l.every((x) => x[1]) ? null : l;
-}
-
-/** Urutan seksi /saya. Akun yang belum mengikuti apa pun melihat saran ikuti dan kabar lebih dulu; selainnya urutan biasa (saran terakhir). */
-export function urutanSeksi(belumIkut) {
-  return belumIkut ? ["saran", "baru", "anggota", "ikuti", "untuk", "cocok", "koreksi", "surel"] : ["anggota", "baru", "ikuti", "untuk", "cocok", "koreksi", "surel", "saran"];
 }

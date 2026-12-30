@@ -15,25 +15,42 @@ const namaLengkap = (r) => [r.gelar_depan, r.nama].filter(Boolean).join(" ") + (
 const kontakHtml = (r) => { const k = [r.surel, r.telepon].filter(Boolean); return k.length ? `<span class="kg-sel"><span>${esc(k[0])}</span>${k[1] ? `<small>${esc(k[1])}</small>` : ""}</span>` : `<span class="jm-bantu" title="${esc(t("akg.kontak_kosong"))}">-</span>`; };
 const waAman = (u) => (/^https:\/\/wa\.me\/\d{8,15}\?text=/.test(u || "") ? u : "");
 
-/* ---------- dialog tautan sekali pakai: salin tautan, salin pesan, atau buka WhatsApp ---------- */
-const tautanButirHtml = (r, i) => `<li><span class="kg-sel"><b>${esc(r.nama || "")}</b><small>${esc(t("akg.tautan.sampai", { tanggal: waktu(r.berlaku_sampai) }))}</small></span>
-  <code class="kg-kode">${esc(r.tautan)}</code>
-  <div class="jm-aksi">${tombolHtml({ salin: i, apa: "tautan" }, "salin", "akg.tautan.salin")}${r.pesan_wa ? tombolHtml({ salin: i, apa: "pesan" }, "kutip", "akg.tautan.salin_pesan") : ""}${waAman(r.url_wa) ? `<a class="jm-tbl jm-tbl-kecil" data-wa="${esc(i)}" href="${esc(waAman(r.url_wa))}" target="_blank" rel="noopener noreferrer">${ikon("whatsapp", 16)}<span>${esc(t("akg.tautan.wa"))}</span></a>` : ""}</div></li>`;
+/* ---------- antrean tautan sekali pakai: satu orang di depan, WhatsApp atau salin, lalu berikutnya ---------- */
 /** butir: [{ nama, tautan, berlaku_sampai, pesan_wa, url_wa, akun_id? }]. dikirim(butir) dipanggil sesudah admin menyalin atau membuka WhatsApp. lainHtml = keterangan baris lain. */
-function bukaTautan(judul, butir, { dikirim, lainHtml = "", tutup } = {}) {
+export function bukaTautan(judul, butir, { dikirim, lainHtml = "", tutup } = {}) {
   const d = document.createElement("dialog");
   d.className = "jm-dlg jm-dlg-lebar kg-dlg"; d.setAttribute("aria-labelledby", "akgTautJ");
-  d.innerHTML = `<h2 id="akgTautJ">${esc(judul)}</h2>${butir.length ? `${pesanHtml("galat", t("akg.tautan.sekali"))}<ul class="kg-tautan">${butir.map((r, i) => tautanButirHtml(r, i)).join("")}</ul>` : ""}` + lainHtml + `
-    <div data-st aria-live="polite"></div><div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-tutup autofocus>${esc(t("jm.tutup"))}</button></div>`;
-  const tandai = (i) => { if (dikirim && !butir[i]._dikirim) { butir[i]._dikirim = true; dikirim(butir[i]); } };
+  const terkirim = new Set();
+  let kini = 0;
+  const belum = () => butir.length - terkirim.size;
+  const tombolWaHtml = (r) => (waAman(r.url_wa) ? `<a class="jm-tbl jm-tbl-utama" data-wa href="${esc(waAman(r.url_wa))}" target="_blank" rel="noopener noreferrer">${ikon("whatsapp", 16)}<span>${esc(t("akg.tautan.wa"))}</span></a>` : "");
+  const kartuHtml = (r) => `<section class="kg-blok"><span class="kg-sel"><b>${esc(r.nama || "")}</b><small>${esc(t("akg.tautan.sampai", { tanggal: waktu(r.berlaku_sampai) }))}</small></span>
+    <div class="jm-aksi">${tombolWaHtml(r)}${r.pesan_wa ? tombolHtml({ salin: "pesan" }, "kutip", "akg.tautan.salin_pesan", "") : ""}${tombolHtml({ salin: "tautan" }, "salin", "akg.tautan.salin", "")}${butir.length > 1 ? tombolHtml({ lanjut: "" }, "panah-kanan", "akg.tautan.lanjut", "") : ""}</div>
+    <details class="jm-ak-lipat"><summary><span>${esc(t("akg.tautan.lihat"))}</span></summary><code class="kg-kode">${esc(r.tautan)}</code></details></section>`;
+  const daftarHtml = () => `<ul class="kg-antre">${butir.map((r, i) => `<li><button type="button" class="jm-tbl jm-tbl-kecil" data-pilih="${Number(i)}"${i === kini ? ' aria-current="true"' : ""}>${terkirim.has(i) ? `${ikon("centang", 14)}<span class="sr">${esc(t("akg.a.s.dikirim"))}</span>` : ""}<span>${esc(r.nama || "")}</span></button></li>`).join("")}</ul>`;
+  const gambar = () => {
+    d.querySelector("[data-isi]").innerHTML = butir.length ? `<p class="kg-kemajuan" role="status">${esc(t("akg.tautan.maju", { a: angka(terkirim.size), n: angka(butir.length) }))}</p>${kartuHtml(butir[kini])}${butir.length > 1 ? daftarHtml() : ""}` : "";
+  };
+  d.innerHTML = `<h2 id="akgTautJ">${esc(judul)}</h2>${butir.length ? pesanHtml("galat", t("akg.tautan.sekali")) : ""}<div data-isi></div>` + lainHtml + `
+    <div data-st aria-live="polite"></div><div class="jm-aksi"><button type="button" class="jm-tbl" data-tutup>${esc(t("jm.tutup"))}</button></div>`;
+  gambar();
+  const tandai = () => { terkirim.add(kini); if (dikirim && !butir[kini]._dikirim) { butir[kini]._dikirim = true; dikirim(butir[kini]); } };
+  const maju = () => { for (let n = 1; n <= butir.length; n++) { const i = (kini + n) % butir.length; if (!terkirim.has(i)) { kini = i; return; } } };
+  // tautan hanya tampil sekali: menutup saat masih ada yang belum dikirim bertanya dulu
+  const coba = () => { if (!belum() || confirm(t("akg.tautan.tutup_tanya", { n: angka(belum()) }))) d.close(); };
+  if (butir.length) d.setAttribute("closedby", "none");
+  d.addEventListener("cancel", (e) => { e.preventDefault(); coba(); });
+  d.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.preventDefault(); if (!e.repeat) coba(); } });
   d.addEventListener("click", async (e) => {
-    const s = e.target.closest("[data-salin]"), w = e.target.closest("[data-wa]");
-    if (e.target.closest("[data-tutup]")) d.close();
-    else if (w) tandai(Number(w.dataset.wa));
+    const s = e.target.closest("[data-salin]"), p = e.target.closest("[data-pilih]"), st = d.querySelector("[data-st]");
+    if (e.target.closest("[data-tutup]")) coba();
+    else if (e.target.closest("[data-wa]")) { tandai(); nanti(() => { maju(); gambar(); }); } // tautan dibuka dulu, baru kartu berganti
+    else if (p) { kini = Number(p.dataset.pilih); st.replaceChildren(); gambar(); }
+    else if (e.target.closest("[data-lanjut]")) { kini = (kini + 1) % butir.length; st.replaceChildren(); gambar(); }
     else if (s) {
-      const r = butir[Number(s.dataset.salin)];
-      try { await navigator.clipboard.writeText(s.dataset.apa === "pesan" ? r.pesan_wa : r.tautan); d.querySelector("[data-st]").innerHTML = pesanHtml("ok", t("akg.tautan.tersalin")); tandai(Number(s.dataset.salin)); }
-      catch (x) { d.querySelector("[data-st]").innerHTML = pesanHtml("galat", t("akg.tautan.salin_gagal")); }
+      const r = butir[kini];
+      try { await navigator.clipboard.writeText(s.dataset.salin === "pesan" ? r.pesan_wa : r.tautan); st.innerHTML = pesanHtml("ok", t("akg.tautan.tersalin")); tandai(); gambar(); }
+      catch (x) { st.innerHTML = pesanHtml("galat", t("akg.tautan.salin_gagal")); }
     }
   });
   d.addEventListener("close", () => { d.remove(); tutup?.(); });

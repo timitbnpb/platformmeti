@@ -7,7 +7,7 @@ import { peringatSalt, acak, bacaBiner, bacaBody, Galat, gagal, ipHash, json, pe
 const ADM = ["admin", "super"];
 const RE_ID = /^\d{1,9}$/;
 const RE_TOKEN = /^(\d{1,9})\.([0-9a-f]{32})$/;
-const MAKS_FOTO = 400 * 1024, MAKS_BUKTI = 3 * 1024 * 1024;
+const MAKS_FOTO = 400 * 1024, MAKS_BUKTI = 3 * 1024 * 1024, MAKS_BANYAK = 50;
 const JENIS_DARI_ANGGOTA = { individu: "individu", utama: "utama", perusahaan: "biasa", organisasi: "biasa", koperasi: "biasa", "baru-registrasi": "individu" };
 
 // Token verifikasi: <id>.<32 hex HMAC(id|nonce)>. Tanpa rahasia server: tidak ada token (layanan belum siap).
@@ -178,6 +178,34 @@ export const rute = {
       akunSurel: b.akun_surel || null, nonce: acak(8), ipHash: await ipHash(env, req),
     });
     return h ? json({ ok: true, id: h.id, nomor_kta: h.nomor_kta }, 201, PRIVAT) : NONAKTIF();
+  },
+
+  // Terbitkan banyak sekaligus: { ids, berlaku_sampai }. Hanya yang belum punya kartu; klaim tertunda dan kartu dicabut ditinjau satu per satu.
+  // Jenis mengikuti basis anggota, akun dicocokkan dari surel basis (tanpa akun aktif, atau akunnya sudah berkartu: terbit tanpa akun).
+  "POST /api/admin/kta/banyak": async (req, env, ctx, p) => {
+    const akun = perlu(p, ADM);
+    const b = await bacaBody(req, 8192);
+    const ids = Array.isArray(b.ids) ? [...new Set(b.ids)] : [];
+    if (!ids.length || ids.length > MAKS_BANYAK || ids.some((x) => typeof x !== "string" || !x || x.length > 80)
+      || !/^\d{4}-\d{2}-\d{2}$/.test(b.berlaku_sampai) || Number.isNaN(Date.parse(b.berlaku_sampai))) return gagal("masukan_salah", 422);
+    const kartu = await hak.ktaDaftar(env, akun);
+    if (kartu === null) return NONAKTIF();
+    const punya = new Set(kartu.map((k) => k.anggota_id));
+    const anggota = new Map((await semuaAnggota(env, akun)).map((r) => [r.id, r]));
+    const surel = new Map((await hak.basisAda(env) ? await hak.basisSemua(env, akun) : [...anggota.values()]).map((r) => [r.id, r.surel]));
+    const ip = await ipHash(env, req), hasil = [];
+    for (const id of ids) {
+      const r = anggota.get(id), nama = String(r?.nama || "").trim().slice(0, 120);
+      const lewat = punya.has(id) ? "sudah_punya" : !r || !nama ? "tidak_ada" : null;
+      if (lewat) { hasil.push({ id, nama: nama || null, status: lewat }); continue; }
+      const data = { anggotaId: id, jenis: JENIS_DARI_ANGGOTA[r.jenis] ?? "individu", nama, instansi: teks(r.instansi, 160), berlaku_sampai: b.berlaku_sampai, nonce: acak(8), ipHash: ip };
+      const akunSurel = teks(surel.get(id), 120);
+      let h = null;
+      try { h = await hak.ktaTerbit(env, akun, { ...data, akunSurel }); }
+      catch { try { if (akunSurel) h = await hak.ktaTerbit(env, akun, data); } catch { /* satu orang gagal tidak membuang hasil yang lain; disebut di bawah */ } }
+      hasil.push(h ? { id, nama, status: "terbit", nomor_kta: h.nomor_kta, akun: !!h.akun_id } : { id, nama, status: "gagal" });
+    }
+    return json({ hasil }, 201, PRIVAT);
   },
 
   // Masa berlaku massal. Didaftarkan sebelum :id agar "masa" tak terbaca sebagai id.

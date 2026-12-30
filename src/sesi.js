@@ -89,7 +89,7 @@ async function aktivasi(req, env) {
   if (!cek || !sandiSah(b.sandi, cek.surel)) throw new Galat("masukan_salah");
   const h = await hashSandi(b.sandi);
   if (!(await hak.pakaiTautanAktivasi(env, th, h.hash, h.garam, h.iterasi))) throw new Galat("masukan_salah");
-  return json({ ok: true });
+  return json({ ok: true, surel: cek.surel }); // pemegang tautan baru saja membuat sandinya: /masuk mengisi surelnya
 }
 
 async function gantiSandi(req, env, ctx, p) {

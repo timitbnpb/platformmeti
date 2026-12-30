@@ -142,15 +142,6 @@ dialog.jm-pintasan::backdrop{background:color-mix(in srgb,var(--ink) 45%,transpa
 .jm-akunmenu .jm-am-lencana{margin-left:auto}
 /* menu bertambah panjang: di layar pendek menu menggulir sendiri supaya "Keluar" tetap terjangkau */
 .jm-akunmenu{max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain}
-/* terakhir dilihat (butir 93): kepala kecil + tombol hapus, judul panjang dipotong satu baris */
-.jm-am-lihat{display:grid;grid-template-columns:minmax(0,1fr);min-width:0;gap:2px;margin-top:4px;padding-top:6px;border-top:1px solid var(--line)}
-.jm-am-lihat[hidden]{display:none}
-.jm-am-lihat-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-inline-start:12px;font:700 var(--t-kecil)/var(--lh-judul) var(--font);color:var(--ink2)}
-.jm-akunmenu .jm-am-lihat-h button{width:auto;flex:none;color:var(--accent);font-weight:600;font-size:var(--t-kecil)}
-.jm-am-lihat-k{padding:0 12px 4px;color:var(--ink2);font-size:var(--t-kecil);line-height:1.4}
-#amLihatD{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;min-width:0}
-.jm-am-lihat a{min-width:0}
-.jm-am-lihat a span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .jm-akunmenu hr{margin:4px 0;border:0;border-top:1px solid var(--line)}
 .jm-akunmenu [data-am="keluar"] svg{color:var(--bad)}
 .jm-am-lencana{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:var(--r-pil);background:var(--bad);color:var(--paper);font:700 var(--t-label)/1 var(--font)}
@@ -169,7 +160,6 @@ body header.top{gap:12px;padding-inline:var(--tepi)}
 .jm-sisi{gap:8px}
 .jm-bulat,.jm-sisi .iconbtn{width:44px;height:44px;min-width:44px}
 .jm-sisi .iconbtn.jm-akun{width:auto;padding:0 12px}
-@media (max-width:760px){.jm-kp-daftar span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 
 /* G2: label bukti di baris, tautan "semua hasil" di palet */
 .jm-cari-bukti{flex:none;display:inline-flex}

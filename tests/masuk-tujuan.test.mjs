@@ -40,13 +40,16 @@ test("token aktivasi: tersimpan saat datang, terbaca saat muat ulang", () => {
 
 const { salahLangkah, catatLangkah } = await import("../public/inti/daftar_draf.js");
 test("daftar: surel salah menunjuk kolom surel saja; isian benar tidak ditandai", () => {
-  const isi = { nama: "Siti", surel: "siti@@x", hp: "0812 345-678" }, nilai = (id) => isi[id] || "";
-  assert.deepEqual(salahLangkah(2, nilai), [["surel", "dft.salah.surel"]]);
+  const isi = { nama: "Siti", surel: "siti@@x", hp: "0812 345-678", alasan: "Ingin ikut berjejaring." }, nilai = (id) => isi[id] || "";
+  const id = (o) => salahLangkah(2, nilai, o).map((x) => x[0]);
+  assert.deepEqual(salahLangkah(2, nilai, { setuju: true }), [["surel", "dft.salah.surel"]]);
   isi.surel = "siti@contoh.id";
-  assert.deepEqual(salahLangkah(2, nilai), []);
-  assert.deepEqual(salahLangkah(3, nilai, { organisasi: false }), []);
-  assert.deepEqual(salahLangkah(3, nilai, { organisasi: true }).map((x) => x[0]), ["badan_nama", "pj_nama", "pj_kontak"]);
-  assert.deepEqual(salahLangkah(4, nilai, { setuju: false }).map((x) => x[0]), ["alasan", "setuju"]);
+  assert.deepEqual(id({ setuju: true }), []);
+  assert.deepEqual(salahLangkah(1, nilai), [], "langkah 1 hanya memilih kategori");
+  assert.deepEqual(id({ organisasi: true, setuju: true }), ["badan_nama", "pj_nama", "pj_kontak"]);
+  assert.deepEqual(id({ organisasi: true, pjSaya: true, setuju: true }), ["badan_nama"], "penanggung jawab sendiri: tidak ditanya dua kali");
+  isi.alasan = "";
+  assert.deepEqual(id({ setuju: false }), ["alasan", "setuju"]);
 });
 test("daftar: tiap langkah maju tercatat sekali, muat ulang tidak menggandakan", () => {
   const r = { state: null, isi: [], pushState(s) { this.state = s; this.isi.push(s.dft); } };

@@ -48,7 +48,7 @@ export function pasangPesan() {
 
   async function gambarDaftar() {
     S.view = "daftar";
-    pn.innerHTML = `${kepala(t("ps.judul"), false, t("ps.kep_sub"))}${modeHtml("pesan")}<div class="psn-isi" id="psIsiBox" aria-live="polite"><div id="psDaf"><p class="psn-sub">${esc(t("jm.memuat"))}</p></div><div class="psn-cepat"><span class="psn-cepat-l">${esc(t("ps.baru"))}</span><div class="psn-chip-baris" role="group" aria-label="${esc(t("ps.topik"))}">${CEPAT.map(([k, d]) => `<button type="button" class="psn-chip" data-topik="${k}" aria-pressed="${k === "umum"}">${ikCepat(d)}<span>${esc(t("ps.cepat." + k))}</span></button>`).join("")}</div></div></div>${formHtml(true)}`;
+    pn.innerHTML = `${kepala(t("ps.judul"), false, t("ps.kep_sub"))}${modeHtml("pesan")}<div class="psn-isi" id="psIsiBox" aria-live="polite"><div id="psDaf"><p class="psn-sub">${esc(t("jm.memuat"))}</p></div><div class="psn-cepat"><span class="psn-cepat-l">${esc(t("ps.baru"))}</span><div class="psn-chip-baris" role="group" aria-label="${esc(t("ps.topik"))}">${CEPAT.map(([k, d]) => `<button type="button" class="psn-chip" data-topik="${k}" aria-pressed="${k === "umum"}">${ikCepat(d)}<span>${esc(t("ps.cepat." + k))}</span></button>`).join("")}</div></div><a class="jm-tbl jm-tbl-kecil" href="/saran">${esc(t("ps.saran"))}</a></div>${formHtml(true)}`;
     await segarDaftar();
   }
   async function segarDaftar() {
@@ -106,6 +106,14 @@ export function pasangPesan() {
   document.addEventListener("visibilitychange", () => { if (S.buka && !document.hidden) { if (S.view === "daftar") segarDaftar(); else if (S.view === "utas") gambarUtas(S.utas, false); } });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && S.buka) tutup(); });
   fab.addEventListener("click", (e) => (S.buka ? tutup() : bukaPanel(e.isTrusted && !S.n ? "tanya" : "pesan")));
+  /* tautan lonceng "/saya#pesan": buka panel pesan, lalu buang jangkarnya supaya lonceng berikutnya berlaku lagi */
+  const dariJangkar = () => {
+    if (location.hash !== "#pesan") return;
+    history.replaceState(null, "", location.pathname + location.search);
+    bukaPanel("pesan");
+  };
+  addEventListener("hashchange", dariJangkar);
+  dariJangkar();
   // Di ponsel tombol menyingkir saat menggulir turun supaya tidak menutupi isi; muncul lagi saat naik.
   let y0 = scrollY;
   addEventListener("scroll", () => {

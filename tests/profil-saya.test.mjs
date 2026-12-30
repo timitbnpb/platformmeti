@@ -140,7 +140,7 @@ test("foto: bukan gambar ditolak, terlalu besar 413, gambar sah disimpan di prof
   assert.equal((await lihat("budi", AKUN.ani)).foto, undefined);
   assert.equal((await panggil("DELETE", "/api/profil/saya/foto", { siapa: "ani" })).status, 200);
   assert.equal(R2.size, 0);
-  assert.equal((await panggil("GET", "/api/profil/saya/foto", { siapa: "ani" })).status, 404);
+  assert.equal((await panggil("GET", "/api/profil/saya/foto", { siapa: "ani" })).status, 204, "foto sendiri yang belum ada bukan galat");
   await ubah("ani", { privasi: { foto: "semua" } });
 });
 

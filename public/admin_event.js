@@ -2,7 +2,7 @@
    F65-201..204: catat hadir dari kode tiket, tutup acara (membuka sertifikat dan survei), laporan agregat. Kamera diblokir Permissions-Policy situs,
    jadi kode diketik atau dibaca pemindai genggam (yang mengetik seperti papan ketik); tidak ada pemindai kamera. */
 import { t, angka, tanggal, tanggalDariUnix, jam as jamTeks } from "/i18n.js";
-import { esc, api, nanti, hantuHtml, kosongHtml, galatHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
+import { esc, api, nanti, hantuHtml, kosongHtml, galatHtml, galatTeks, ikon, pesanHtml, kodeTiket } from "/inti/umum.js";
 import { muatAcara, hariIni, urlEvent } from "/event_umum.js";
 import { dialogAcara, antreanBayar } from "/admin_acara_materi.js";
 
@@ -23,7 +23,17 @@ export function panelEvent(el) {
   async function muat() {
     host.innerHTML = hantuHtml(5);
     try { const [a, d] = await Promise.all([muatAcara(), api("/api/event")]); S.acara = a.toReversed(); S.api = d; } catch (e) { host.innerHTML = galatHtml(e.kode || "umum"); return; }
-    nanti(rangka);
+    nanti(() => { rangka(); dariPindaian(); });
+  }
+  /* Dibuka dari QR tiket (kamera HP): dialog hadir terisi, pencatatan tetap menunggu ketukan "Catat". Fragmen dibuang sekali dibaca. */
+  function dariPindaian() {
+    const q = new URLSearchParams(location.hash.slice(1)), slug = q.get("hadir"), kode = q.get("kode");
+    if (!slug || !kode) return;
+    history.replaceState(null, "", location.pathname + location.search);
+    if (!S.acara.some((x) => x.slug === slug)) return kabar("galat", t("adm.event.h.tak_sah"));
+    bukaHadir(slug);
+    dlg.querySelector("#evKode").value = kode;
+    dlg.querySelector("#evHadirTbl").focus();
   }
   function rangka() {
     const kini = hariIni();
@@ -106,7 +116,7 @@ export function panelEvent(el) {
     if (!b) return;
     S.slug = slug;
     dlg.innerHTML = `<div class="jm-form"><h2 id="dlgJudul">${esc(b.judulTampil)}</h2>
-      <form id="evHadirForm" novalidate data-ev-hadir><div class="jm-medan"><label for="evKode">${esc(t("adm.event.h.kode"))}</label><input class="jm-isian" id="evKode" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" inputmode="text"></div>
+      <form id="evHadirForm" novalidate data-ev-hadir><div class="jm-medan"><label for="evKode">${esc(t("adm.event.h.kode"))}</label><input class="jm-isian" id="evKode" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="300" inputmode="text"></div>
         <p class="jm-bantu">${esc(t("adm.event.h.kode_bantu"))}</p><div id="evHadirHasil" role="status" aria-live="polite"></div>
         <div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama" id="evHadirTbl">${ikon("centang", 18)}<span>${esc(t("adm.event.h.catat"))}</span></button></div></form>
       <h3>${esc(t("adm.event.h.laporan_j"))}</h3><div id="evLaporan">${hantuHtml(3)}</div>
@@ -118,7 +128,7 @@ export function panelEvent(el) {
   async function catatHadir(e) {
     if (!e.target.matches("[data-ev-hadir]")) return;
     e.preventDefault();
-    const m = dlg.querySelector("#evKode"), out = dlg.querySelector("#evHadirHasil"), tbl = dlg.querySelector("#evHadirTbl"), kode = m.value.trim();
+    const m = dlg.querySelector("#evKode"), out = dlg.querySelector("#evHadirHasil"), tbl = dlg.querySelector("#evHadirTbl"), kode = kodeTiket(m.value);
     if (!kode) { m.focus(); return; }
     tbl.disabled = true;
     try {

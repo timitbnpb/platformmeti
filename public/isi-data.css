@@ -10,6 +10,7 @@
 .isd-info{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:var(--r-sm);background:var(--info-bg);color:var(--ink)}
 .isd-info .jm-ik{flex:none;margin-top:2px;color:var(--info)}
 #idStatus:empty{display:none}
+.jm-hal-isd .jm-seg{margin-top:12px}
 .jm-hal-isd .jm-seg>button{display:inline-flex;align-items:center;gap:8px;min-height:var(--target);padding:8px 12px}
 @media (max-width:639px){.isd-form .jm-aksi>.jm-tbl{flex:1 1 100%;justify-content:center}}
 .jm-hal-isd [data-tarik]{white-space:nowrap}

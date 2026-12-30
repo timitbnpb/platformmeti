@@ -29,16 +29,17 @@ function acaraHtml(a) {
 }
 function tawaranHtml() {
   const umum = D.paket.filter((p) => p.acara_id == null);
-  if (!D.acara.length && !umum.length) return `<div class="spo-kosong">${ikon("kalender-bintang", 32)}<h3>${esc(t("spo.kosong.j"))}</h3><p>${esc(t("spo.kosong.d"))}</p><a class="jm-tbl jm-tbl-utama" href="#spo-minat">${ikon("surel", 16)}<span>${esc(t("spo.kosong.aksi"))}</span></a></div>`;
   return D.acara.map(acaraHtml).join("") + (umum.length ? `<article class="spo-acara"><header class="spo-acara-kep"><div><h3>${esc(t("spo.umum"))}</h3><p class="spo-meta">${esc(t("spo.umum.d"))}</p></div></header>${kisiPaketHtml(umum)}</article>` : "");
 }
 const logoIsiHtml = (l) => `${l.logo_url ? `<img src="${esc(l.logo_url)}" alt="" width="160" height="80" loading="lazy" decoding="async">` : ""}<span>${esc(l.nama)}</span>${l.tahun ? `<small>${esc(String(l.tahun))}</small>` : ""}`;
 const logoHtml = (l) => `<li>${String(l.situs || "").startsWith("https://") ? `<a href="${esc(l.situs)}" target="_blank" rel="noopener noreferrer">${logoIsiHtml(l)}</a>` : `<div>${logoIsiHtml(l)}</div>`}</li>`;
 function gambar() {
+  const ada = D.acara.length || D.paket.length; // belum ada tawaran: satu kalimat, tanpa kotak paket dan bentuk kosong
   $("spo-info").innerHTML =
     exHtml({ id: "spo-alasan", ikon: "bintang", topik: t("spo.alasan.ey"), judulHtml: esc(t("spo.alasan.j")), isiHtml: `<ul class="spo-butir-kisi">${butirHtml("orang", "spo.alasan.1")}${butirHtml("centang", "spo.alasan.2")}${butirHtml("petir", "spo.alasan.3")}</ul>` })
-    + exHtml({ id: "spo-paket", ikon: "kalender-bintang", topik: t("spo.paket.ey"), judulHtml: esc(t("spo.paket.j")), subHtml: esc(t("spo.paket.sub")), isiHtml: tawaranHtml() })
-    + exHtml({ id: "spo-bentuk", ikon: "sambung", topik: t("spo.bentuk.ey"), judulHtml: esc(t("spo.bentuk.j")), isiHtml: `<ul class="spo-butir-kisi">${butirHtml("tiket", "spo.b.dana")}${butirHtml("gedung", "spo.b.natura")}${butirHtml("diskusi", "spo.b.lain")}</ul>` })
+    + (ada ? exHtml({ id: "spo-paket", ikon: "kalender-bintang", topik: t("spo.paket.ey"), judulHtml: esc(t("spo.paket.j")), subHtml: esc(t("spo.paket.sub")), isiHtml: tawaranHtml() })
+      + exHtml({ id: "spo-bentuk", ikon: "sambung", topik: t("spo.bentuk.ey"), judulHtml: esc(t("spo.bentuk.j")), isiHtml: `<ul class="spo-butir-kisi">${butirHtml("tiket", "spo.b.dana")}${butirHtml("gedung", "spo.b.natura")}${butirHtml("diskusi", "spo.b.lain")}</ul>` })
+      : `<p class="spo-catatan">${ikon("info", 16)}<span>${esc(t("spo.kosong.d"))}</span></p>`)
     + (D.logo.length ? exHtml({ id: "spo-logo", ikon: "lencana", topik: t("spo.logo.ey"), judulHtml: esc(t("spo.logo.j")), subHtml: esc(t("spo.logo.sub")), isiHtml: `<ul class="spo-logo-kisi">${D.logo.map((l) => logoHtml(l)).join("")}</ul>` }) : "");
 }
 

@@ -168,7 +168,7 @@ test("10. /admin ditolak 403 untuk peran anggota (dan terbuka untuk super)", asy
   await ctx.close();
 });
 
-test("11. pengurus: menu akun menaut ke /otorisasi, bukan /admin, dan memuat Ulangi tur", async ({ page }) => {
+test("11. pengurus: menu akun menaut ke /otorisasi, bukan /admin, dan Ulangi tur ada di /profil-saya", async ({ page }) => {
   await masukApi(page, "pengurus.contoh@example.org");
   expect((await page.request.get("/admin", { maxRedirects: 0 })).status(), "server menolak /admin bagi pengurus").toBe(403);
   await page.goto("/direktori");
@@ -177,7 +177,8 @@ test("11. pengurus: menu akun menaut ke /otorisasi, bukan /admin, dan memuat Ula
   await expect(menu.locator("#am-kerja")).toBeVisible();
   await expect(menu.locator("#am-kerja")).toHaveAttribute("href", "/otorisasi");
   await expect(menu.locator('a[href="/admin"]'), "tautan /admin tidak boleh ada bagi pengurus").toHaveCount(0);
-  await expect(menu.locator("#am-tur")).toBeVisible();
+  await page.goto("/profil-saya");
+  await expect(page.locator('[data-aksi="tur"]')).toBeVisible();
 });
 
 test("12. kurator: tab Koreksi ada di /otorisasi dan memuat antrean dari server", async ({ page }) => {

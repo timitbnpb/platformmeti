@@ -56,6 +56,10 @@ test("angka sama dengan SQL manual: pendaftar, koreksi, ajuan provinsi wilayah (
   assert.equal((await j(P.wilayah.cookie)).json.antrean.ajuan_wilayah, 1, "wilayah 31 hanya melihat ajuan provinsinya");
   const a = (await j(P.anggota.cookie)).json;
   assert.deepEqual([a.kta.status, a.kta.jenis], ["aktif", "individu"]);
+  const lama = (await q("SELECT berlaku_sampai FROM kta WHERE akun_id = ?", P.anggota.id).first()).berlaku_sampai;
+  await q("UPDATE kta SET berlaku_sampai = '2020-12-31' WHERE akun_id = ?", P.anggota.id).run();
+  assert.equal((await j(P.anggota.cookie)).json.kta.status, "kedaluwarsa", "kartu lewat tanggal tidak boleh tampil aktif");
+  await q("UPDATE kta SET berlaku_sampai = ? WHERE akun_id = ?", lama, P.anggota.id).run();
   assert.deepEqual(a.tenggat.map((x) => x.id), ["kd-dekat"], "hanya terbit dan dalam 14 hari");
   assert.equal(a.tenggat[0].kelas, "dekat");
 });

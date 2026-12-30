@@ -5,7 +5,8 @@ import { norm, jerami, cari, saranKetik } from "/inti/cari_rumus.js";
 import { catatCari } from "/inti/statistik.js";
 import { JENIS as GRUP, muatBanyak } from "/inti/cari_indeks.js";
 import { barisCari } from "/inti/cari_baris.js";
-import { riwayatHtml, simpan, hapusSatu, lupa } from "/inti/cari_riwayat.js";
+import { riwayatHtml, lihatHtml, simpan, hapusSatu, lupa } from "/inti/cari_riwayat.js";
+import { hapusLihat } from "/inti/terakhir.js";
 import { kartuAngka } from "/inti/cari_jawab.js";
 import { kosongCari } from "/inti/cari_kosong.js";
 import { bukaBantuan, aktif as pintasanAktif, sedangKetik } from "/inti/pintasan.js";
@@ -52,7 +53,7 @@ function pasang() {
   };
   const pesan = (k, rusak) => { hasil.innerHTML = `<p class="jm-cari-info"${rusak ? ' role="alert"' : ""}>${esc(t(k))}</p>`; };
   const awal = () => {
-    hasil.innerHTML = `${riwayatHtml()}
+    hasil.innerHTML = `${lihatHtml()}${riwayatHtml()}
       <section class="jm-cari-bag"><h3>${ikon("tautan", 16)}<span>${esc(t("cari.pintas"))}</span></h3><div class="jm-cari-pintas">${PINTAS.map(([h, k, ik]) => `<a href="${h}">${ikon(ik, 20)}<span>${esc(t(k))}</span></a>`).join("")}</div></section>
       <section class="jm-cari-bag"><h3>${ikon("bintang", 16)}<span>${esc(t("cari.coba"))}</span></h3><div class="jm-cari-contoh">${CONTOH.map((k) => `<button type="button" data-q="${esc(t(k))}">${esc(t(k))}</button>`).join("")}</div></section>`;
     isi.removeAttribute("aria-activedescendant"); aktif = -1;
@@ -143,6 +144,7 @@ function pasang() {
     else if (s) { buka.add(s.dataset.semua); nanti(gambar); }
     else if (q) { isi.value = q.dataset.q; isi.focus(); gambar(); }
     else if (c.closest("[data-hapus]")) { lupa(); gambar(); }
+    else if (c.closest("[data-lupa-lihat]")) { hapusLihat(); gambar(); isi.focus(); }
     else if (c.closest("[data-hapus-q]")) { hapusSatu(c.closest("[data-hapus-q]").dataset.hapusQ); gambar(); isi.focus(); }
     else if (c.closest("[data-pintasan]")) { dlg.close(); bukaBantuan(); }
     else if (c.closest("a")) { if (mode === "cari") simpan(isi.value); dlg.close(); }
@@ -161,7 +163,7 @@ function pasang() {
 }
 
 /* Tab admin dan halaman akun sendiri: hanya bagi yang berhak, disisipkan ke grup Halaman (tidak ada di indeks publik). */
-const AKUN = [["/profil-saya", "am.profil"], ["/kta", "am.kta"], ["/diikuti", "am.diikuti"], ["/ganti-sandi", "am.sandi"]];
+const AKUN = [["/profil-saya", "am.profil"], ["/kta", "am.kta"], ["/saya#diikuti", "am.diikuti"], ["/ganti-sandi", "am.sandi"]];
 let tabDimuat = null;
 function muatTab(saya, tiap) {
   if (!saya?.masuk) return;

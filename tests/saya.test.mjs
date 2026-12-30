@@ -73,12 +73,6 @@ test("kelengkapan: delapan butir, riwayat dihitung dari pengalaman atau pendidik
   assert.ok(lengkap.every((c) => c[1]));
 });
 
-test("terbaruPerEntitas: satu item terbaru per entitas", () => {
-  const m = C.terbaruPerEntitas([{ jenis: "organisasi", ref: "a", waktu: 5 }, { jenis: "organisasi", ref: "a", waktu: 9 }, { jenis: "proyek", ref: "a", waktu: 1 }]);
-  assert.equal(m.size, 2);
-  assert.equal(m.get("organisasi|a").waktu, 9);
-});
-
 /* ---------- rute: worker utuh + D1 lokal ---------- */
 let E, tutup;
 const sesi = {};
@@ -131,6 +125,14 @@ test("tanpa KTA dan tanpa riwayat, status iuran tidak disimpulkan", async () => 
   assert.equal(ringkasAnggota({ iuran: { kta: null, boleh: false, riwayat: [] }, hariIni: "2026-12-25" }).iuran, undefined);
 });
 
+test("tagihanBuka: hanya tagihan yang belum lunas menutup formulir bayar mandiri; yang belum dibayar dan paling dekat jatuh temponya didahulukan", async () => {
+  const { tagihanBuka } = await import("../public/inti/tagihan_buka.js");
+  assert.equal(tagihanBuka([{ status: "lunas", tahun: 2026 }]), null, "sudah lunas: formulir tetap tampil");
+  assert.equal(tagihanBuka(undefined), null, "tagihan tidak terbaca: formulir tetap tampil");
+  const x = tagihanBuka([{ status: "menunggu", tahun: 2025, jatuh_tempo: "2025-01-31" }, { status: "terbuka", tahun: 2027, jatuh_tempo: "2027-03-31" }, { status: "terbuka", tahun: 2026, jatuh_tempo: "2026-03-31" }]);
+  assert.deepEqual([x.st, x.tahun, x.lain], ["tagihan", 2026, 2]);
+});
+
 test("langkahAwal (104): status dari data akun; hilang bila ketiganya selesai; sumber gagal tidak dikarang", () => {
   const kosong = { kta: null, ikut: [{ jenis: "organisasi", ref: "x" }], event: { saya: [{ status: "batal" }] } };
   assert.deepEqual(C.langkahAwal(kosong).map((x) => x[1]), [false, false, false]);
@@ -149,6 +151,6 @@ test("/saya (111): API gagal dicatat terpisah dan tampil sebagai galat, bukan ke
     assert.equal(await catat("ikut", "/mati"), null); assert.equal(S.gagal.ikut, "jaringan");
     await catat("kerja", "/belum"); assert.equal(S.gagal.kerja, undefined);
     await catat("ikut", "/hidup"); assert.equal(S.gagal.ikut, undefined);
-    for (const k of ["ikut", "ringkas", "kerja", "kons", "profil", "koreksi"]) assert.match(s, new RegExp(`S\\.gagal\\.${k}\\b[^\\n]*galatHtml|galatHtml\\(S\\.gagal\\.${k}\\)|S\\.gagal\\.${k} : `), k);
+    for (const k of ["ikut", "kerja", "kons", "profil", "koreksi"]) assert.match(s, new RegExp(`S\\.gagal\\.${k}\\b[^\\n]*galatHtml|galatHtml\\(S\\.gagal\\.${k}\\)|S\\.gagal\\.${k} : `), k);
   })();
 });

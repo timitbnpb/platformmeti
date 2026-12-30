@@ -81,7 +81,7 @@
 .lel-simpan-c:focus-visible,.lel-simpan-x:focus-visible{outline:2px solid var(--fokus);outline-offset:-2px}
 @media (pointer:coarse){.lel-simpan-c,.lel-simpan-x{min-height:44px}.lel-simpan-x{padding:0 14px}}
 /* papan tender (K-9): kartu tender terbuka, sisa hari, jadwal, syarat, arsip */
-.pt-kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.pt-kisi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
 .pt-kartu{display:grid;gap:12px;align-content:start;min-width:0;padding:20px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);scroll-margin-top:96px}
 .pt-kartu-hd{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .pt-st{gap:6px}

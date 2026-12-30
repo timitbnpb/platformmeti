@@ -18,15 +18,16 @@ const barisHtml = (r) => `<li><div class="kg-bar"><span class="kg-sel"><b>${esc(
 /** Bagian keputusan di halaman keanggotaan. Tidak tampil sama sekali bila fiturnya belum aktif di server. */
 export function pasangPutusan(el) {
   if (!el) return;
-  let baris = [], kabar = "";
+  let baris = [], anggota = true, kabar = "";
   const kartuHtml = (isiHtml) => exHtml({ id: "keputusan", ikon: "palu", topik: t("kgu.ey"), judulHtml: esc(t("kpt.j")), subHtml: esc(t("kpt.d")), isiHtml });
   function gambar() {
+    if (!anggota && !baris.length) { el.innerHTML = ""; return; } // akun tanpa keanggotaan: tidak ada yang bisa diputus atau dihentikan
     const minta = baris.some((r) => terbuka(r) && r.jenis === "berhenti");
     el.innerHTML = kartuHtml(`<div class="bo-susun" aria-live="polite">${kabar ? pesanHtml("ok", kabar) : ""}${baris.length ? `<ul class="kg-tautan">${baris.map((r) => barisHtml(r)).join("")}</ul>` : `<p class="jm-bantu">${esc(t("kpt.kosong"))}</p>`}
-      ${minta ? "" : `<div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-kecil" data-berhenti>${ikon("keluar", 16)}<span>${esc(t("kpt.berhenti"))}</span></button></div>`}</div>`);
+      ${minta || !anggota ? "" : `<div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-kecil" data-berhenti>${ikon("keluar", 16)}<span>${esc(t("kpt.berhenti"))}</span></button></div>`}</div>`);
   }
   async function muat() {
-    try { baris = (await api("/api/keanggotaan/keputusan-saya")).baris; } catch (e) { el.innerHTML = e.kode === "fitur_belum_aktif" ? "" : kartuHtml(galatHtml(e.kode || "umum")); return; }
+    try { ({ baris, anggota } = await api("/api/keanggotaan/keputusan-saya")); } catch (e) { el.innerHTML = e.kode === "fitur_belum_aktif" ? "" : kartuHtml(galatHtml(e.kode || "umum")); return; }
     nanti(gambar);
   }
   const kirim = (jalur, badan, pesan, galat) => async () => {

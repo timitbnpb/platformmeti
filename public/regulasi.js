@@ -18,8 +18,9 @@ import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { muatTeks, tt } from "/info_kerangka.js";
 import { posisiProgramHtml } from "/isu_umum.js";
 import { silsilah } from "/regulasi_silsilah.js";
+import { belumAda, pasangTerbitan } from "/inti/kabar_resmi.js";
 
-const HAL = 25;
+const HAL = matchMedia("(max-width:767px)").matches ? 10 : 25;
 const S = { q: "", jenis: "", tahun: "", status: "", topik: "", tingkat: "", tampil: "daftar", hal: 1, uk: "", ua: 1 };
 const KUNCI = Object.keys(S);
 let D = null;
@@ -467,6 +468,7 @@ async function main() {
   const mulai = async () => { if (await muatData()) { gambarSemua(); if (idAwal && D.byId.has(idAwal)) bukaProfil(idAwal); } };
   await mulai();
   if (!D) { document.getElementById("isi").addEventListener("click", (e) => e.target.closest("[data-aksi=ulang]") && mulai()); return; }
+  const baru = document.createElement("div"); document.getElementById("daftar-reg").before(baru); pasangTerbitan(baru, { judul: "kbl.reg.j", saring: belumAda(D.baris) });
 
   const tunda = () => nanti(() => { tulisUrl(new URLSearchParams(location.search).get("id")); gambarIsi(); });
   const cariTunda = debounce(() => { S.hal = 1; tunda(); });

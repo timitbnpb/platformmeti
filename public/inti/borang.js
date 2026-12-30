@@ -34,16 +34,55 @@ export async function kirimBorang(form, fn) {
   catch (e) { st.innerHTML = pesanHtml("galat", e.teks || galatTeks(e.kode || "jaringan")); return false; }
   finally { b.disabled = false; b.removeAttribute("aria-busy"); }
 }
+/* ---------- draf: isian yang belum terkirim bertahan di sessionStorage tab ini (dihapus saat keluar akun oleh bersihkanPerangkat) ---------- */
+const RAHASIA = /sandi|password|totp|otp|rahasia|token/i;
+/* kotak cari lembaga tidak bernama dan id-nya pencacah yang terus naik: penandanya nama medannya, supaya draf tetap cocok saat formulir dibuka lagi */
+const namaDraf = (e) => e.name || (e.closest("[data-medan]") ? "@" + e.closest("[data-medan]").dataset.medan : e.id);
+/* centang hanya disimpan bila bagian dari isian berskema ([data-medan]); persetujuan dan "terbitkan" tidak pernah dipulihkan */
+const disimpan = (e) => namaDraf(e) && !e.hasAttribute("data-tanpa-draf") && !["file", "password", "submit", "button", "reset"].includes(e.type) && (e.type !== "hidden" || e.closest("[data-medan]"))
+  && (!["checkbox", "radio"].includes(e.type) || e.closest("[data-medan]")) && e.autocomplete !== "one-time-code" && !e.readOnly && !RAHASIA.test(namaDraf(e));
+const centang = (e) => e.type === "checkbox" || e.type === "radio";
+const tanda = (e) => (centang(e) ? `${namaDraf(e)}=${e.value}` : namaDraf(e));
+const sidik = (s) => { let h = 5381; for (let i = 0; i < s.length; i++) h = (h * 33 + s.charCodeAt(i)) | 0; return h >>> 0; };
+/** Pulihkan lalu catat isian di dalam `wadah`. Kunci memuat id akun (komputer bersama) dan nilai awalnya (draf atas data yang sudah berubah diabaikan).
+    Kembalian: { pulih, buang() }. buang() dipanggil sesudah terkirim atau Batal. */
+export function pasangDraf(wadah, bagian) {
+  let akun;
+  try { akun = JSON.parse(sessionStorage.getItem("jm-saya"))?.id; } catch (e) { /* penyimpanan diblokir */ }
+  if (!akun) return { pulih: false, buang() {} };
+  const semua = () => [...wadah.querySelectorAll("input, select, textarea")].filter(disimpan);
+  const isi = () => JSON.stringify(Object.fromEntries(semua().map((e) => [tanda(e), centang(e) ? e.checked : e.value])));
+  const kunci = `jm-draf:${akun}:${sidik(bagian + isi())}`;
+  let pulih = false;
+  try {
+    const d = JSON.parse(sessionStorage.getItem(kunci));
+    for (const e of d ? semua() : []) {
+      const v = d[tanda(e)];
+      if (v === undefined || (centang(e) ? e.checked === v : e.value === v) || (e.options && ![...e.options].some((o) => o.value === v))) continue;
+      if (centang(e)) e.checked = v; else e.value = v;
+      pulih = true;
+    }
+  } catch (e) { /* draf rusak diabaikan */ }
+  const simpan = () => { try { sessionStorage.setItem(kunci, isi()); } catch (e) { /* penuh */ } };
+  wadah.addEventListener("input", simpan); wadah.addEventListener("change", simpan);
+  return { pulih, buang() { wadah.removeEventListener("input", simpan); wadah.removeEventListener("change", simpan); try { sessionStorage.removeItem(kunci); } catch (e) { /* abaikan */ } } };
+}
+/* Tombol yang membuka dialog (data-*-nya) membedakan baris: alasan untuk baris A tidak boleh muncul di baris B. */
+let pemicu = "";
+globalThis.document?.addEventListener("click", (e) => { const b = e.target.closest?.("button, a"); if (b && !b.closest("dialog")) pemicu = JSON.stringify(b.dataset); }, true);
 /** Dialog formulir. kirim(data) dijalankan saat isian sah; dialog menutup bila berhasil. isiHtml() = isi tambahan di atas medan. */
 export function jendelaBorang({ judul, medan = [], tombol, kirim, ikonTombol = "centang", isiHtml = () => "" }) {
   const d = document.createElement("dialog"), id = "bo" + ++nomor;
   d.className = "jm-dlg bo-dlg"; d.setAttribute("aria-labelledby", id);
   d.innerHTML = `<form class="jm-form"><h2 id="${esc(id)}">${esc(judul)}</h2>${isiHtml()}<div class="jm-form-grid">${medan.map((m) => medanHtml(m)).join("")}</div><div class="bo-status" aria-live="polite"></div>
     <div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama">${ikon(ikonTombol, 16)}<span>${esc(tombol)}</span></button><button type="button" class="jm-tbl" data-tutup>${esc(t("jm.batal"))}</button></div></form>`;
-  d.addEventListener("click", (e) => { if (e.target.closest("[data-tutup]")) d.close(); });
+  let draf;
+  d.addEventListener("click", (e) => { if (e.target.closest("[data-tutup]")) { draf.buang(); d.close(); } });
   d.addEventListener("close", () => d.remove());
-  d.addEventListener("submit", async (e) => { e.preventDefault(); if (await kirimBorang(e.target, () => kirim(bacaBorang(e.target, medan), e.target))) d.close(); });
+  d.addEventListener("submit", async (e) => { e.preventDefault(); if (await kirimBorang(e.target, () => kirim(bacaBorang(e.target, medan), e.target))) { draf.buang(); d.close(); } });
   document.body.append(d); d.showModal();
+  draf = pasangDraf(d, JSON.stringify([location.pathname + location.search, judul, pemicu, d.querySelector("h2").parentElement.textContent]));
+  if (draf.pulih) d.querySelector(".bo-status").innerHTML = pesanHtml("info", t("bo.draf_pulih"));
   return d;
 }
 /** Batang capaian 0 sampai 100 tanpa lintasan; lebar lewat atribut SVG karena CSP menolak gaya sebaris. */

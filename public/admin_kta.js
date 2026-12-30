@@ -7,7 +7,7 @@ import { cariHtml } from "/inti/komponen.js";
 import { esc, api, nanti, debounce, hantuHtml, kosongHtml, galatHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
 import { panelIuranAdmin } from "/iuran_layar.js";
 
-const BARIS = 50;
+const BARIS = 50, MAKS_BANYAK = 50; // sama dengan batas server
 const JENIS = ["individu", "utama", "biasa", "luar biasa", "kehormatan"];
 const STATUS = ["belum", "tertunda", "aktif", "kedaluwarsa", "dicabut"];
 const DARI_ANGGOTA = { individu: "individu", utama: "utama", perusahaan: "biasa", organisasi: "biasa", koperasi: "biasa" };
@@ -20,12 +20,13 @@ const pilJenis = (j) => (j ? `<span class="jm-pil${j === "utama" ? " jm-pil-ok" 
 const akhirTahun = (th) => `${th}-12-31`;
 
 export function panelKta(panel) {
-  const S = { baris: [], saring: [], cari: "", status: "", urut: "", arah: 1, hal: 1, ctl: null, dlg: null };
+  const S = { baris: [], saring: [], cari: "", status: "", urut: "", arah: 1, hal: 1, ctl: null, pilih: new Set() };
   panel.innerHTML = `<p class="jm-bantu">${esc(t("adm.kta.catatan"))}</p>
     <div id="kRingkas"></div>
     <div class="jm-bar jm-adm-bar1">
       ${cariHtml({ id: "kCari", label: t("adm.kta.cari") })}
       <select data-ikon="status" class="jm-pilih" id="kStatus" aria-label="${esc(t("adm.kta.f.status"))}"><option value="">${esc(t("adm.kta.f.semua"))}</option>${STATUS.map((s) => `<option value="${s}">${esc(t("adm.kta.status." + s))}</option>`).join("")}</select>
+      <button type="button" class="jm-tbl jm-tbl-utama" data-k="banyak" id="kBanyak" hidden></button>
       <button type="button" class="jm-tbl" data-k="massal">${ikon("kalender", 18)}${esc(t("adm.kta.massal"))}</button>
       <a class="jm-tbl" href="/api/admin/kta?format=csv" download>${ikon("csv", 18)}${esc(t("adm.kta.csv"))}</a>
     </div>
@@ -44,8 +45,10 @@ export function panelKta(panel) {
     $("kIsi").innerHTML = hantuHtml(4);
     try {
       const [a, k] = await Promise.all([api("/api/admin/anggota-meti", { signal: S.ctl.signal }), api("/api/admin/kta", { signal: S.ctl.signal })]);
-      nanti(() => { gabung(a.baris || [], k.baris || []); saring(); gambar(); });
-    } catch (e) { if (e.name !== "AbortError") $("kIsi").innerHTML = galatHtml(e.kode || "umum"); }
+      nanti(() => { gabung(a.baris || [], k.baris || []); S.pilih = new Set([...S.pilih].filter((id) => S.baris.some((r) => r.id === id && r.st === "belum"))); saring(); gambar(); });
+    } catch (e) {
+      if (e.name !== "AbortError") $("kIsi").innerHTML = ["tidak_ditemukan", "tidak-ada"].includes(e.kode) ? kosongBasis() : galatHtml(e.kode || "umum");
+    }
   }
   function gabung(anggota, kta) {
     const peta = new Map(kta.map((k) => [k.anggota_id, k]));
@@ -58,26 +61,36 @@ export function panelKta(panel) {
     const nilai = { nama: (r) => r.nama.toLowerCase(), status: (r) => URUT_RANK[r.st], berlaku: (r) => r.kta?.berlaku_sampai || "", nomor: (r) => r.kta?.nomor_kta || "" }[S.urut];
     S.saring.sort(nilai ? (x, y) => (nilai(x) > nilai(y) ? 1 : nilai(x) < nilai(y) ? -1 : 0) * S.arah : (x, y) => URUT_RANK[x.st] - URUT_RANK[y.st] || x.nama.localeCompare(y.nama));
   }
+  // prasyarat KTA adalah basis anggota: tunjuk ke sana, jangan "tidak ada yang cocok"
+  const kosongBasis = () => `<div class="jm-kosong">${ikon("info", 32)}<p>${esc(t("akg.daftar_kosong"))}</p><a class="jm-tbl" href="/admin?tab=anggota&amp;bagian=muat" data-ke="anggota">${ikon("unggah", 16)}<span>${esc(t("akg.t.muat"))}</span></a></div>`;
+  function tandaPilih() {
+    const b = $("kBanyak");
+    b.hidden = !S.pilih.size;
+    b.innerHTML = `${ikon("tambah", 18)}<span>${esc(t("adm.kta.banyak", { n: angka(S.pilih.size) }))}</span>`;
+  }
   const hitung = (st) => S.baris.filter((r) => r.st === st).length;
   function gambar() {
     $("kRingkas").innerHTML = `<ul class="kta-ubin">${[["adm.kta.r.total", S.baris.length], ["adm.kta.r.aktif", hitung("aktif")], ["adm.kta.r.tertunda", hitung("tertunda")], ["adm.kta.r.lewat", hitung("kedaluwarsa")], ["adm.kta.r.cabut", hitung("dicabut")]]
       .map(([k, n]) => `<li><b>${esc(angka(n))}</b><span>${esc(t(k))}</span></li>`).join("")}</ul>`;
     const n = S.saring.length, maks = Math.max(1, Math.ceil(n / BARIS));
     S.hal = Math.min(S.hal, maks);
-    if (!n) { $("kIsi").innerHTML = kosongHtml("adm.kta.kosong"); return; }
+    tandaPilih();
+    if (!n) { $("kIsi").innerHTML = S.baris.length ? kosongHtml("adm.kta.kosong") : kosongBasis(); return; }
     const th = (kunci, k) => (k
       ? `<th scope="col" aria-sort="${S.urut === k ? (S.arah > 0 ? "ascending" : "descending") : "none"}"><button type="button" class="jm-adm-urut" data-k="urut" data-u="${k}">${esc(t(kunci))}</button></th>`
       : `<th scope="col">${esc(t(kunci))}</th>`);
     const hal = S.saring.slice((S.hal - 1) * BARIS, S.hal * BARIS);
     const isi = { sumber: (r) => r.jenisAng, nomor: (r) => r.kta?.nomor_kta, jenis: (r) => r.kta, berlaku: (r) => r.kta?.berlaku_sampai, akun: (r) => r.kta?.akun_surel };
     const ada = Object.fromEntries(Object.entries(isi).map(([k, f]) => [k, hal.some(f)]));
+    const pilihan = hal.filter((r) => r.st === "belum"); // kotak centang hanya untuk yang bisa diterbitkan sekaligus
+    const cekHtml = (id, label, ya) => `<label class="jm-ag-cek"><input type="checkbox" data-pilih="${esc(id)}"${ya ? " checked" : ""} aria-label="${esc(label)}"></label>`;
     const baris = hal.map((r) => {
       const k = r.kta, L = (kunci) => `data-l="${esc(t(kunci))}"`;
       const aksi = (a, kunci, ik) => `<button type="button" class="jm-tbl jm-tbl-kecil${a === "cabut" || a === "tolak" ? " jm-tbl-bahaya" : ""}" data-k="${a}" data-id="${esc(r.id)}" title="${esc(t(kunci))}" aria-label="${esc(t("adm.kta.a.untuk", { aksi: t(kunci), nama: r.nama }))}">${ikon(ik, 18)}</button>`;
       const tombol = r.st === "belum" || r.st === "dicabut" ? aksi("terbit", "adm.kta.a.terbit", "tambah")
         : r.st === "tertunda" ? aksi("setujui", "adm.kta.a.setujui", "centang") + aksi("tolak", "adm.kta.a.tolak", "silang")
         : aksi("perpanjang", "adm.kta.a.perpanjang", "kalender") + aksi("cabut", "adm.kta.a.cabut", "blokir");
-      return `<tr><td ${L("adm.kta.k.nama")}><strong>${esc(r.nama)}</strong>${r.instansi ? `<br><small>${esc(r.instansi)}</small>` : ""}</td>
+      return `<tr>${pilihan.length ? `<td ${L("adm.kta.k.pilih")}>${r.st === "belum" ? cekHtml(r.id, t("adm.kta.pilih", { nama: r.nama }), S.pilih.has(r.id)) : ""}</td>` : ""}<td ${L("adm.kta.k.nama")}><strong>${esc(r.nama)}</strong>${r.instansi ? `<br><small>${esc(r.instansi)}</small>` : ""}</td>
         ${ada.sumber ? `<td ${L("adm.kta.k.sumber")}>${pilJenis(r.jenisAng)}</td>` : ""}${ada.nomor ? `<td ${L("adm.kta.k.nomor")}>${esc(k?.nomor_kta || "-")}</td>` : ""}
         ${ada.jenis ? `<td ${L("adm.kta.k.jenis")}>${k ? `<span class="jm-pil">${esc(labelJenis(k.jenis))}</span>` : "-"}</td>` : ""}
         <td ${L("adm.kta.k.status")}><span class="jm-pil ${NADA[r.st]}">${esc(t("adm.kta.status." + r.st))}</span></td>
@@ -85,7 +98,7 @@ export function panelKta(panel) {
         ${ada.akun ? `<td ${L("adm.kta.k.akun")}>${esc(k?.akun_surel || "-")}</td>` : ""}
         <td ${L("adm.kta.k.aksi")}><span class="jm-adm-acts">${tombol}${k?.ada_bukti && r.st === "tertunda" ? `<a class="jm-tbl jm-tbl-kecil" href="/api/admin/kta/${k.id}/bukti" download title="${esc(t("adm.kta.a.bukti"))}" aria-label="${esc(t("adm.kta.a.bukti"))}">${ikon("unduh", 18)}</a>` : ""}</span></td></tr>`;
     }).join("");
-    $("kIsi").innerHTML = `<div class="jm-gulir"><table class="jm-tabel jm-adm-tabel"><thead><tr>${th("adm.kta.k.nama", "nama")}${ada.sumber ? th("adm.kta.k.sumber") : ""}${ada.nomor ? th("adm.kta.k.nomor", "nomor") : ""}${ada.jenis ? th("adm.kta.k.jenis") : ""}${th("adm.kta.k.status", "status")}${ada.berlaku ? th("adm.kta.k.berlaku", "berlaku") : ""}${ada.akun ? th("adm.kta.k.akun") : ""}${th("adm.kta.k.aksi")}</tr></thead><tbody>${baris}</tbody></table></div>
+    $("kIsi").innerHTML = `<div class="jm-gulir"><table class="jm-tabel jm-adm-tabel"><thead><tr>${pilihan.length ? `<th scope="col" data-urut="tidak">${cekHtml("*", t("adm.kta.pilih_semua"), pilihan.every((r) => S.pilih.has(r.id)))}</th>` : ""}${th("adm.kta.k.nama", "nama")}${ada.sumber ? th("adm.kta.k.sumber") : ""}${ada.nomor ? th("adm.kta.k.nomor", "nomor") : ""}${ada.jenis ? th("adm.kta.k.jenis") : ""}${th("adm.kta.k.status", "status")}${ada.berlaku ? th("adm.kta.k.berlaku", "berlaku") : ""}${ada.akun ? th("adm.kta.k.akun") : ""}${th("adm.kta.k.aksi")}</tr></thead><tbody>${baris}</tbody></table></div>
       ${paginasiHtml({ hal: S.hal, total: n, per: BARIS, satuan: "jm.pag.u.anggota" })}`;
   }
 
@@ -103,6 +116,8 @@ export function panelKta(panel) {
         ${tgl(akhirTahun(tahunIni))}
         ${aksi === "terbit" && !k?.akun_id ? `<div class="jm-medan"><label for="dAkun">${esc(t("adm.kta.f.akun"))}</label><input class="jm-isian" id="dAkun" type="email" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="120"><span class="jm-bantu">${esc(t("adm.kta.f.akun_bantu"))}</span></div>` : ""}
         ${kaki(aksi === "terbit" ? "adm.kta.a.terbit" : "adm.kta.a.setujui")}`;
+    } else if (aksi === "banyak") {
+      isi = `${kepala("adm.kta.d.banyak")}<p class="jm-bantu">${esc(t("adm.kta.d.banyak_isi", { n: angka(S.pilih.size) }))}</p>` + tgl(akhirTahun(tahunIni + 1)) + kaki("adm.kta.a.terbit");
     } else if (aksi === "perpanjang") {
       const th = Number((k?.berlaku_sampai || "").slice(0, 4)) || tahunIni;
       isi = `${kepala("adm.kta.d.perpanjang")}${tgl(akhirTahun(Math.max(th, tahunIni) + 1))}${kaki("adm.kta.a.perpanjang")}`;
@@ -120,7 +135,7 @@ export function panelKta(panel) {
     const f = e.target, aksi = f.dataset.aksi, r = S.baris.find((x) => x.id === f.dataset.id);
     const v = (id) => f.querySelector("#" + id)?.value.trim() || "";
     const tgl = v("dBerlaku");
-    if (["terbit", "setujui", "perpanjang", "massal"].includes(aksi) && !tgl) { f.querySelector("#dPesan").innerHTML = pesanHtml("galat", galatTeks("masukan_salah")); return; }
+    if (["terbit", "setujui", "perpanjang", "massal", "banyak"].includes(aksi) && !tgl) { f.querySelector("#dPesan").innerHTML = pesanHtml("galat", galatTeks("masukan_salah")); return; }
     const kirim = f.querySelector("#dKirim");
     kirim.disabled = true; kirim.setAttribute("aria-busy", "true");
     try {
@@ -138,6 +153,14 @@ export function panelKta(panel) {
         }
         d = await api("/api/admin/kta/masa", { metode: "POST", badan });
       }
+      else if (aksi === "banyak") {
+        d = await api("/api/admin/kta/banyak", { metode: "POST", badan: { ids: [...S.pilih], berlaku_sampai: tgl } });
+        const lewat = d.hasil.filter((x) => x.status !== "terbit");
+        S.pilih.clear(); dlg.close(); muat();
+        $("kPesan").innerHTML = pesanHtml("ok", t("adm.kta.banyak_ok", { n: angka(d.hasil.length - lewat.length) }))
+          + (lewat.length ? `<p class="jm-bantu">${esc(t("adm.kta.banyak_lewat", { n: angka(lewat.length) }))}</p><ul>${lewat.map((x) => `<li>${esc(x.nama || x.id)}: ${esc(t("adm.kta.lewat." + x.status))}</li>`).join("")}</ul>` : "");
+        return;
+      }
       else d = await api("/api/admin/kta/" + r.kta.id, { metode: "PATCH", badan: { aksi, ...(aksi === "setujui" ? { jenis: v("dJenis"), berlaku_sampai: tgl } : {}), ...(aksi === "perpanjang" ? { berlaku_sampai: tgl } : {}) } });
       dlg.close();
       kabari("ok", aksi === "massal" ? t("adm.kta.massal_ok", { n: angka(d.diubah) }) : t("adm.kta.berhasil"));
@@ -152,7 +175,16 @@ export function panelKta(panel) {
     const ph = e.target.closest("[data-hal]");
     if (ph) { S.hal = +ph.dataset.hal; sorotHalaman(ph, S.hal); nanti(gambar); return; }
     const b = e.target.closest("[data-k]");
-    if (!b) { if (e.target.closest("[data-aksi=ulang]")) muat(); return; }
+    if (!b) {
+      const c = e.target.closest("input[data-pilih]");
+      if (c) {
+        const ids = c.dataset.pilih === "*" ? [...panel.querySelectorAll("input[data-pilih]")].map((x) => x.dataset.pilih).filter((x) => x !== "*") : [c.dataset.pilih];
+        for (const id of ids) if (!c.checked) S.pilih.delete(id); else if (S.pilih.size < MAKS_BANYAK) S.pilih.add(id);
+        for (const x of panel.querySelectorAll("input[data-pilih]")) if (x.dataset.pilih !== "*") x.checked = S.pilih.has(x.dataset.pilih);
+        tandaPilih();
+      } else if (e.target.closest("[data-aksi=ulang]")) muat();
+      return;
+    }
     const k = b.dataset.k;
     if (k === "urut") { S.arah = S.urut === b.dataset.u ? -S.arah : 1; S.urut = b.dataset.u; nanti(() => { saring(); gambar(); }); return; }
     bukaDialog(k, S.baris.find((x) => x.id === b.dataset.id));

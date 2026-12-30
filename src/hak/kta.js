@@ -5,8 +5,9 @@ import { ADM_HAK, baca, gerbangAdm, gerbangMasuk, ip16, salah, tanpaTabel, terje
 // Hasil null = migrasi 0017 belum diterapkan (rute membalas 503). Satu baris per anggota; jejak ikut satu batch dengan tulisnya.
 export const JENIS_KTA = ["individu", "utama", "biasa", "luar biasa", "kehormatan"];
 const KODE_KTA = { individu: "IND", utama: "UTM", biasa: "BSA", "luar biasa": "LBS", kehormatan: "KHR" };
-const KOLOM_KTA = "id, akun_id, anggota_id, nomor_kta, tahun_masuk, jenis, nama_cetak, instansi, berlaku_sampai, status, foto_kunci, bukti_kunci, nonce, dibuat, diubah, " +
-  "CASE WHEN status = 'aktif' AND berlaku_sampai IS NOT NULL AND berlaku_sampai < date('now') THEN 'kedaluwarsa' ELSE status END AS status_ef";
+// Kartu aktif yang lewat tanggal = kedaluwarsa; kolom status di tabel tidak pernah diubah sendiri.
+export const STATUS_EF = "CASE WHEN status = 'aktif' AND berlaku_sampai IS NOT NULL AND berlaku_sampai < date('now') THEN 'kedaluwarsa' ELSE status END";
+const KOLOM_KTA = "id, akun_id, anggota_id, nomor_kta, tahun_masuk, jenis, nama_cetak, instansi, berlaku_sampai, status, foto_kunci, bukti_kunci, nonce, dibuat, diubah, " + STATUS_EF + " AS status_ef";
 const RE_TGL_KTA = /^\d{4}-\d{2}-\d{2}$/;
 export const tglSah = (s) => RE_TGL_KTA.test(String(s)) && new Date(s + "T00:00:00Z").toISOString().slice(0, 10) === s;
 const jejakKta = (env, akun, aksi, barisId, ringkas, ip) =>
@@ -60,7 +61,7 @@ export async function ktaSetBerkas(env, akun, kolom, kunci) {
 // Verifikasi publik: hanya kolom yang boleh tampil + nonce (untuk pencocokan token; rute tidak meneruskannya). Klaim tertunda = tak ada.
 export async function ktaPublik(env, id) {
   return tanpaTabel(async () => (await env.DB.prepare(
-    "SELECT id, nama_cetak, jenis, berlaku_sampai, nonce, CASE WHEN status = 'aktif' AND berlaku_sampai IS NOT NULL AND berlaku_sampai < date('now') THEN 'kedaluwarsa' ELSE status END AS status_ef FROM kta WHERE id = ? AND status <> 'tertunda'")
+    `SELECT id, nama_cetak, jenis, berlaku_sampai, nonce, ${STATUS_EF} AS status_ef FROM kta WHERE id = ? AND status <> 'tertunda'`)
     .bind(id).first()) ?? false);
 }
 

@@ -167,3 +167,6 @@ if (typeof document !== "undefined") {
   });
   document.addEventListener("click", (e) => { const l = e.target.closest?.('[role="tablist"]'); if (l) queueMicrotask(() => l.isConnected && putar(l)); });
 }
+
+/** Isian kotak kode: kode polos, atau alamat penuh dari QR tiket (pemindai genggam mengetik seluruh alamatnya). */
+export const kodeTiket = (v) => { const s = v.trim(), i = s.indexOf("#"); return (i < 0 ? null : new URLSearchParams(s.slice(i + 1)).get("kode")) ?? s; };

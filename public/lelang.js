@@ -2,8 +2,10 @@
    INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
+import { pasangBasi } from "/inti/umur.js";
+import { pasangTerbitan, RE_LELANG } from "/inti/kabar_resmi.js";
 import { hantuHtml } from "/inti/umum.js";
-import { t } from "/i18n.js";
+import { t, tanggal } from "/i18n.js";
 import { ubinHtml, tampilGalat } from "/analisis.js";
 import { D, muat, baris, num, tanpaKabar } from "/lelang_umum.js";
 
@@ -27,7 +29,7 @@ function kepala() {
 const muatTab = (k) => () => siap.get(k) ?? siap.set(k, (async () => {
   const p = $("pn-" + k);
   p.innerHTML = hantuHtml(3);
-  try { p.replaceChildren(); await (await import(MOD[k])).mulai(p); } catch (e) { console.error(e); siap.delete(k); throw e; }
+  try { p.replaceChildren(); await (await import(MOD[k])).mulai(p); if (["putaran", "pemenang", "harga"].includes(k)) pasangBasi(p.firstElementChild, D.lel.dibangun_pada, (n) => t("umur.basi", { tanggal: tanggal(D.lel.dibangun_pada), n: num(n) }), 30); if (k === "papan") { const baru = document.createElement("div"); p.prepend(baru); pasangTerbitan(baru, { judul: "kbl.lel.j", saring: (x) => !x.aturan && RE_LELANG.test(x.judul) }); } } catch (e) { console.error(e); siap.delete(k); throw e; }
 })()).get(k);
 
 async function mulai() {

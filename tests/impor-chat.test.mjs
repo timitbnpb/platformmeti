@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { deflateRawSync } from "node:zlib";
-import { bacaZip, pilihChat, teksDokumen, uraiChat, ringkas, kenali, samarkan, tanggalDi, namaPengirim } from "../public/inti/impor_chat.js";
+import { bacaZip, pilihChat, teksDokumen, uraiChat, ringkas, kenali, butirTempel, samarkan, tanggalDi, namaPengirim } from "../public/inti/impor_chat.js";
 
 /* ---------- pembuat zip kecil untuk uji ---------- */
 const enc = new TextEncoder();
@@ -145,4 +145,19 @@ test("tanggalDi: nama bulan dua bahasa, rentang, d/m/yyyy, tanggal mustahil dito
   assert.equal(tanggalDi("batas 07/01/2027", 2026), "2027-01-07");
   assert.equal(tanggalDi("31 Februari 2027", 2026), "");
   assert.equal(tanggalDi("tanpa tanggal", 2026), "");
+});
+
+test("tempel satu pesan: jenis dikenali, yang tidak dikenali menjadi acara atau berita, surel dan telepon tersamar", () => {
+  const w = Date.UTC(2026, 11, 30, 10);
+  assert.equal(butirTempel("Perpres 112 Tahun 2022 sudah terbit, mohon dibaca", w).jenis, "regulasi");
+  const a = butirTempel("Undangan rapat anggota 12 Januari 2027 pukul 09.00, konfirmasi ke ani@example.org atau 081234567890", w);
+  assert.deepEqual([a.jenis, a.tanggal, a.jam], ["acara", "2027-01-12", "09:00"]);
+  assert.doesNotMatch(a.teks + a.judul, /example\.org|0812/);
+  assert.equal(butirTempel("Halo semua, ada kabar baru", w).jenis, "berita");
+});
+
+test("undangan panjang: tanggal dan tautan di paruh kedua tetap terbaca, uraiannya saja yang dibatasi", () => {
+  const a = butirTempel("Undangan seminar energi. " + "Uraian acara. ".repeat(180) + "Jadwal 12 Januari 2027 pukul 09.00, daftar di https://contoh.or.id/daftar", Date.UTC(2026, 11, 30, 10));
+  assert.deepEqual([a.jenis, a.tanggal, a.jam, a.tautan], ["acara", "2027-01-12", "09:00", "https://contoh.or.id/daftar"]);
+  assert.equal(a.teks.length, 2000);
 });

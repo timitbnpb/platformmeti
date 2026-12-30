@@ -54,3 +54,8 @@ test("B51: baris yang dilebur ke baris lain (id_lama) tidak dihitung hilang", as
   const b = beda([{ id: "a", nama: "A" }, { id: "b", nama: "A" }, { id: "c", nama: "C" }], [{ id: "a", nama: "A", id_lama: ["b"] }]);
   assert.equal(b.hilang, 1); assert.equal(b.contoh.find((x) => x.jenis === "hilang").id, "c");
 });
+
+test("B51: tiap kumpulan yang tampil punya judul, bukan nama berkas", () => {
+  const kunci = baca("public/i18n/id.json");
+  assert.deepEqual(baca("public/data/perubahan_data.json").kumpulan.filter((k) => !k.judul?.id && !kunci["br2.kp." + k.berkas.replace(/\.json$/, "")]).map((k) => k.berkas), []);
+});

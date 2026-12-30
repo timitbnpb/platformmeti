@@ -87,6 +87,24 @@ export function periksaIsian(kode, isi, cara) {
   return { isi: hasil, galat };
 }
 
+/* ---------- pemilih jenis (dipakai /isi-data dan tab admin Isian) ---------- */
+// kata yang biasa dipakai orang tetapi tidak ada di nama jenisnya
+const SINONIM = { regulasi: "aturan hukum perpres permen uu", lelang: "tender pengadaan", tkdn_produk: "pabrik industri", penyedia_teknologi: "vendor pemasok pabrik", kawasan_industri: "pabrik", peristiwa_ebt: "berita kabar", proyek: "pembangkit plts pltb plta pltp", pendanaan: "kredit modal investor", organisasi: "lembaga perusahaan asosiasi", kalender_rilis: "kalender", galeri: "gambar" };
+/** Kode jenis yang label, kode, atau sinonimnya memuat semua kata di `q`. q kosong = semua. */
+export function cariJenis(q, label) {
+  const kata = String(q ?? "").toLowerCase().split(/\s+/).filter(Boolean);
+  return [...SPEK.keys()].filter((k) => { const s = `${label(k)} ${k.replace(/_/g, " ")} ${SINONIM[k] ?? ""}`.toLowerCase(); return kata.every((x) => s.includes(x)); });
+}
+const TERAKHIR = "jm-isian-terakhir";
+/** Jenis yang terakhir dibuka di perangkat ini, paling baru dulu, paling banyak empat. */
+export function jenisTerakhir(toko) {
+  try { const a = JSON.parse(toko.getItem(TERAKHIR)); return Array.isArray(a) ? a.filter((k) => SPEK.has(k)).slice(0, 4) : []; } catch { return []; }
+}
+export function catatJenis(toko, kode) {
+  if (!SPEK.has(kode)) return;
+  try { toko.setItem(TERAKHIR, JSON.stringify([kode, ...jenisTerakhir(toko).filter((k) => k !== kode)].slice(0, 4))); } catch { /* penyimpanan diblokir */ }
+}
+
 const ambil = (akar, jalur) => jalur.reduce((o, k) => o?.[k], akar);
 const pasang = (akar, jalur, v) => (jalur.length ? { ...akar, [jalur[0]]: pasang(akar?.[jalur[0]] ?? {}, jalur.slice(1), v) } : v);
 const cariBaris = (b, data, id) => (ambil(data, b.jalur) || []).find((x) => String(x[b.kunci]) === String(id));

@@ -208,6 +208,22 @@ const RE_ACARA = /\b(webinar|seminar|konferensi|lokakarya|workshop|fgd|diskusi p
 const RE_KONTAK = /\b(?:minta|ada yang punya|punya|butuh|share|bagi|tolong)\b[^.?!\n]{0,40}\b(?:kontak|nomor|no\.? ?(?:hp|wa|telp|telepon)|email|surel|contact|narahubung|pic)\b|\b(?:contact|number|email)\b[^.?!\n]{0,30}\bplease\b/i;
 const JENIS_BERKAS = { pdf: "dokumen", docx: "dokumen", xlsx: "dokumen", pptx: "dokumen", csv: "dokumen", jpg: "foto", jpeg: "foto", png: "foto", webp: "foto" };
 
+const judulDari = (teks) => (teks.split("\n").map((b) => b.replace(RE_URL, "").replace(/\s+/g, " ").trim()).find(Boolean) || "").slice(0, 140);
+function dasarButir(id, p, samar) {
+  // tanggal, jam, dan tautan dibaca dari pesan utuh; hanya uraiannya yang dibatasi
+  const utuh = samar(p.teks), tahun = new Date(p.waktu).getUTCFullYear();
+  return { id, waktu: p.waktu, judul: judulDari(utuh), teks: utuh.slice(0, 2000), tautan: tautanDi(utuh)[0] || "", tanggal: tanggalDi(utuh, tahun), jam: jamDi(utuh), berkas: null, isi: {} };
+}
+/** Satu pesan tempelan (bukan ekspor chat) menjadi satu butir acara, berita, regulasi, atau tender. Yang tidak dikenali:
+    acara bila menyebut tanggal, selain itu berita; layar membolehkan jenisnya diganti. Surel dan telepon sudah disamarkan. */
+export function butirTempel(teks, waktu) {
+  const p = { pengirim: "-", jenis: "teks", teks: String(teks).replace(ARAH, ""), waktu };
+  const b = kenali([p])[0];
+  if (b && b.jenis !== "kontak") return b;
+  const d = dasarButir(0, p, penyamar());
+  return { ...d, jenis: d.tanggal ? "acara" : "berita" };
+}
+
 /** Butir usulan dari percakapan: { id, jenis: acara|berita|regulasi|dokumen|foto|tender|kontak, waktu, judul, teks, tautan, tanggal, jam, berkas, isi }.
     judul dan teks sudah disamarkan; pengirim tidak ikut. Satu pesan paling banyak satu butir; tautan dan berkas yang sama hanya sekali.
     ponytail: pengenal kata kunci sederhana; yang lolos tetap diperiksa admin satu per satu, yang terlewat diisi lewat /isi-data. */
@@ -215,8 +231,7 @@ export function kenali(pesan) {
   const samar = penyamar(namaPengirim(pesan)), butir = [], sudah = new Set();
   for (const [id, p] of pesan.entries()) {
     if (!p.pengirim || !["teks", "lampiran"].includes(p.jenis)) continue;
-    const teks = samar(p.teks).slice(0, 2000), tahun = new Date(p.waktu).getUTCFullYear(), tautan = tautanDi(teks)[0] || "";
-    const dasar = { id, waktu: p.waktu, judul: (teks.split("\n").map((b) => b.replace(RE_URL, "").replace(/\s+/g, " ").trim()).find(Boolean) || "").slice(0, 140), teks, tautan, tanggal: tanggalDi(teks, tahun), jam: jamDi(teks), berkas: null, isi: {} };
+    const dasar = dasarButir(id, p, samar), { teks, tautan } = dasar;
     if (p.jenis === "lampiran") {
       const jenis = JENIS_BERKAS[ekstensi(p.berkas)];
       if (jenis && !sudah.has(p.berkas)) { sudah.add(p.berkas); butir.push({ ...dasar, jenis, berkas: p.berkas, judul: dasar.judul || (jenis === "dokumen" ? p.berkas.replace(/^\d{6,}-|\.[a-z0-9]+$/gi, "").replace(/[_-]+/g, " ").slice(0, 140) : "") }); }

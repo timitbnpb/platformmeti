@@ -1,12 +1,13 @@
 /* /admin: tab Kesegaran data (G1). Membaca kesegaran.json, riwayat/perubahan_terbaru.json, dan konsistensi.json; tanpa panggilan server.
    Status: segar (hijau) / perlu diperbarui (kuning) / basi (merah) menurut ambang tiap dataset; grafik perubahan punya tooltip bersama. */
 import { segarkan } from "/inti/kesegaran.js";
-import { t, angka, tanggal } from "/i18n.js";
+import { t, angka, tanggal, tanggalDariUnix, jam } from "/i18n.js";
 import { esc, nanti, hantuHtml, kosongHtml, ikon } from "/inti/umum.js";
 import { data, kepalaTab, ubinKepala, keadaan } from "/admin_umum.js";
 import { exHtml, sumberHtml } from "/inti/komponen.js";
 import { batangHtml, pasangBar } from "/analisis.js";
 import { IKON_DS } from "/inti/riwayat.js";
+import { belumAda, kabarLangsung, alamatIsian } from "/inti/kabar_resmi.js";
 
 for (const [id, href] of [["analisisCss", "/analisis.css"]]) if (!document.getElementById(id)) document.head.append(Object.assign(document.createElement("link"), { id, rel: "stylesheet", href }));
 
@@ -20,6 +21,20 @@ const KONS_KELAS = { ok: "segar", bad: "basi", warn: "perlu" };
 function konsItem(k, v, gagal) {
   const ket = !v ? "ok" : gagal.has(k) ? "bad" : "warn";
   return `<li><b>${esc(angka(v))}</b><span>${esc(t("kes.kons." + k))}</span><span class="jm-rw-st jm-rw-${KONS_KELAS[ket]}">${esc(t("kes.kons.s." + ket))}</span></li>`;
+}
+
+/* Pengambil otomatis di server (src/kabar_langsung.js): sumber mana yang menjawab, dan peraturan baru yang menunggu dimasukkan orang. */
+const JAM = 3600e3;
+const pilBot = (s, kini) => { const st = !s.cek ? "perlu" : s.status !== "ok" ? "basi" : kini - s.ok > Math.max(48, s.tiap * 3) * JAM ? "perlu" : "segar"; return [st, t(!s.cek ? "kbl.adm.nanti" : s.status === "ok" ? "kbl.adm.jalan" : s.status === "robots" || s.status.startsWith("http 403") ? "kbl.adm.tolak" : "kbl.adm.gagal")]; };
+async function botHtml() {
+  let d, reg; try { [d, reg] = await Promise.all([kabarLangsung(), data("regulasi").catch(() => null)]); } catch { return ""; }
+  if (!d.sumber) return "";
+  const kini = Date.now(), jalan = d.sumber.filter((s) => s.status === "ok").length, tinjau = reg ? d.resmi.filter(belumAda(reg.baris)) : [];
+  const K = ["sumber", "status", "cek", "dapat"], barisHtml = (s) => { const [st, teks] = pilBot(s, kini); return `<tr><td data-l="${esc(t("kbl.adm.k.sumber"))}">${esc(s.nama)}</td><td data-l="${esc(t("kbl.adm.k.status"))}"><span class="jm-rw-st jm-rw-${esc(st)}">${esc(teks)}</span></td><td class="jm-rw-nw" data-l="${esc(t("kbl.adm.k.cek"))}">${s.cek ? `${esc(tanggal(tanggalDariUnix(s.cek / 1000)))} ${esc(jam(s.cek / 1000))}` : "-"}</td><td data-l="${esc(t("kbl.adm.k.dapat"))}">${s.n == null ? "-" : esc(angka(s.n))}</td></tr>`; };
+  const antre = tinjau.length ? exHtml({ ikon: "regulasi", topik: t("kbl.adm.t.ey"), tingkat: "h3", judulHtml: esc(t("kbl.reg.j", { n: angka(tinjau.length) })), subHtml: esc(t("kbl.adm.t.sub")),
+    isiHtml: `<ul class="jm-rw-kons">${tinjau.map((x) => `<li><span><a class="jm-taut" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(x.judul)}</span></a></span><a class="jm-tbl jm-tbl-kecil" href="${esc(alamatIsian(x))}">${ikon("tambah", 16)}<span>${esc(t("kbl.adm.t.isi"))}</span></a></li>`).join("")}</ul>` }) : "";
+  return antre + exHtml({ id: "ex-bot", ikon: "jejak", topik: t("kbl.adm.ey"), tingkat: "h3", judulHtml: esc(t("kbl.adm.j", { n: angka(jalan), m: angka(d.sumber.length) })), subHtml: esc(t("kbl.adm.sub")), aksiHtml: d.kurs ? sumberHtml(esc(t("kbl.adm.kurs", { n: angka(d.kurs.usd_idr), tgl: tanggal(d.kurs.tanggal) }))) : "",
+    isiHtml: `<div class="jm-gulir"><table class="jm-tabel jm-adm-tabel-k"><thead><tr>${K.map((k) => `<th scope="col">${esc(t("kbl.adm.k." + k))}</th>`).join("")}</tr></thead><tbody>${d.sumber.map((s) => barisHtml(s)).join("")}</tbody></table></div>` });
 }
 
 export async function panelKesegaran(panel) {
@@ -63,7 +78,8 @@ export async function panelKesegaran(panel) {
       gagalHtml = exHtml({ ikon: "peringatan", topik: t("kes.gagal.ey"), tingkat: "h3", judulHtml: esc(t("kes.gagal.j", { n: "\u0001" })).replace("\u0001", `<span class="jm-hl">${esc(angka(gg.length))}</span>`), subHtml: esc(t("kes.gagal.sub")),
         isiHtml: gg.length ? `<ul class="jm-rw-kons">${gg.map((x) => `<li><b>${esc(angka(x.n))}</b><span>${esc(x.kode)}</span><span class="jm-rw-st jm-rw-basi">${esc(t("kes.gagal.n", { n: angka(x.n) }))}</span></li>`).join("")}</ul>` : kosongHtml("kes.gagal.kosong") });
     }
-    badan.innerHTML = `${tabel}${gagalHtml}${grafik}${kon}`;
+    badan.innerHTML = '<div id="kBot"></div>' + tabel + gagalHtml + grafik + kon;
+    botHtml().then((h) => { const w = badan.querySelector("#kBot"); if (w) w.innerHTML = h; });
     const g = badan.querySelector("#kGraf");
     if (g) {
       pasangBar(g);

@@ -188,3 +188,12 @@ test("daftar peserta admin memuat jam hadir", async () => {
   assert.equal(d.peserta.filter((x) => x.hadir_pada).length, 5);
   assert.equal(d.peserta.find((x) => x.status === "batal").hadir_pada, null);
 });
+
+test("kotak kode tiket menerima kode polos maupun alamat penuh dari QR, di ketiga layar pencatatan hadir", async () => {
+  const baca = (f) => readFileSync(new URL("../public/" + f, import.meta.url), "utf8"), u = baca("inti/umum.js"), i = u.indexOf("export const kodeTiket");
+  const { kodeTiket } = await import("data:text/javascript," + encodeURIComponent(u.slice(i)));
+  assert.equal(kodeTiket(" ab.cd-1 "), "ab.cd-1");
+  assert.equal(kodeTiket("https://direktori.metiires.or.id/event/acara-satu#kode=" + encodeURIComponent("a+b/c=")), "a+b/c=");
+  for (const f of ["admin_event.js", "acara.js", "event_pembuat.js"]) { const s = baca(f); assert.match(s, /kode = kodeTiket\(/, f); assert.match(s, /id="(?:evKode|acKode|evPbKode)"[^>]*maxlength="300"/, f); }
+  assert.match(baca("event_detail.js"), /\/event\/\$\{encodeURIComponent\(slug\)\}#kode=/, "QR memuat alamat halaman acara");
+});

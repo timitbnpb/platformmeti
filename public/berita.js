@@ -2,6 +2,7 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
 import { khUbin } from "/inti/kh.js";
 import { pasangBasi } from "/inti/umur.js";
+import { pasangTerbitan, RE_LELANG } from "/inti/kabar_resmi.js";
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, nanti, debounce, hantuHtml, galatHtml, ikon, fotoBerita, saatDekat } from "/inti/umum.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml, exHtml, sumberHtml, unduhRegHtml, bagikanHtml } from "/inti/komponen.js";
@@ -27,6 +28,8 @@ let TAMPIL = "kartu"; // daftar atau kartu, diingat inti/tampilan.js
 let DIBANGUN = "", PRG = [], REG = [], B = null, V = null, FOTO = {}, ORG = new Map(), SEKARANG = Date.now();
 
 const umur = (iso) => (SEKARANG - Date.parse(iso)) / HARI;
+/** Jumlah 30 hari sampai berita terakhir: hitungan yang sama dengan grafik volume, supaya satu halaman tidak menulis dua angka. */
+const n30 = (xs) => jumlahJendela(xs, "hari", B[0].terbit);
 const tek = (k) => label("brt.tek.", k);
 const baris = () => (S.tab === "berita" ? B : V);
 
@@ -132,7 +135,7 @@ function gambarRekap() {
     isiHtml: `<div class="brt-rk">${r.kelompok.map((k) => `<section><h3>${esc(k.id === "lain" ? t("brt.rk.lain") : t("brt.an.i." + k.id))} <span class="jm-pil">${esc(angka(k.n))}</span></h3><ul>${k.judul.map(butir).join("")}</ul>${k.lagi ? `<p class="jm-bantu">${esc(t("brt.rk.lagi", { n: angka(k.lagi) }))}</p>` : ""}</section>`).join("")}</div>` });
 }
 function gambarAngka() {
-  khUbin("khUbin", [["berita", B.length, "brt.n.berita"], ["jenis", new Set(B.map((r) => r.media)).size, "brt.n.media"], ["tahun", B.filter((r) => umur(r.terbit) <= 30).length, "brt.n.30"], ["video", V.length, "brt.n.video"]].map(([ik, v, k]) => ({ ikon: ik, nilai: angka(v), label: t(k) })));
+  khUbin("khUbin", [["berita", B.length, "brt.n.berita"], ["jenis", new Set(B.map((r) => r.media)).size, "brt.n.media"], ["tahun", n30(B), "brt.n.30"], ["video", V.length, "brt.n.video"]].map(([ik, v, k]) => ({ ikon: ik, nilai: angka(v), label: t(k) })));
 }
 
 const FOTO_URL = (r) => fotoBerita(FOTO, r.id);
@@ -170,7 +173,7 @@ function majalah(xs, ks, balik) {
     <div class="brt-isi">${tautanHtml(lead, esc(lead.judul), "brt-judul brt-judul-b")}${chipMediaHtml(lead)}<div class="brt-label">${pilLead ? tagHtml(lead, 1) : ""}${orgHtml(lead)}</div></div></article>
     <ul class="brt-rows">${sisa.slice(0, 4).map(barisMini).join("")}</ul></div>`;
 }
-const angkaBagian = (xs) => `<span class="brt-sp">${ikon("direktori", 14)}${esc(t("brt.hero.media", { n: angka(new Set(xs.map((r) => r.media)).size) }))}</span><span class="brt-sp">${ikon("kalender", 14)}${esc(t("brt.hero.30", { n: angka(xs.filter((r) => umur(r.terbit) <= 30).length) }))}</span>`;
+const angkaBagian = (xs) => `<span class="brt-sp">${ikon("direktori", 14)}${esc(t("brt.hero.media", { n: angka(new Set(xs.map((r) => r.media)).size) }))}</span><span class="brt-sp">${ikon("kalender", 14)}${esc(t("brt.hero.30", { n: angka(n30(xs)) }))}</span>`;
 function gambarBagian() {
   const el = document.getElementById("bagian"), sumber = sumberHtml(`${esc(t("brt.sumber"))} ${esc(tanggal(DIBANGUN))}.`);
   const blok = (id, ik, topik, judulHtml, lihat, isi, i, sub = "") => `<section class="brt-bagian"><div class="jm-wadah">${exHtml({ id, ikon: ik, topik, tingkat: "h2", judulHtml, subHtml: sub, isiHtml: isi, aksiHtml: lihat + aksiHtml({ csv: false }) + sumber })}</div></section>`;
@@ -251,6 +254,7 @@ async function mulai() {
   for (const k of Object.keys(S)) if (p.has(k) && k !== "n") S[k] = p.get(k);
   if (p.has("teknologi")) S.tek = p.get("teknologi");
   if (S.tab !== "video") S.tab = "berita";
+  pasangTerbitan(document.getElementById("rilisResmi"), { judul: "kbl.brt.j", saring: (x) => !x.aturan && !RE_LELANG.test(x.judul) }).then(() => { const b = document.getElementById("bagRilis"); b.hidden = !b.querySelector(".jm-ex"); });
   gambarAngka(); gambarBagian(); gambarRingkas(); gambarTab(); gambarPil(); gambarSaring(); gambarIsi();
   gambarPeta(); gambarRekap();
   gambarAnalisis(document.getElementById("analisis"), { B, FOTO, dibangun: DIBANGUN });
@@ -259,7 +263,7 @@ async function mulai() {
 
 (async () => {
   await mulaiHalaman();
-  ringkasPonsel({ buka: "#ex-peta", per: 5, daftar: ".brt-daftar,.brt-dua,.brt-an-sorot,.brt-an-grid" });
+  ringkasPonsel({ buka: "#ex-sorotan,#ex-peta", per: 5, daftar: ".brt-daftar,.brt-dua,.brt-an-sorot,.brt-an-grid" });
   document.getElementById("semua").innerHTML = exHtml({ id: "ex-semua", ikon: "berita", topik: t("brt.ex.semua.ey"), judulHtml: "", subHtml: esc(t("brt.ex.semua.sub")),
     isiHtml: `<div class="jm-tab" role="tablist" id="tab"></div><div class="jm-pils brt-pils" id="pilTek" role="group"></div><div class="jm-saring" id="saring"></div><div class="brt-tampil-baris" id="brtTampilBaris"><div id="brtTampil"></div></div><div id="isi" role="tabpanel"></div>`, aksiHtml: " " });
   TAMPIL = pasangTampilan(document.getElementById("brtTampil"), { kunci: "berita", t, ikon, saatUbah: (v) => { TAMPIL = v; nanti(gambarIsi); } })();

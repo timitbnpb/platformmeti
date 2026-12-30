@@ -22,7 +22,7 @@ export function rakitKalender(arsip, d, dari, sampai) {
       { besar: ["munas", "rakernas", "konferensi"].includes(r.templat), akses: r.akses === "pengurus" || r.akses === "panitia" ? r.akses : "akun" })),
     ...(d.sponsor_acara ?? []).map((r) => butir("sponsor", r.id, r.judul, r.mulai, r.selesai, "acara", "/sponsor")),
     ...(d.wilayah_laporan ?? []).map((r) => butir("wilayah", r.id, r.judul, r.mulai, r.selesai, "acara", "/meti-wilayah", { unit: "wilayah" })),
-    ...(d.pokja_rapat ?? []).map((r) => butir("pokja", r.id, r.judul, r.mulai, r.selesai, "rapat", `/pokja?id=${r.pokja_id}`, { akses: "pokja" })),
+    ...(d.pokja_rapat ?? []).map((r) => butir("pokja", r.id, r.judul, r.mulai, r.selesai, "rapat", `/ruang-kerja?id=${r.pokja_id}#pokja`, { akses: "pokja" })),
     ...(d.perwakilan ?? []).map((r) => butir("perwakilan", r.id, r.judul, r.mulai, r.selesai, "acara", `/sekretariat#perwakilan-${r.id}`, { akses: "pengurus" })),
     ...(d.proker ?? []).map((r) => butir("proker", r.id, r.judul, r.mulai, r.selesai, "program", `/program-kerja#p-${r.id}`, { unit: r.unit, akses: r.status === "usulan" ? "pengurus" : "akun" })),
     ...(d.kewajiban ?? []).flatMap((r) => {

@@ -5,6 +5,7 @@ import { ikutiPerubahan } from "./ikuti.js";
 import { TULISAN_STAF } from "./tulisan.js";
 import { SURAT_LONCENG } from "./surat.js";
 import { kBoleh } from "./konsultasi.js";
+import { BUKTI_BAYANGAN } from "./pendaftaran.js";
 
 const HARI = 86400;
 
@@ -33,7 +34,7 @@ const antre = (jenis, tautan, dari, w = "MAX(dibuat)", baru = false, n = "COUNT(
 const ANTRE = {
   koreksi: (t) => antre("koreksi", t, "koreksi_usul WHERE status = 'baru'", "MAX(dibuat_pada)"),
   pendaftaran: (t) => antre("pendaftaran", t, "pendaftaran WHERE status = 'menunggu'"),
-  bukti: (t) => antre("bukti", t, "pendaftaran_bukti WHERE status = 'menunggu'", "NULL"),
+  bukti: (t) => antre("bukti", t, `(SELECT id FROM pendaftaran_bukti WHERE status = 'menunggu' UNION ALL SELECT j.id FROM jejak j WHERE ${BUKTI_BAYANGAN})`, "NULL"),
   portal: (t) => antre("portal", t, "(SELECT dibuat FROM org_klaim WHERE status = 'baru' UNION ALL SELECT dibuat FROM org_ajuan WHERE status = 'baru' UNION ALL SELECT dibuat FROM wilayah_ajuan WHERE status = 'baru' UNION ALL SELECT dibuat FROM orang_klaim WHERE status = 'baru')"),
   surel: (t) => antre("surel", t, "surel_minta WHERE status = 'diajukan'"),
   // Admin tidak melihat (atau menghitung) pengajuan milik super, sama dengan antrean di tab Akun.
@@ -68,7 +69,7 @@ const KABAR = [
   suku("'surel_' || status", "COUNT(*)", "MAX(COALESCE(dibuat_pada, diputus_pada))", "NULL", "'/saya'", "surel_minta WHERE akun_id = ?1 AND status <> 'diajukan' AND COALESCE(dibuat_pada, diputus_pada) >= ?2 GROUP BY status"),
   suku("'gantisurel_' || status", "COUNT(*)", "MAX(diputus_pada)", "NULL", "'/saya'", "ganti_surel WHERE akun_id = ?1 AND status IN ('setuju','tolak') AND diputus_pada >= ?2 GROUP BY status"),
   suku("'ajuan_' || status", "COUNT(*)", "MAX(diputus_pada)", "NULL", "'/portal'", "org_ajuan WHERE akun_id = ?1 AND status <> 'baru' AND diputus_pada >= ?2 GROUP BY status"),
-  suku("'pesan_balasan'", "COUNT(*)", "MAX(diubah)", "NULL", "'/saya'", "pesan_utas WHERE akun_id = ?1 AND dibaca_akun = 0 AND ?2 >= 0"),
+  suku("'pesan_balasan'", "COUNT(*)", "MAX(diubah)", "NULL", "'/saya#pesan'", "pesan_utas WHERE akun_id = ?1 AND dibaca_akun = 0 AND ?2 >= 0"),
   // Butir 15. Kunci memuat waktu supaya kejadian baru berjumlah sama tidak dianggap sudah dibaca.
   antre("perkenalan_masuk", "/saya?pkn=masuk#syPerkenalan", "perkenalan WHERE target_akun = ?1 AND status = 'menunggu_target' AND ?2 >= 0", "MAX(diubah)", true),
   antre("minat_lowongan", "/kerja#pasang", "kerja_minat m JOIN lowongan l ON l.id = m.lowongan_id WHERE l.akun_id = ?1 AND l.status = 'terbit' AND (l.batas IS NULL OR l.batas >= date('now')) AND m.dibuat >= ?2", "MAX(m.dibuat)", true),
@@ -142,6 +143,6 @@ export async function pemberitahuan(env, akun, sejak, sekarang = kini()) {
     tanpaTabel(() => ikutiPerubahan(env, akun, dari), true).then((r) => r ?? []),
   ]);
   const butir = baris.filter((r) => r.n > 0).map((r) => ({ kunci: `${r.jenis}:${r.x ?? r.n}`, jenis: r.jenis, jumlah: r.n, tautan: r.tautan, waktu: r.w ?? null, ...(r.alasan ? { alasan: r.alasan } : {}) }));
-  if (ikut.length) butir.push({ kunci: `ikuti:${ikut.length}`, jenis: "ikuti", jumlah: ikut.length, tautan: "/saya", waktu: ikut[0].waktu ?? null });
+  if (ikut.length) butir.push({ kunci: `ikuti:${ikut.length}`, jenis: "ikuti", jumlah: ikut.length, tautan: "/saya#diikuti", waktu: ikut[0].waktu ?? null });
   return { butir, jumlah: butir.reduce((a, x) => a + x.jumlah, 0), sejak: dari };
 }

@@ -7,6 +7,7 @@ import { LEBAR, TINGGI, bikinQr, gambarDepan, gambarBelakang, labelJenis, muatGa
 import { potongFoto } from "/kta_foto.js";
 import { unggahHtml } from "/inti/unggah.js";
 import { pasangIuran } from "/iuran_layar.js";
+import { tagihanBuka } from "/inti/tagihan_buka.js";
 import { pasangApl, bersihkanPerangkat } from "/inti/pwa.js";
 import { rekamKta, simpanKta, bacaKta, hapusKta } from "/kta_dompet.js";
 
@@ -169,7 +170,19 @@ function kartu() {
     </aside>
   </div><div id="kta-iuran"></div>`;
   nanti(gambarSemua); statusOffline();
-  nanti(() => pasangIuran($("kta-iuran"), dlg));   // perpanjangan iuran (F65-301): tidak tampil bila kategori ini tidak punya tarif tahunan
+  nanti(() => iuran($("kta-iuran")));
+}
+
+/* Perpanjangan iuran (F65-301): tidak tampil bila kategori ini tidak punya tarif tahunan. Selama ada tagihan terbuka hanya tagihan itu yang
+   bisa dibayar (S-12): formulir bayar mandiri dibuang, riwayat tetap. Tagihan tidak terbaca = biarkan seperti biasa (server tetap penentu).
+   Wadah disembunyikan sampai keduanya terbaca, supaya tombol bayar mandiri tidak sempat diklik. */
+async function iuran(w) {
+  w.hidden = true;
+  const [tagihan] = await Promise.all([api("/api/iuran-tagihan").then((d) => d.tagihan, () => []), pasangIuran(w, dlg)]).finally(() => { w.hidden = false; });
+  const panel = w.querySelector(".iu-panel");
+  if (!panel || !tagihanBuka(tagihan)) return;
+  panel.querySelectorAll(":scope > :not(h2, h3, .jm-gulir, #iuPesan)").forEach((x) => x.remove());
+  panel.querySelector("h2").insertAdjacentHTML("afterend", `<p class="kta-bantu">${esc(t("kta.iuran.ada_tagihan"))} <a href="#tagihan">${esc(t("kta.iuran.ke_tagihan"))}</a></p>`);
 }
 
 async function gambarSemua() {

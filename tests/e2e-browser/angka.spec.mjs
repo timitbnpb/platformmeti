@@ -84,7 +84,7 @@ test("tautan tetap: tombol alat berlabel, smelter kawasan dimuat saat didekati, 
   await expect(page.locator(".ra-lima a")).toHaveCount(5);
 });
 
-test("tautan putaran lelang di ponsel: rincian terlihat, alamat bertahan, nama tampil di /diikuti", async ({ page }) => {
+test("tautan putaran lelang di ponsel: rincian terlihat, alamat bertahan, nama tampil di tab Diikuti /saya", async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   const p = baca("lelang.json").putaran.find((x) => x.id === "lel_cirata_2019");
   await page.goto("/lelang?putaran=" + p.id + "#putaran");
@@ -94,6 +94,6 @@ test("tautan putaran lelang di ponsel: rincian terlihat, alamat bertahan, nama t
   await expect(page.locator("#pt-rinci h3")).toHaveText(p.nama);
   await page.locator("#pt-rinci [data-ikuti]").click();
   await expect(page.locator('#pt-rinci [data-ikuti][aria-pressed="true"]')).toBeVisible();
-  await page.goto("/diikuti");
+  await page.goto("/saya#diikuti");
   await expect(page.getByRole("link", { name: p.nama }).first()).toBeVisible();
 });

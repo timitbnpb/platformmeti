@@ -200,7 +200,13 @@ export function panelPersuratan(el, saya) {
     urai: () => import("/persuratan_urai.js").then((m) => m.masukDariUndangan((id) => ke(alamat({ bag: "masuk", id }, true)))),
     periksa: () => tindak("periksa").catch(() => {}),
     kembalikan: () => tindak("kembalikan").catch(() => {}),
-    nomor: () => jendela("psr.nomor.judul", "psr.a.nomor", "lencana", [], () => tindak("nomor"), () => `<p>${esc(t("psr.nomor.isi"))}</p><p class="jm-bantu">${esc(buka.tanggal ? t("psr.nomor.tgl", { tanggal: tanggalPanjang(buka.tanggal) }) : t("psr.nomor.hari_ini"))}</p>`),
+    /* Deret yang belum punya pencacah tahun itu mulai dari 1: tanyakan dulu soal surat bernomor di luar sistem (deret hanya bisa dinaikkan). */
+    nomor: () => {
+      const deret = buka.deret, tahun = Number((buka.tanggal || new Date(Date.now() + 7 * 3600e3).toISOString()).slice(0, 4));
+      const baru = !!meta?.nomor && !meta.nomor.some((n) => n.kode === deret && n.tahun === tahun);
+      jendela("psr.nomor.judul", "psr.a.nomor", "lencana", [], async () => { await tindak("nomor"); if (baru) meta.nomor.push({ kode: deret, tahun, terakhir: 1 }); },
+        () => `${baru ? pesanHtml("info", t("psr.nomor.pertama", { kode: deret, tahun })) + `<p><a href="${esc(alamat({ bag: "templat" }, true))}">${esc(t("psr.nomor.pertama_taut"))}</a></p>` : ""}<p>${esc(t("psr.nomor.isi"))}</p><p class="jm-bantu">${esc(buka.tanggal ? t("psr.nomor.tgl", { tanggal: tanggalPanjang(buka.tanggal) }) : t("psr.nomor.hari_ini"))}</p>`);
+    },
     kirim: () => jendela("psr.kirim.judul", "psr.a.kirim", "surel", [{ nama: "tgl_kirim", label: "psr.k.tgl_kirim", jenis: "tanggal", wajib: true, nilai: new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10) }, { nama: "cara_kirim", label: "psr.k.cara_kirim", jenis: "teks", wajib: true, maks: 80, bantu: "psr.kirim.bantu" }], (d) => tindak("kirim", d)),
     dijawab: async () => {
       let masuk = [];

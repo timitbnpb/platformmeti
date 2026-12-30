@@ -42,7 +42,7 @@ export function khSisi(kh, { ubin, gambar, fakta, aksi = "" } = {}) {
 /* Kepala statis tanpa data sendiri: atribut data-kh-tautan="profil,kta" pada .jm-kh diisi kartu fakta tautan terkait (dipanggil kepala.js sesudah bahasa siap). */
 const TAUTAN = {
   profil: ["orang", "kh.akun", "kh.t.profil", "/profil-saya"], kta: ["kartu", "kh.keanggotaan", "kh.t.kta", "/kta"],
-  diikuti: ["lonceng", "kh.pembaruan", "kh.t.diikuti", "/diikuti"], langganan: ["surel", "kh.surel", "kh.t.langganan", "/langganan"],
+  diikuti: ["lonceng", "kh.pembaruan", "kh.t.diikuti", "/saya#diikuti"], langganan: ["surel", "kh.surel", "kh.t.langganan", "/langganan"],
   direktori: ["direktori", "kh.jelajah", "kh.t.direktori", "/direktori"], proyek: ["proyek", "kh.data", "kh.t.proyek", "/proyek"],
   mw: ["wilayah", "kh.jaringan", "kh.t.mw", "/meti-wilayah"], wilayah: ["peta", "kh.peta", "kh.t.wilayah", "/wilayah"],
   anggota: ["orang", "kh.orang", "kh.t.anggota", "/anggota"], kalender: ["kalender", "kh.agenda", "kh.t.kalender", "/kalender"],

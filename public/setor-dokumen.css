@@ -3,7 +3,6 @@
 .jm-hal-sd .jm-form-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
 .jm-hal-sd .jm-medan{align-content:start;min-width:0}
 .jm-hal-sd textarea.jm-isian{min-height:120px;padding-top:10px;resize:vertical;line-height:var(--lh-isi)}
-.jm-hal-sd input[type=file].jm-isian{padding-top:9px;padding-bottom:9px}
 .jm-hal-sd :user-invalid{border-color:var(--bad)}
 .sd-cek{display:flex;align-items:flex-start;gap:12px;min-height:44px;line-height:var(--lh-isi);cursor:pointer}
 .sd-cek input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--accent)}

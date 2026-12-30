@@ -20,7 +20,7 @@ Artinya fitur sudah cukup. Yang kurang: jalan masuk yang jelas, hari pertama yan
 | S-2 | Tamu hanya melihat menu yang benar-benar bisa ia buka, ditambah Masuk dan Daftar. `/masuk?ke=` menjelaskan halaman apa yang diminta dan cara mendaftar. | Tidak ada tautan di beranda tamu yang mendarat di `/masuk` tanpa penjelasan |
 | S-3 | `/daftar` dua langkah dengan kepala, kaki, dan kontak. Hal yang sama tidak ditanya dua kali. Tautan lacak bisa disalin, dikirim ke WhatsApp sendiri, dan diterbitkan ulang oleh admin. Bukti transfer tidak pernah dibuang diam-diam. | Individu: paling banyak lima medan wajib di satu layar |
 | S-4 | Tab "Hari ini" memuat kartu Persiapan: tujuh langkah hari pertama, tiap langkah tautan, hilang sesudah semuanya beres. Antrean kerja ikut di tab ini; `?tab=kotak` dialihkan. | Admin baru tahu langkah berikutnya tanpa membaca panduan |
-| S-5 | Menu admin membuka kelompok yang sedang dipakai saja. Tab yang belum pernah dipakai masuk lipatan "Lainnya", dan naik sendiri bila ada antrean. | Paling banyak 20 butir terlihat saat pertama dibuka |
+| S-5 | Menu admin membuka kelompok yang sedang dipakai saja. Tab yang belum pernah dipakai masuk lipatan "Lainnya", dan naik sendiri bila ada antrean. Kelompok yang tertutup menampilkan jumlah antreannya. Isi tab dimuat saat dibuka, kecuali Hari ini. | Paling banyak 20 butir terlihat saat pertama dibuka |
 | S-6 | Data banyak dimasukkan dengan menempel dari Excel atau Google Sheets: anggota, akun pengurus, jabatan, dan isian data. KTA bisa diterbitkan banyak sekaligus. Tautan aktivasi dikirim sebagai antrean satu per satu dengan penanda terkirim. | 50 anggota selesai dalam satu duduk |
 | S-7 | `/saya` satu-satunya beranda pribadi: blok "Yang menunggu Anda" di puncak, tiga tab (Untuk saya, Diikuti, Peluang). `/diikuti` dialihkan ke `/saya#diikuti`, `/pokja` ke `/ruang-kerja#pokja`. | Pekerjaan yang menunggu terlihat tanpa menggulir |
 | S-8 | Menu akun paling banyak tujuh butir. Pengaturan sekali pakai pindah ke `/profil-saya`. | Hitungan butir di `public/inti/akun_menu.js` |
@@ -29,6 +29,13 @@ Artinya fitur sudah cukup. Yang kurang: jalan masuk yang jelas, hari pertama yan
 | S-11 | Kolom yang bisa diketahui sistem diisi sistem: tahun iuran sampai tahun depan, tanggal hari ini, nama lembaga dan provinsi dari daftar, judul dan tahun dokumen dari berkasnya. | Tidak ada daftar tahun yang ditulis tangan |
 | S-12 | Rekening dan tarif iuran berada di tab Iuran. Satu kartu iuran bagi anggota: bila ada tagihan terbuka, hanya tagihan itu yang bisa dibayar. | Anggota tidak melihat dua jalur bayar sekaligus |
 | S-13 | Bot data membangun ulang semua turunan pada tiap putaran memakai daftar yang sama dengan `npm run turunan`. | `tests/segar-turunan.test.mjs` hijau pada PR bot |
+| S-14 | Worker mengambil sendiri berita, berita situs METI, rilis kementerian, peraturan baru, dan kurs tiap jam (dua sumber bergiliran), jadi situs tetap segar walau bot GitHub mati. Hanya judul, tautan, media, dan tanggal yang disimpan, kecuali berita milik METI. Peraturan baru tampil dengan tanda belum masuk basis sampai orang memasukkannya. | `tests/kabar-langsung.test.mjs`, `tests/kabar-resmi.test.mjs` |
+| S-15 | Yang paling baru tampil lebih dulu. Di `/berita`, tab pertama langsung berisi berita terbaru dan terbitan resmi; peta dan grafik pemberitaan pindah ke tab Analisis berita. | Berita terbaru terlihat sebelum peta dan grafik, di ponsel maupun desktop |
+| S-16 | Satu halaman satu kepala. `/admin` memakai kepala tab yang sedang dibuka, bukan dua kepala bertumpuk. | Tidak ada dua judul besar berurutan |
+| S-17 | Pilihan yang bisa dicentang terlihat seperti kotak centang. Rincian peran di `/profil-saya` baru tampil sesudah perannya dicentang. | Pilihan peran dipahami tanpa membuka satu per satu |
+| S-18 | Satu daftar satu nomor halaman. Penyingkat daftar di ponsel melewati daftar yang sudah punya nomor halaman sendiri. | Tidak ada dua baris nomor halaman pada tabel yang sama |
+| S-19 | Satu besaran satu hitungan di satu halaman. Bila cakupannya berbeda, bedanya ditulis di sebelah angkanya (contoh: kapasitas sedang dibangun tanpa penyimpanan di beranda). | Jumlah berita 30 hari di kepala dan grafik `/berita` sama |
+| S-20 | Daftar acara di kalender menampilkan bulan-bulan terdekat, sisanya dilipat dengan jumlahnya tertulis. Tampilan Agenda tetap utuh. | Acara terdekat terbaca tanpa menggulir seluruh tahun |
 
 Isi yang sudah ada tidak dibuang. Yang berkurang adalah pintu dan pengulangan.
 

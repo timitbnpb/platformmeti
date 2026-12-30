@@ -11,7 +11,8 @@ import { unggahHtml } from "/inti/unggah.js";
 import { kirimBerkas } from "/unggah.js";
 import { SPEK } from "/inti/isian/spek.js";
 import { PROV } from "/inti/prov_singkat.js";
-import { bisaBukaZip, bacaZip, pilihChat, uraiChat, ringkas, kenali, teksDokumen, ekstensi } from "/inti/impor_chat.js";
+import { bisaBukaZip, bacaZip, pilihChat, uraiChat, ringkas, kenali, butirTempel, teksDokumen, ekstensi } from "/inti/impor_chat.js";
+import { kabar } from "/inti/aksi_ex.js";
 
 const MAKS_ZIP = 300 * 1024 * 1024, MAKS_SETORAN = 20 * 1024 * 1024;
 const ISIAN = { regulasi: "regulasi", tender: "lelang", berita: "peristiwa_ebt" }; // butir -> jenis isian
@@ -82,6 +83,32 @@ const TUJUAN = {
   },
 };
 const tujuan = (b) => (ISIAN[b.jenis] ? "isian" : b.jenis === "acara" ? "acara" : b.berkas ? "setoran" : null);
+
+/* ---------- satu pesan tempelan (S-9) ---------- */
+
+const JENIS_TEMPEL = ["acara", "berita", "regulasi", "tender"];
+let tempelan = ""; // bertahan bila formulir tujuannya ditutup sebelum terkirim
+
+/** Dialog "Tambah dari pesan": satu kotak teks, jenisnya dikenali, formulir tujuannya terisi. Teks mentah tidak dikirim ke server:
+    yang terkirim hanya isian formulir yang sudah diperiksa, dengan surel dan telepon disamarkan lebih dulu. */
+export function bukaTempelPesan() {
+  jendelaBorang({
+    judul: t("icw.tempel.j"), tombol: t("icw.tempel.baca"), ikonTombol: "cari2", isiHtml: () => `<p class="jm-bantu">${esc(t("icw.tempel.d"))}</p>`,
+    medan: [{ nama: "pesan", label: "icw.tempel.pesan", jenis: "panjang", wajib: true, min: 10, maks: 4000, nilai: tempelan }],
+    kirim: async ({ pesan }) => { tempelan = pesan; const b = butirTempel(pesan, Date.now() + 7 * 3600e3); nanti(() => formTempel(b)); }, // jam dinding WIB
+  });
+}
+function formTempel(b) {
+  const ke = tujuan(b), medan = TUJUAN[ke].medan(b);
+  const d = jendelaBorang({
+    judul: t("icw.dlg.j", { jenis: t("icw.jb." + b.jenis) }), medan, tombol: t("icw.kirim." + ke), ikonTombol: "unggah",
+    isiHtml: () => `<p class="jm-bantu">${esc(t("icw.dlg.ke." + ke))}</p><div class="jm-medan jm-penuh"><label for="icJenis">${esc(t("icw.k.jenis"))}</label>
+      <select class="jm-pilih" data-ikon="daftar" id="icJenis" data-tanpa-draf>${JENIS_TEMPEL.map((j) => `<option value="${esc(j)}"${j === b.jenis ? " selected" : ""}>${esc(t("icw.jb." + j))}</option>`).join("")}</select></div>`,
+    async kirim(isi) { await TUJUAN[ke].kirim(b, isi, medan); tempelan = ""; kabar(t("icw.ok." + ke)); },
+  });
+  // salah tebak: ganti jenis, formulirnya diganti. Nomor dan tahun peraturan hanya dipakai bila kembali ke tebakan regulasi.
+  d.querySelector("#icJenis").addEventListener("change", (e) => { d.close(); formTempel({ ...b, jenis: e.target.value, isi: e.target.value === "regulasi" && b.asal ? b.asal : {}, asal: b.jenis === "regulasi" ? b.isi : b.asal }); });
+}
 
 /* ---------- panel ---------- */
 

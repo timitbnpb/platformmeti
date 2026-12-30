@@ -1,11 +1,11 @@
-/* /admin: tab Kotak masuk kurasi terpadu. Satu antrean untuk semua yang menunggu putusan kurator/admin.
+/* Antrean kurasi terpadu, bagian dari tab Hari ini. Dua sumber dipasang terpisah: "d1" (menunggu putusan) dan "data" (temuan data, dimuat saat dibuka).
    Butir D1 dari GET /api/admin/kotak (hitungan + penugasan); butir statis dibaca klien dari JSON publik (tanpa panggilan server).
    Tombol hanya mengarah ke alat yang sudah ada; satu-satunya tulisan di sini adalah "ambil/lepas butir" (kotak_tugas).
-   INP: ubin saring berubah seketika; cari, saringan, urut, dan halaman diurus tabel bersama (admin_tabel.js). */
+   INP: cari, saringan, urut, dan halaman diurus tabel bersama (admin_tabel.js). */
 import { t, angka } from "/i18n.js";
 import { esc, api, nanti, hantuHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
 import { pasangTabel } from "/admin_tabel.js";
-import { data, kepalaTab, ubinKepala, keadaan } from "/admin_umum.js";
+import { data, keadaan } from "/admin_umum.js";
 
 const HARI = 86400;
 /* [jenis, ikon, sumber, alat tujuan]. sumber d1 = tabel antrean di D1; data = berkas JSON publik. */
@@ -19,7 +19,6 @@ const JENIS = [
   ["logo", "gambar", "data"], ["belum", "peringatan", "data"], ["pemasok", "perisai", "data"], ["psn", "tabel", "data"],
   ["kawasan", "direktori", "data"], ["dedup", "salin", "data"], ["tautan", "tautan", "data"],
 ];
-const KUNCI = JENIS.map((j) => j[0]);
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80);
 const hrefRef = (ref) => {
   const [tipe, id] = String(ref || "").split(/:(.*)/s);
@@ -51,24 +50,21 @@ const muatStatis = async () => {
   return o;
 };
 
-export function panelKotak(panel) {
-  const S = { jenis: "", butir: [], tugas: new Map(), saya: 0, hitungD1: {}, galat: null };
+export function panelKotak(panel, sumber = "d1") {
+  const S = { butir: [], tugas: new Map(), saya: 0, galat: null };
   let tabel = null;
-  panel.innerHTML = `${kepalaTab("lonceng", "kt.ey", "kt.j", "kt.d")}<div id="ktPesan" aria-live="polite"></div><div id="ktUbin" class="jm-kt-ubin">${hantuHtml(2)}</div>
-    <div id="ktDaftar" aria-live="polite"></div>`;
-  const $ = (i) => panel.querySelector("#" + i);
+  panel.innerHTML = `<div data-kt-pesan aria-live="polite"></div><div data-kt-daftar aria-live="polite">${hantuHtml(2)}</div>`;
+  const daftar = panel.querySelector("[data-kt-daftar]");
   const kini = () => Math.floor(Date.now() / 1000);
-  const gagal = (er) => { $("ktPesan").innerHTML = pesanHtml("galat", er.status === 409 ? t("kt.diambil") : galatTeks(er.kode || "umum")); };
+  const gagal = (er) => { panel.querySelector("[data-kt-pesan]").innerHTML = pesanHtml("galat", er.status === 409 ? t("kt.diambil") : galatTeks(er.kode || "umum")); };
   const ubahTugas = (a, jenis, butir) => (a === "ambil" ? api("/api/admin/kotak/tugas", { metode: "PUT", badan: { jenis, butir } })
     : api("/api/admin/kotak/tugas?" + new URLSearchParams({ jenis, butir }), { metode: "DELETE" }));
 
-  // pendengar di anak panel (bukan #panel yang menetap), supaya tidak menumpuk tiap pindah tab
-  $("ktUbin").addEventListener("click", (e) => { const b = e.target.closest("[data-jenis]"); if (b) tabel?.setel("jenis", S.jenis === b.dataset.jenis ? "" : b.dataset.jenis); });
-  $("ktDaftar").addEventListener("click", async (e) => {
+  daftar.addEventListener("click", async (e) => {
     const b = e.target.closest("button"), a = b?.dataset.aksi;
     if (a !== "ambil" && a !== "lepas") return;
     b.disabled = true;
-    try { await ubahTugas(a, b.dataset.j, b.dataset.b); await muatTugas(); tabel.muatUlang(); ubin(); }
+    try { await ubahTugas(a, b.dataset.j, b.dataset.b); await muatTugas(); tabel.muatUlang(); }
     catch (er) { b.disabled = false; gagal(er); }
   });
   // bilah aksi: butir yang sudah dipegang orang lain dilewati, galat server ditampilkan
@@ -79,29 +75,19 @@ export function panelKotak(panel) {
         if (a === "ambil" ? !tg : tg?.akun_id === S.saya) await ubahTugas(a, x.sumber === "d1" ? x.jenis : "statis", x.id);
       }
     } catch (er) { gagal(er); }
-    await muatTugas(); tabel.muatUlang(); ubin();
+    await muatTugas(); tabel.muatUlang();
   }
 
   const kunciTugas = (x) => (x.sumber === "d1" ? x.jenis : "statis") + "\u0001" + x.id;
   async function muatTugas() { const d = await api("/api/admin/kotak"); S.tugas = new Map(d.tugas.map((x) => [x.jenis + "\u0001" + x.butir, x])); S.saya = d.saya; return d; }
   (async () => {
     try {
-      const [d, statis] = await Promise.all([muatTugas(), muatStatis().catch(() => [])]);
-      S.hitungD1 = d.hitung;
-      S.butir = [...d.butir.map((x) => ({ ...x, sumber: "d1" })), ...statis.map((x) => ({ ...x, sumber: "data", status: "" }))];
+      const [d, statis] = await Promise.all([muatTugas(), sumber === "data" ? muatStatis().catch(() => []) : null]);
+      S.butir = sumber === "data" ? statis.map((x) => ({ ...x, sumber: "data", status: "" })) : d.butir.map((x) => ({ ...x, sumber: "d1" }));
     } catch (e) { S.galat = e.kode || "umum"; }
-    nanti(() => { if (!panel.isConnected || !$("ktDaftar")) return; gambar(); ubin(); });
+    nanti(() => { if (panel.isConnected) gambar(); });
   })();
 
-  const hitung = () => { const h = Object.fromEntries(KUNCI.map((k) => [k, 0])); for (const x of S.butir) h[x.jenis] = (h[x.jenis] || 0) + 1; for (const [k, n] of Object.entries(S.hitungD1)) h[k] = n; return h; };
-  function ubin() {
-    const el = $("ktUbin"); if (!el) return;
-    if (S.galat) { el.replaceChildren(); return; }
-    const h = hitung(), total = KUNCI.reduce((s, k) => s + h[k], 0), saya = [...S.tugas.values()].filter((x) => x.akun_id === S.saya).length;
-    ubinKepala(panel, [{ ikon: "lonceng", nilai: total, label: t("kt.k.total") }, { ikon: "orang", nilai: saya, label: t("kt.k.saya") },
-      { ikon: "tabel", nilai: KUNCI.filter((k) => JENIS.find((j) => j[0] === k)[2] === "d1").reduce((s, k) => s + h[k], 0), label: t("kt.k.d1") }, { ikon: "info", nilai: KUNCI.filter((k) => JENIS.find((j) => j[0] === k)[2] === "data").reduce((s, k) => s + h[k], 0), label: t("kt.k.data") }]);
-    el.innerHTML = `<ul class="jm-hi-grid jm-kt-grid">${JENIS.map(([k, ik]) => `<li><button type="button" class="jm-hi-u jm-kt-j jm-kt-j-${k}${h[k] ? " jm-hi-aktif" : " jm-adm-nol"}" data-jenis="${k}" aria-pressed="${S.jenis === k}"><span class="jm-hi-ang">${ikon(ik, 20)}<strong>${esc(angka(h[k]))}</strong></span><span class="jm-hi-lbl">${esc(t("kt.j." + k))}</span></button></li>`).join("")}</ul>`;
-  }
   const IKON = Object.fromEntries(JENIS.map((j) => [j[0], j[1]]));
   const tugasDari = (x) => S.tugas.get(kunciTugas(x));
   const jenisHtml = (x) => `<span class="jm-pil jm-kt-j jm-kt-j-${esc(x.jenis)}">${ikon(IKON[x.jenis], 14)}${esc(t("kt.j." + x.jenis))}</span>`;
@@ -114,11 +100,11 @@ export function panelKotak(panel) {
     return `<div class="jm-sel-aksi"><a class="jm-tbl jm-tbl-kecil jm-tbl-utama" href="${esc(alat)}" ${alat.startsWith("/admin?tab=") ? ` data-ke="${esc(alat.slice(11))}"` : ""}${luar ? ' target="_blank" rel="noopener noreferrer"' : ""}>${ikon("panah-kanan", 16)}${esc(t("kt.a.buka"))}</a>${tombol}</div>`;
   };
   function gambar() {
-    if (S.galat) { $("ktDaftar").innerHTML = keadaan(S.galat, true); return; }
+    if (S.galat) { daftar.innerHTML = keadaan(S.galat, true); return; }
+    if (!S.butir.length) { daftar.innerHTML = `<p class="jm-bantu">${esc(t("kt.kosong_antre"))}</p>`; return; }
     const sekarang = kini();
-    tabel = pasangTabel($("ktDaftar"), { baris: S.butir, per: 25, cari: true, url: true, kosong: "kt.kosong", satuan: "kt.pag", awal: { k: "umur", arah: -1 }, kelas: "jm-adm-tabel-k",
+    tabel = pasangTabel(daftar, { baris: S.butir, per: sumber === "d1" ? 10 : 25, cari: true, url: sumber === "d1", kosong: "kt.kosong", satuan: "kt.pag", awal: { k: "umur", arah: -1 }, kelas: "jm-adm-tabel-k",
       idBaris: (x) => x.jenis + "|" + x.id,
-      onUbah: (st) => { const p = st.pil.filter(([k]) => k === "jenis"); S.jenis = p.length === 1 ? p[0][1] : ""; ubin(); },
       csv: { nama: "kotak-masuk" },
       aksi: [{ k: "ambil", label: t("kt.a.ambil"), ikon: "orang", jalankan: (isi) => banyak("ambil", isi) }, { k: "lepas", label: t("kt.a.lepas"), ikon: "silang", jalankan: (isi) => banyak("lepas", isi) },
         { k: "csv", label: t("tbl.csv_terpilih"), ikon: "csv", jalankan: (isi, unduh) => unduh(isi) }],
@@ -130,7 +116,5 @@ export function panelKotak(panel) {
         { k: "penangan", judul: t("kt.c.penangan"), saring: true, nilai: (x) => tugasDari(x)?.nama, faset: (x) => tugasDari(x)?.nama || "-", label: (v) => (v === "-" ? t("tbl.belum_diambil") : v), tampil: (x) => (tugasDari(x) ? esc(tugasDari(x).nama) : '<span class="jm-bantu">-</span>') },
         { k: "aksi", judul: t("admin.k.aksi"), urut: false, cari: false, csv: false, nilai: () => null, tampil: aksiSelHtml },
       ] });
-    const p = tabel.st.pil.filter(([k]) => k === "jenis");
-    S.jenis = p.length === 1 ? p[0][1] : "";
   }
 }

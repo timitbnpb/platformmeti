@@ -11,6 +11,7 @@ const R2 = new Map();
 const BERKAS = {
   put: async (k, b, o) => { R2.set(k, { b, tipe: o?.httpMetadata?.contentType }); },
   get: async (k) => (R2.has(k) ? { body: new Blob([R2.get(k).b]).stream() } : null),
+  list: async ({ prefix = "" } = {}) => ({ objects: [...R2.keys()].filter((k) => k.startsWith(prefix)).map((key) => ({ key })) }),
   delete: async (k) => { R2.delete(k); },
 };
 const KUNCI = "SB-Mid-server-UJI";
@@ -265,4 +266,64 @@ test("unggah tanpa Content-Length ditolak 411; laju IP dihitung sebelum badan di
 test("persetujuan tidak mengisi basis anggota yang masih kosong (potret R2 tetap dipakai)", async () => {
   assert.ok((await E.DB.prepare("SELECT COUNT(*) AS n FROM pendaftaran WHERE status = 'disetujui'").first()).n > 0);
   assert.equal((await E.DB.prepare("SELECT COUNT(*) AS n FROM anggota_basis").first()).n, 0);
+});
+
+test("surel sudah terdaftar: bukti transfer disimpan dan terlihat admin, jawaban ke pendaftar tetap seragam", async () => {
+  const asli = await daftar({ surel: "ganda@contoh.id", nama: "Sari Asli" }), ulang = await daftar({ surel: "ganda@contoh.id", nama: "Sari Ulang" });
+  const lc = async (t) => panggil("/api/daftar/lacak", "POST", null, { token: t });
+  const bentuk = (j) => [Object.keys(j.pendaftaran).sort(), j.status];
+  assert.deepEqual(bentuk(await lc(ulang.token)), bentuk(await lc(asli.token)));
+  const sebelum = [...R2.keys()].filter((k) => k.startsWith("daftar/bukti-bayangan/")).length;
+  for (const [i, t] of [ulang.token, asli.token].entries()) assert.equal((await unggah("/api/daftar/bukti", t, PNG, { ip: "203.0.113.2" + i })).status, 201);
+  assert.equal([...R2.keys()].filter((k) => k.startsWith("daftar/bukti-bayangan/")).length, sebelum + 1, "berkas tersimpan, tidak dibuang");
+  const [a, u] = [await lc(asli.token), await lc(ulang.token)];
+  assert.deepEqual(Object.keys(u.bukti[0]).sort(), Object.keys(a.bukti[0]).sort(), "kunci R2 dan id tidak keluar");
+  assert.equal(u.pendaftaran.bayar, a.pendaftaran.bayar);
+
+  // ikut dihitung: tanpa ini lencana Persetujuan nol padahal ada uang masuk
+  const nBukti = async () => [(await panggil("/api/admin/ringkas", "GET", "admin")).antrean.bukti, (await panggil("/api/pemberitahuan", "GET", "admin")).butir.find((x) => x.jenis === "bukti")?.jumlah ?? 0];
+  const diD1 = (await E.DB.prepare("SELECT COUNT(*) AS n FROM pendaftaran_bukti WHERE status = 'menunggu'").first()).n;
+  assert.deepEqual(await nBukti(), [diD1 + 1, diD1 + 1]);
+  const antre = await panggil("/api/admin/pendaftaran?status=menunggu", "GET", "pengurus");
+  const b = antre.bayangan.find((x) => x.surel === "ganda@contoh.id");
+  assert.equal(b.nama, "Sari Ulang"); assert.equal(b.hp, "081234567890");
+  const jalur = "/api/admin/pendaftaran/bukti/" + b.bid;
+  assert.equal((await panggil(jalur, "GET", null)).status, 401);
+  assert.equal((await panggil(jalur, "GET", "anggota")).status, 403);
+  assert.equal((await panggil(jalur, "POST", "anggota", { aksi: "terima" })).status, 403);
+  const lihat = await panggil(jalur, "GET", "admin");
+  assert.equal(lihat.status, 200); assert.equal(lihat.res.headers.get("content-type"), "image/png");
+  assert.equal((await panggil(jalur, "POST", "pengurus", { aksi: "terima" })).status, 200);
+  assert.equal((await panggil(jalur, "POST", "pengurus", { aksi: "tolak" })).status, 409, "putus sekali");
+  assert.deepEqual(await nBukti(), [diD1, diD1], "yang sudah diputus keluar dari hitungan");
+  const j = await E.DB.prepare("SELECT siapa, ke FROM jejak WHERE tabel = 'bukti_bayangan' AND aksi = 'tinjau' AND baris_id = ?").bind(b.bid).first();
+  assert.ok(j.siapa > 0 && /terima/.test(j.ke), "jejak menyebut bukti mana dan siapa yang memutus");
+  assert.ok(!(await panggil("/api/admin/pendaftaran?status=menunggu", "GET", "admin")).bayangan.some((x) => x.bid === b.bid));
+  assert.equal((await lc(ulang.token)).pendaftaran.bayar, "lunas");
+  assert.equal((await unggah("/api/daftar/bukti", ulang.token, PNG, { ip: "203.0.113.29" })).status, 409, "lunas: sama dengan baris asli");
+});
+
+test("tautan lacak baru membatalkan yang lama; belum aktivasi terlihat; aktivasi mengembalikan surel", async () => {
+  const d = await daftar({ surel: "hilang@contoh.id" });
+  const pid = (await E.DB.prepare("SELECT id FROM pendaftaran WHERE surel = 'hilang@contoh.id'").first()).id;
+  const jalur = `/api/admin/pendaftaran/${pid}/tautan-lacak`;
+  assert.equal((await panggil(jalur, "POST", null, {})).status, 401);
+  assert.equal((await panggil(jalur, "POST", "anggota", {})).status, 403);
+  assert.equal((await panggil("/api/admin/pendaftaran/999999/tautan-lacak", "POST", "admin", {})).status, 404);
+  assert.equal((await panggil("/api/daftar/lacak", "POST", null, { token: d.token })).status, 200);
+  const r = await panggil(jalur, "POST", "pengurus", {});
+  assert.equal(r.status, 200); assert.match(r.tautan_lacak, /\/daftar\/lacak#[0-9a-f]{64}$/);
+  const baru = r.tautan_lacak.split("#")[1];
+  assert.equal((await panggil("/api/daftar/lacak", "POST", null, { token: d.token })).status, 404, "tautan lama mati");
+  assert.equal((await panggil("/api/daftar/lacak", "POST", null, { token: baru })).status, 200);
+
+  const s = await panggil(`/api/admin/pendaftaran/${pid}/setujui`, "POST", "admin", {});
+  const belum = async () => (await panggil(`/api/admin/pendaftaran/${pid}`, "GET", "admin")).belum_aktivasi;
+  assert.equal(await belum(), 1);
+  assert.equal((await panggil("/api/admin/pendaftaran?status=disetujui", "GET", "admin")).baris.find((x) => x.id === pid).belum_aktivasi, true);
+  assert.equal((await panggil("/api/daftar/lacak", "POST", null, { token: baru })).pendaftaran.akun_aktif, false);
+  const a = await panggil("/api/aktivasi", "POST", null, { token: s.tautan_aktivasi.split("#t=")[1], sandi: "SandiKuat-12345!" });
+  assert.equal(a.surel, "hilang@contoh.id");
+  assert.equal(await belum(), 0);
+  assert.equal((await panggil("/api/daftar/lacak", "POST", null, { token: baru })).pendaftaran.akun_aktif, true);
 });

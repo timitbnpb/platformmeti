@@ -3,7 +3,7 @@ import { PROV } from "../../public/inti/prov_singkat.js";
 import { HALAMAN_ADM, KURASI_HAK, gerbangAdm, gerbangMasuk, hitungSatu, jejakAdm, kini, mk, salah, tanpaTabel, terjemah } from "./inti.js";
 import { USULAN_UTAS } from "./konsultasi.js";
 import { HARI_MS, lalin24, tglLalin } from "./lalin.js";
-import { PERLU_TAUTAN } from "./pendaftaran.js";
+import { PERLU_TAUTAN, BUKTI_BAYANGAN } from "./pendaftaran.js";
 
 // Nilai sudah divalidasi rute; batas laju dipanggil rute. dok = { kunci, nama, tipe, ukuran } (0060), null hanya untuk catatan kebutuhan data.
 export async function koreksiBaru(env, akun, d, dok = null) {
@@ -204,7 +204,7 @@ export async function ringkasAdmin(env, akun, sekarang = Date.now(), q = {}) {
   const usulan = USULAN_UTAS.map(() => "?").join(",");
   const [pendaftar, bukti, koreksi, klaim, ajuan, wilayah, orang, pesan, konsultasi, langganan, jam, perkenalan, perlu_tautan] = await Promise.all([
     hitungSatu(env, "SELECT COUNT(*) AS n FROM pendaftaran WHERE status = 'menunggu'"),
-    hitungSatu(env, "SELECT COUNT(*) AS n FROM pendaftaran_bukti WHERE status = 'menunggu'"),
+    hitungSatu(env, `SELECT (SELECT COUNT(*) FROM pendaftaran_bukti WHERE status = 'menunggu') + (SELECT COUNT(*) FROM jejak j WHERE ${BUKTI_BAYANGAN}) AS n`),
     hitungSatu(env, "SELECT COUNT(*) AS n FROM koreksi_usul WHERE status = 'baru'"),
     hitungSatu(env, "SELECT COUNT(*) AS n FROM org_klaim WHERE status = 'baru'"),
     hitungSatu(env, "SELECT COUNT(*) AS n FROM org_ajuan WHERE status = 'baru'"),

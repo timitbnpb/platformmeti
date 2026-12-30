@@ -103,7 +103,8 @@
 
 /* ===== dua kolom ===== */
 .ps-kolom{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);align-items:start;margin-top:24px}
-.ps-utama,.ps-samping{display:grid;gap:24px;min-width:0}
+.ps-utama,.ps-samping,.ps-isi{display:grid;gap:24px;min-width:0}
+.ps-isi>:empty{display:none}.ps-isi>.kg-papan{margin-top:0}
 @media (min-width:960px){.ps-kolom{grid-template-columns:minmax(0,1fr) 320px}.ps-samping{position:sticky;top:88px}}
 .ps-kolom .pf-ex+.pf-ex{margin-top:0}
 
@@ -193,12 +194,12 @@ dialog.ps-dlg{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px)
 .ps-potong-k{display:grid;gap:8px;width:min(300px,100%)}
 .ps-potong-k input[type=range]{width:100%;accent-color:var(--accent)}
 /* kepala kartu bagian: judul kiri, ikon sunting/tambah sejajar kanan (audit UI 2) */
-#pfPanel .jm-ex>.jm-ex-hd{align-items:center}
-#pfPanel .jm-ex>.jm-ex-hd>.jm-ex-aksi{grid-row:1;align-self:center}
+#pfPanel .jm-ex>.jm-ex-hd{align-items:center;grid-template-columns:minmax(0,1fr) auto}
+#pfPanel .jm-ex>.jm-ex-hd>.jm-ex-aksi{grid-column:2;grid-row:1;align-self:center}
 
 /* kartu "Profil di direktori": teks deskripsi rata kanan-kiri, blok diberi jarak */
 .prk-isi{display:grid;gap:12px}
-.prk-teks{margin:0;text-align:justify;hyphens:auto}
+.prk-teks{margin:0}
 .prk-st{margin:0}
 .prk-taut{justify-self:start}
 .prk-dari{display:block;margin-top:8px}

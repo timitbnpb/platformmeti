@@ -1,12 +1,13 @@
-/* /admin tab Ringkasan (kunci tab tetap "hariini"): pita periode, Angka utama (periode vs pembanding), Perlu tindakan, Papan wilayah.
-   Satu panggilan GET /api/admin/ringkas?dari=&sampai=. Kunci yang belum dikirim server (undefined/null) tampil "Belum ada data", bukan nol.
+/* /admin tab Hari ini: kartu Persiapan (hilang sesudah tujuh langkah beres), Perlu tindakan, antrean (admin_kotak.js), lalu angka periode terlipat.
+   Angka dari GET /api/admin/ringkas?dari=&sampai=. Yang nol dan tanpa pembanding tidak ditampilkan; papan wilayah muncul sesudah ada isinya.
    INP: chrome pita (aria-pressed, label, tanggal) berubah sinkron di handler; ambil data dan gambar ulang menyusul lewat nanti(). */
 import { segarkan } from "/inti/kesegaran.js";
-import { t, angka, tanggal } from "/i18n.js";
-import { esc, api, nanti, hantuHtml, kosongHtml, ikon } from "/inti/umum.js";
+import { t, angka, tanggal, kamusMalas } from "/i18n.js";
+import { esc, api, nanti, hantuHtml, kosongHtml, ikon, pesanHtml, galatTeks } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
 import { batangHtml, pasangBar } from "/analisis.js";
 import { kepalaTab, ubinKepala, keadaan, data } from "/admin_umum.js";
+import { panelKotak } from "/admin_kotak.js";
 
 const KUNCI_SIMPAN = "meti.adm.periode";
 const MODE = ["hari", "minggu", "bulan", "rentang", "12bln"];
@@ -89,7 +90,21 @@ async function tren() {
   };
 }
 
-export function panelHariIni(panel, { tabAda }) {
+/* Tujuh langkah hari pertama: [kunci (i18n adm.siap.<kunci>, dan medan GET /api/admin/persiapan kecuali "dua"), tautan, tab] */
+const SIAP = [
+  ["dua", "/profil-saya#keamanan"], ["rekening", "/admin?tab=iuran&bagian=atur", "iuran"], ["anggota", "/admin?tab=anggota&bagian=muat", "anggota"], ["akun", "/admin?tab=akun", "akun"],
+  ["kirim", "/admin?tab=anggota&bagian=akun", "anggota"], ["kta", "/admin?tab=kta", "kta"], ["tagihan", "/admin?tab=iuran&bagian=tagihan", "iuran"],
+];
+/** Murni. beres = { dua, rekening, ... }; "" bila semuanya sudah. */
+export function siapHtml(beres) {
+  const n = SIAP.filter(([k]) => beres[k]).length;
+  if (n === SIAP.length) return "";
+  return `<aside class="jm-rs-tindak jm-rs-siap" aria-labelledby="rsSj"><h2 id="rsSj">${ikon("centang", 20)}${esc(t("adm.siap.j", { n: angka(n), dari: angka(SIAP.length) }))}</h2><ul>${SIAP.map(([k, href, tab], i) =>
+    `<li><a href="${esc(href)}"${tab ? ` data-ke="${tab}"` : ""}><b class="jm-rs-ang ${beres[k] ? "jm-rs-info" : "jm-rs-warn"}">${beres[k] ? `${ikon("centang", 20)}<span class="sr">${esc(t("adm.siap.beres"))}</span>` : i + 1}</b><span class="jm-rs-tt"><strong>${esc(t("adm.siap." + k))}</strong><small>${esc(t(`adm.siap.${k}.s`))}</small></span>${ikon("panah-kanan", 16)}</a></li>`).join("")}</ul></aside>`;
+}
+
+export function panelHariIni(panel, { tabAda, saya }) {
+  const keAntrean = location.hash === "#antrean";   // tautan lama ?tab=kotak
   const s = baca() || {};
   const H = hariIni();
   const K = {
@@ -97,8 +112,25 @@ export function panelHariIni(panel, { tabAda }) {
     ren: sah(s.dari) && sah(s.sampai) && s.dari <= s.sampai && selisih(s.dari, s.sampai) <= MAKS_HARI ? [s.dari, s.sampai] : [tambahHari(H, -6), H],
   };
   let urutan = 0;
-  panel.innerHTML = `${kepalaTab("ringkasan", "adm.rs.ey", "adm.rs.j", "adm.rs.d").replace("jm-kh-tab", "jm-kh-tab jm-kh-gelap")}
-    <div class="jm-rs-pita" id="rsPita"></div><div class="jm-adm-rapat" id="rsIsi">${hantuHtml(5)}</div>`;
+  panel.innerHTML = `${kepalaTab("ringkasan", "adm.rs.ey", "adm.hi.tab", "adm.rs.d").replace("jm-kh-tab", "jm-kh-tab jm-kh-gelap")}
+    <div class="jm-adm-rapat"><div id="rsSiap"></div>
+    <div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-utama" id="rsPesan">${ikon("whatsapp", 18)}<span>${esc(t("adm.hi.pesan"))}</span></button></div>
+    <div id="rsTindak"></div>
+    <section id="antrean" aria-labelledby="rsAj"><h2 id="rsAj" class="jm-rs-h">${ikon("daftar", 20)}${esc(t("adm.hi.antrean"))}</h2><div id="rsAntre"></div></section>
+    <details class="jm-ak-lipat"><summary>${ikon("analisis", 18)}<span>${esc(t("adm.hi.angka"))}</span></summary><div class="jm-rs-pita" id="rsPita"></div><div class="jm-adm-rapat" id="rsIsi">${hantuHtml(5)}</div></details>
+    <details class="jm-ak-lipat" id="rsData"><summary>${ikon("info", 18)}<span>${esc(t("adm.hi.data"))}</span></summary><div></div></details></div>`;
+  panelKotak(panel.querySelector("#rsAntre"));
+  if (keAntrean) nanti(() => panel.querySelector("#antrean")?.scrollIntoView());
+  panel.querySelector("#rsData").addEventListener("toggle", (e) => {
+    const d = e.currentTarget, wadah = d.lastElementChild;
+    if (d.open && !wadah.childElementCount) panelKotak(wadah, "data");
+  });
+  panel.querySelector("#rsPesan").addEventListener("click", (e) => {
+    const aksi = e.currentTarget.parentElement;
+    aksi.querySelector("[role=alert]")?.remove();
+    Promise.all([import("/admin_impor_chat.js"), kamusMalas("/admin_impor_chat.js")]).then(([m]) => m.bukaTempelPesan()).catch(() => aksi.insertAdjacentHTML("beforeend", pesanHtml("galat", galatTeks("jaringan"))));
+  });
+  api("/api/admin/persiapan").then((d) => { const el = panel.querySelector("#rsSiap"); if (el) el.innerHTML = siapHtml({ ...d, dua: !saya?.perlu_totp }); }).catch(() => {});
   const gambarTren = tabAda("statistik") ? tren() : null;   // diambil sekali; ditempel ulang tiap periode digambar
   const pita = panel.querySelector("#rsPita"), isi = panel.querySelector("#rsIsi");
 
@@ -138,7 +170,9 @@ export function panelHariIni(panel, { tabAda }) {
         .then(([r, kes, pb, kotak]) => nanti(() => {
           if (no !== urutan || !isi.isConnected) return;
           isi.removeAttribute("aria-busy");
-          isi.innerHTML = r.galat ? keadaan(r.galat) : gambar(r, kes, pb, [a, b], kotak?.hitung);
+          const g = r.galat ? { isi: "", tindak: keadaan(r.galat, true) } : gambar(r, kes, pb, [a, b], kotak?.hitung);
+          isi.innerHTML = g.isi;
+          panel.querySelector("#rsTindak").innerHTML = g.tindak;
           gambarTren?.then((pasang) => pasang(isi.querySelector("#rsTren")));
         }));
     });
@@ -168,7 +202,8 @@ export function panelHariIni(panel, { tabAda }) {
     const P = r.periode || {}, A = P.angka || {}, q = { ...kotak, ...r.antrean };
     const bd = [P.banding_dari || tambahHari(a, -selisih(a, b)), P.banding_sampai || tambahHari(a, -1)];
     const labPer = labelRentang([a, b]), labBd = labelRentang(bd);
-    const kartu = KARTU.filter(([, , ke]) => tabAda(ke)).map(([k, ik, ke]) => {
+    // tanpa angka periode ini maupun pembandingnya: kartunya tidak ditampilkan
+    const kartu = KARTU.filter(([k, , ke]) => tabAda(ke) && (A[k]?.n || A[k]?.banding)).map(([k, ik, ke]) => {
       const v = A[k] || {}, n = kosongKunci(A[k]) ? null : v.n;
       return `<section class="jm-rs-k"><a class="jm-rs-kh" ${taut(ke)}>${ikon(ik, 20)}<h3>${esc(t("adm.rs.k." + k))}</h3>${ikon("panah-kanan", 16)}</a>
         <div class="jm-rs-dua">${sel(t("adm.rs.periode"), labPer, n, kosongKunci(n) ? "" : pilDelta(n, v.banding), true)}${sel(t("adm.rs.pembanding"), labBd, kosongKunci(n) ? null : v.banding, "")}</div></section>`;
@@ -183,20 +218,20 @@ export function panelHariIni(panel, { tabAda }) {
     const totalTindak = tindak.reduce((z, x) => z + x[0], 0);
     const pTindak = tindak.length ? `<aside class="jm-rs-tindak" aria-labelledby="rsTj"><h2 id="rsTj">${ikon("lonceng", 20)}${esc(t("adm.rs.tindak"))}<span class="jm-pil jm-pil-bad">${esc(angka(totalTindak))}</span></h2><ul>${tindak.map(([n, ik, ke, nada, j, sub, saring, luar]) => `<li><a ${luar ? `href="${esc(luar)}"` : taut(ke, saring)}><b class="jm-rs-ang jm-rs-${nada}">${esc(angka(n))}</b><span class="jm-rs-tt"><strong>${esc(j)}</strong><small>${esc(sub)}</small></span>${ikon("panah-kanan", 16)}</a></li>`).join("")}</ul></aside>` : "";
     const sat = (kes && kes.ringkas) || {};
-    ubinKepala(panel, [{ ikon: "lonceng", nilai: totalTindak, label: t("adm.hi.k.menunggu") }, { ikon: "orang", nilai: kosongKunci(A.pengunjung) ? "-" : A.pengunjung.n, label: t("adm.rs.k.pengunjung") }, { ikon: "centang", nilai: sat.basi || 0, label: t("adm.hi.k.data") }]);
-    return `<div class="jm-rs-grid${tindak.length ? "" : " jm-rs-satu"}"><section class="jm-rs-utama" aria-labelledby="rsUj"><h2 id="rsUj" class="jm-rs-h">${ikon("ringkasan", 20)}${esc(t("adm.rs.utama"))}</h2><div class="jm-rs-kartu">${kartu}</div></section>${pTindak}</div><div id="rsTren"></div>${papan(r.papan_wilayah)}`;
+    ubinKepala(panel, [{ ikon: "lonceng", nilai: totalTindak, label: t("adm.hi.k.menunggu") }, { ikon: "orang", nilai: A.pengunjung?.n || 0, label: t("adm.rs.k.pengunjung") }, { ikon: "centang", nilai: sat.basi || 0, label: t("adm.hi.k.data") }].filter((u) => u.nilai));
+    return { tindak: pTindak, isi: `<div class="jm-rs-grid jm-rs-satu"><section class="jm-rs-utama" aria-labelledby="rsUj"><h2 id="rsUj" class="jm-rs-h">${ikon("ringkasan", 20)}${esc(t("adm.rs.utama"))}</h2>${kartu ? `<div class="jm-rs-kartu">${kartu}</div>` : `<p class="jm-bantu">${esc(t("adm.rs.belum"))}</p>`}</section></div><div id="rsTren"></div>${papan(r.papan_wilayah)}` };
   }
 
   function papan(daftar) {
+    if (!daftar?.some((w) => w.anggota || w.menunggu || w.kegiatan_30h || w.admin_ada)) return "";   // 38 provinsi kosong tidak memberi tahu apa pun
     const kepala = `<h2 id="rsPj" class="jm-rs-h">${ikon("wilayah", 20)}${esc(t("adm.rs.papan"))}</h2>`;
-    if (!Array.isArray(daftar)) return `<section class="jm-rs-papan" aria-labelledby="rsPj">${kepala}<p class="jm-pil jm-rs-nodata">${esc(t("adm.rs.belum"))}</p></section>`;
     const grup = new Map();
     for (const w of daftar) { const p = String(w.pulau || "").trim() || "-"; if (!grup.has(p)) grup.set(p, []); grup.get(p).push(w); }
     const urut = (p) => { const i = PULAU.findIndex((x) => p.toLowerCase().startsWith(x)); return i < 0 ? 99 : i; };
     const isiP = [...grup].sort((x, y) => urut(x[0]) - urut(y[0])).map(([p, ws]) => `<div class="jm-rs-pulau"><h3>${esc(p)}<span class="jm-pil">${esc(t("adm.rs.n_prov", { n: angka(ws.length) }))}</span></h3><ul class="jm-rs-wil">${ws.map((w) => `<li><a ${taut("metiwilayah")}>
       <strong>${esc(w.nama)}</strong>
       <span class="jm-rs-pils"><span class="jm-pil${w.anggota ? "" : " jm-rs-redup"}">${esc(t("adm.rs.disetujui", { n: angka(w.anggota || 0) }))}</span>${w.menunggu ? `<span class="jm-pil jm-pil-warn">${esc(t("adm.rs.menunggu", { n: angka(w.menunggu) }))}</span>` : ""}<span class="jm-pil ${w.admin_ada ? "jm-pil-ok" : "jm-pil-bad"}">${esc(t(w.admin_ada ? "adm.rs.admin_ada" : "adm.rs.admin_belum"))}</span></span></a></li>`).join("")}</ul></div>`).join("");
-    return `<section class="jm-rs-papan" aria-labelledby="rsPj">${kepala}${isiP || `<p class="jm-pil jm-rs-nodata">${esc(t("adm.rs.belum"))}</p>`}</section>`;
+    return `<section class="jm-rs-papan" aria-labelledby="rsPj">${kepala}${isiP}</section>`;
   }
 
   terapkan();

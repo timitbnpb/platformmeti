@@ -26,8 +26,8 @@ dialog.jm-dlg::backdrop{background:rgb(11 23 38/.55)}
 /* Minta surel METI (inti/surel_minta.js) */
 .sm-baris{display:flex;align-items:center;gap:8px}.sm-baris .jm-isian{flex:1;min-width:0}.sm-domain{color:var(--ink2);white-space:nowrap}
 .sm-status{display:grid;gap:6px;margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--paper)}.sm-status p{margin:0}.sm-alamat{display:flex;flex-wrap:wrap;align-items:center;gap:8px;overflow-wrap:anywhere}
-/* tautan aktivasi */
-.jm-taut{display:grid;gap:8px;padding:14px;border-radius:var(--r-sm);background:var(--soft-hijau);color:var(--ink)}
+/* tautan aktivasi (kotak berisi medan); dibatasi div supaya tautan nama di dalam teks tidak ikut berbantal 14px */
+div.jm-taut{display:grid;gap:8px;padding:14px;border-radius:var(--r-sm);background:var(--soft-hijau);color:var(--ink);font-weight:400}
 .jm-taut input{font-family:var(--font);font-size:var(--t-tombol)}
 /* 404 */
 .jm-404{display:grid;justify-items:center;gap:14px;text-align:center;padding:32px 0}
@@ -413,6 +413,7 @@ p.jm-hitung.sr,.sr{position:absolute!important;width:1px;height:1px;overflow:hid
 /* pelacak: pasangan mengubah/mencabut sebagai dua kartu aturan + panah tindakan di tengah */
 /* Peran tipografi (gerbang-tipografi): halaman mewarisi, tidak menulis ukuran sendiri. */
 .jm-bantu{font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.jm-ex-bd>.jm-bantu+.jm-aksi{margin-top:12px}
 .jm-angka{font:700 var(--t-angka)/var(--lh-judul) var(--display);font-variant-numeric:tabular-nums}
 button,.jm-tbl,.jm-pil{font-family:var(--font);font-weight:600}
 /* REL v3 (pemilik 7 Nov 2026): kartu menempel ke bawah kanan, tiap butir berikon + label pendek, aktif hijau tua teks putih */
@@ -582,6 +583,7 @@ main>:is(section,div,article)+:is(section,div,article){margin-top:max(24px,var(-
 @media (max-width:760px){
   .jm-saring{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}
   .jm-saring>*{justify-self:stretch!important}
+  .jm-saring>.jm-tbl{padding-inline:12px}
   .jm-saring>:is(.jm-cari,.jm-hapus,:last-child:nth-child(even)){grid-column:1/-1!important}
   .jm-cari input,.jm-pil-pilih select,.jm-saring select,.jm-saring input,select,textarea,input:not([type=checkbox],[type=radio],[type=range],[type=file]){font-size:var(--t-masukan)}
   .jm-sumber-b{position:relative}
@@ -612,6 +614,11 @@ main>:is(section,div,article)+:is(section,div,article){margin-top:max(24px,var(-
 .jm-geser:hover>.jm-geser-pegangan::after{opacity:.9;background:var(--accent)}
 /* tab halaman gabungan (inti/tab_halaman.js): di HP tiap tab sama lebar, isi rata tengah */
 .jm-tab-rata>button{flex:1 1 0;justify-content:center;padding-inline:8px}
+/* tepat tiga tab di ponsel: satu baris dengan ikon di atas label, bukan dua baris berisi 2 lalu 1 */
+@media (max-width:599px){
+  html body .jm-tab.jm-tab-rata:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+  html body .jm-tab.jm-tab-rata:has(>:nth-child(3):last-child)>button{flex-direction:column;gap:4px;padding-inline:4px;font-size:var(--t-kecil)}
+}
 /* warna topik unik (8 Nov 2026) */
 .jm-tek-surya{--tk:var(--tp-surya)}.jm-tek-bayu{--tk:var(--tp-bayu)}.jm-tek-hidro{--tk:var(--tp-hidro)}.jm-tek-panas-bumi{--tk:var(--tp-panas)}
 .jm-tek-bioenergi{--tk:var(--tp-bio)}.jm-tek-biomassa-sampah{--tk:var(--tp-sampah)}.jm-tek-penyimpanan{--tk:var(--tp-simpan)}.jm-tek-nuklir{--tk:var(--tp-nuklir)}
@@ -803,7 +810,7 @@ html body .jm-kh:not(.rm-buka) h1{font-size:var(--t-h1)}
 html body .jm-kh:not(.rm-buka) .jm-kh-lead{font-size:var(--t-body)}
 html body .jm-kh .jm-kh-teks{gap:8px}
 html body .jm-kh .jm-kh-lead{max-width:none;text-align:start!important;text-wrap:pretty;overflow-wrap:break-word}
-@media (min-width:640px){html body .jm-kh .jm-kh-lead{text-align:justify!important;text-justify:inter-word;hyphens:auto!important;-webkit-hyphens:auto!important}}
+@media (min-width:640px){html body .jm-kh .jm-kh-lead{text-align:justify!important;text-wrap:wrap;text-justify:inter-word;hyphens:auto!important;-webkit-hyphens:auto!important}}
 @media (min-width:1000px){html body .jm-kh:not(.jm-kh-satu){grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;min-height:0}}
 html body .jm-kh.jm-kh-satu:not(:has(.jm-kh-ubin,.jm-kh-sisi)) .jm-kh-lead{max-width:min(100%,120ch)}
 @media (max-width:639px){html body .jm-kh{padding:16px;gap:14px;margin-block:12px 16px}}
@@ -835,9 +842,9 @@ html body .jm-kh-ubin:not(.pf-kepala-sisi *,.rm *,.jm-kh-tab *,.jm-tp-ubin)>.jm-
 html body .jm-kh .jm-kh-ey{display:flex;align-items:center;gap:8px;margin:0;font:700 var(--t-kecil)/var(--lh-rapat) var(--font);letter-spacing:normal;text-transform:none;color:var(--accent)}
 html body .jm-kh .jm-kh-ey svg{flex:none;width:16px;height:16px}
 html body .jm-kh .jm-kh-ey+h1,html body .jm-kh .jm-kh-ey+h2{margin-top:0}
-/* baris tautan terkait di dalam kepala (mis. "Lihat modul ..."): satu gaya, bukan paragraf kecil/besar acak */
-html body .jm-kh .jm-kh-teks>.jm-bantu,html body .jm-kh .jm-kh-teks>.jm-kh-lead:has(>a:only-child){display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;max-width:none;font:600 var(--t-body)/var(--lh-rapat) var(--font);text-align:start!important}
-html body .jm-kh .jm-kh-teks>.jm-bantu a,html body .jm-kh .jm-kh-teks>.jm-kh-lead>a:only-child{color:var(--accent);font-weight:600;text-decoration:none}
+/* baris tautan terkait di dalam kepala (mis. "Lihat modul ..."): satu gaya, bukan paragraf kecil/besar acak. Kalimat biasa yang kebetulan memuat satu nama bertaut otomatis bukan baris tautan. */
+html body .jm-kh .jm-kh-teks>.jm-bantu,html body .jm-kh .jm-kh-teks>.jm-kh-lead:has(>a:only-child:not(.jm-taut-auto)){display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;max-width:none;font:600 var(--t-body)/var(--lh-rapat) var(--font);text-align:start!important}
+html body .jm-kh .jm-kh-teks>.jm-bantu a,html body .jm-kh .jm-kh-teks>.jm-kh-lead>a:only-child:not(.jm-taut-auto){color:var(--accent);font-weight:600;text-decoration:none}
 html body .jm-kh-ubin:not(.pf-kepala-sisi *,.rm *,.jm-kh-tab *,.jm-tp-ubin)>.jm-kh-ub .jm-kh-angka{white-space:normal}
 html body .jm-kh-ubin:not(.pf-kepala-sisi *,.rm *,.jm-kh-tab *,.jm-tp-ubin)>.jm-kh-ub .jm-kh-angka b{white-space:normal;overflow-wrap:anywhere;min-width:0}
 .jm-cak-kartu{list-style:none;margin:12px 0;padding:0}

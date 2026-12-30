@@ -29,7 +29,7 @@ export function panelTagihan(host) {
     ? `<span class="jm-aksi">${cetakHtml(r)}${aksiBtnHtml({ "lunas": Number(r.id) }, "centang", "itg.a.lunas")}${aksiBtnHtml({ "kategori": Number(r.id) }, "ubah", "itg.a.kategori")}${r.status === "menunggu" ? aksiBtnHtml({ "tolak": Number(r.id) }, "silang", "itg.a.tolak") : ""}${teguranKe(r) < 2 ? aksiBtnHtml({ "tegur": Number(r.id) }, "surel", "itg.a.tegur") : ""}${aksiBtnHtml({ "batal": Number(r.id) }, "blokir", "itg.a.batal", "jm-tbl-bahaya")}</span>` : `<span class="jm-aksi">${cetakHtml(r)}</span>${r.catatan ? `<small class="jm-bantu">${esc(r.catatan)}</small>` : ""}`);
   function gambar() {
     pasangTabel(el, {
-      baris: S.baris, per: 20, cari: true, kosong: "itg.kosong", galatHtml: keadaan, csv: { nama: "tagihan-iuran-" + S.tahun, kepala: ["nomor", "nama", "tahun", "kategori", "nominal", "jatuh_tempo", "status", "dibayar_pada"], baris: (r) => [r.nomor, r.nama, r.tahun, r.kategori, r.nominal, r.jatuh_tempo, r.status, r.dibayar_pada] },
+      baris: S.baris, per: 20, cari: true, kosong: S.status ? "itg.kosong" : "itg.kosong_tahun", galatHtml: keadaan, csv: { nama: "tagihan-iuran-" + S.tahun, kepala: ["nomor", "nama", "tahun", "kategori", "nominal", "jatuh_tempo", "status", "dibayar_pada"], baris: (r) => [r.nomor, r.nama, r.tahun, r.kategori, r.nominal, r.jatuh_tempo, r.status, r.dibayar_pada] },
       kolom: [
         K("nama", (r) => `<span class="kg-sel"><b>${esc(r.nama || r.anggota_id)}</b><small>${esc(r.nomor)}</small></span>`, { teks: (r) => [r.nama, r.nomor].join(" "), nilai: (r) => r.nama || "" }),
         K("kategori", (r) => esc(label("itg.kat.", r.kategori)), { saring: true, label: (v) => label("itg.kat.", v) }),
@@ -44,7 +44,11 @@ export function panelTagihan(host) {
   async function muat() {
     try { const d = await api(`/api/iuran-tagihan/admin?tahun=${S.tahun}${S.status ? "&status=" + S.status : ""}`); S.baris = d.baris; S.teguran = d.teguran; }
     catch (e) { el.innerHTML = keadaan(e.kode || "umum"); return; }
-    nanti(gambar);
+    nanti(() => {
+      gambar();
+      // belum ada tagihan sama sekali: prasyaratnya basis anggota
+      if (!S.baris.length && !S.status) el.insertAdjacentHTML("beforeend", `<p><a class="jm-tbl jm-tbl-kecil" href="/admin?tab=anggota&amp;bagian=muat" data-ke="anggota">${ikon("unggah", 16)}<span>${esc(t("akg.t.muat"))}</span></a></p>`);
+    });
   }
   const aksi = async (id, badan, pesan) => { await api("/api/iuran-tagihan/" + id, { metode: "PATCH", badan }).then((h) => kabari("ok", [t(pesan), "kta_sampai" in h ? (h.kta_sampai ? t("itg.a.lunas_kta", { tanggal: tanggal(h.kta_sampai, { gaya: "panjang" }) }) : t("itg.a.lunas_tanpa_kta")) : ""].join(" ").trim())); muat(); };
 

@@ -11,7 +11,7 @@ export function panelPokja(panel) {
   panel.innerHTML = `${kepalaTab("sambung", "pokja.adm.ey", "pokja.adm.j", "pokja.adm.d")}<div class="bo-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-baru>${ikon("tambah", 16)}<span>${esc(t("pokja.adm.baru"))}</span></button></div><div class="pokja-tabel">${hantuHtml(4)}</div>`;
   let el = panel.querySelector(".pokja-tabel");
   const kolom = () => [
-    { k: "nama", judul: t("pokja.f.nama"), tampil: (r) => `<a href="/pokja?id=${Number(r.id)}">${esc(r.nama)}</a>` },
+    { k: "nama", judul: t("pokja.f.nama"), tampil: (r) => `<a href="/ruang-kerja?id=${Number(r.id)}#pokja">${esc(r.nama)}</a>` },
     { k: "bidang", judul: t("pokja.f.bidang"), nilai: (r) => t("pokja.bd." + r.bidang), tampil: (r) => esc(t("pokja.bd." + r.bidang)) },
     ...[["anggota", "pokja.anggota"], ["minta", "pokja.adm.minta"], ["rapat90", "pokja.adm.rapat90"], ["dok90", "pokja.adm.dok90"]].map(([k, j]) => ({ k, judul: t(j), num: true, tampil: (r) => esc(angka(r[k])) })),
     { k: "aktif", judul: t("pokja.adm.status"), tampil: (r) => esc(t(r.aktif ? "pokja.adm.aktif" : "pokja.adm.tutup")) },

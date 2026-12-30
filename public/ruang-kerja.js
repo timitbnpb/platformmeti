@@ -1,13 +1,13 @@
-/* /ruang-kerja: tugas, KPI, linimasa, pendataan, dan verifikasi. Hak diputus server; layar hanya menampilkan tombol yang memang boleh dipakai. */
+/* /ruang-kerja: tugas, KPI, linimasa, pendataan, verifikasi, dan kelompok kerja (pokja.js). Hak diputus server; layar hanya menampilkan tombol yang memang boleh dipakai. */
 import { t, angka, tanggal } from "/i18n.js";
 import { api, esc, ikon, nanti, hantuHtml, galatHtml, kosongHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { exHtml, pilihHtml } from "/inti/komponen.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
-import { tabHalaman } from "/inti/tab_halaman.js";
+import { tabHalaman, pasangSekali } from "/inti/tab_halaman.js";
 import { batangHtml, jendelaBorang, medanHtml } from "/inti/borang.js";
 
-await mulaiHalaman();
+const saya = await mulaiHalaman();
 const akar = document.getElementById("isi");
 const STATUS = ["rencana", "jalan", "tinjau", "selesai", "batal"], PRI = ["tinggi", "sedang", "rendah"], BIDANG = ["organisasi", "advokasi", "sdm", "pendanaan", "umkm", "esg", "komunikasi", "internasional", "data"];
 const PIL = { rencana: "", jalan: "jm-pil-warn", tinjau: "jm-pil-warn", selesai: "jm-pil-ok", batal: "jm-pil-bad", baru: "jm-pil-warn", sah: "jm-pil-ok", tolak: "jm-pil-bad" };
@@ -123,6 +123,7 @@ async function catatan(id) {
 }
 
 akar.addEventListener("click", async (e) => {
+  if (e.target.closest("#rkp-pokja")) return; // tab Kelompok kerja menangani tombolnya sendiri (pokja.js)
   const h = e.target.closest("[data-hal]"), p = e.target.closest("[data-putus]"), b = e.target.closest("[data-aksi]");
   if (h && !h.disabled) { sorotHalaman(h, Number(h.dataset.hal)); if (h.closest("#rkIsian")) { S.data.hal = Number(h.dataset.hal); nanti(muatIsian); } else { S.tugas.hal = Number(h.dataset.hal); nanti(() => gambar("tugas")); } return; }
   if (p) {
@@ -146,10 +147,13 @@ akar.addEventListener("change", (e) => {
 let T;
 async function mulai() {
   akar.innerHTML = hantuHtml(5);
-  try { D = await api("/api/ruang-kerja"); } catch (e) { akar.innerHTML = e.kode === "fitur_belum_aktif" ? kosongHtml("sv.nonaktif") : galatHtml(e.kode || "umum"); return; }
-  const ada = TAB.filter((k) => k !== "cek" || D.saya.periksa), IK = { ringkas: "beranda", tugas: "centang", kpi: "grafik", lini: "linimasa", data: "tabel", cek: "perisai" };
-  akar.innerHTML = ada.map((k) => `<div id="rkp-${esc(k)}" class="jm-kisi" hidden></div>`).join("");
-  T = tabHalaman("rkTab", { label: "rk.judul", tab: ada.map((k) => ({ k, ikon: IK[k], teks: "rk.tab." + k, panel: "rkp-" + k, muat: async () => gambar(k) })) });
+  let galat = "";
+  try { D = await api("/api/ruang-kerja"); } catch (e) { D = null; galat = e.kode === "fitur_belum_aktif" ? kosongHtml("sv.nonaktif") : galatHtml(e.kode || "umum"); }
+  const ada = D ? TAB.filter((k) => k !== "cek" || D.saya.periksa) : ["ringkas"], IK = { ringkas: "beranda", tugas: "centang", kpi: "grafik", lini: "linimasa", data: "tabel", cek: "perisai" };
+  akar.innerHTML = [...ada, "pokja"].map((k) => `<div id="rkp-${esc(k)}" class="jm-kisi" hidden></div>`).join("");
+  // tugas gagal dimuat tidak menutup tab Kelompok kerja: datanya dari rute lain
+  T = tabHalaman("rkTab", { label: "rk.judul", tab: [...ada.map((k) => ({ k, ikon: IK[k], teks: "rk.tab." + k, panel: "rkp-" + k, muat: async () => { if (D) gambar(k); else document.getElementById("rkp-" + k).innerHTML = galat; } })),
+    { k: "pokja", ikon: "sambung", teks: "rk.tab.pokja", panel: "rkp-pokja", muat: pasangSekali("/pokja.js", "rkp-pokja", saya) }] });
 }
 document.addEventListener("jm:bahasa", mulai);
 mulai();

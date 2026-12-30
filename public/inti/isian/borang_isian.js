@@ -145,7 +145,7 @@ export function pasangBorangIsian(wadah, kode, { cara = "baru", nilai = {} } = {
   wadah._isian?.abort();
   const ac = wadah._isian = new AbortController(), o = { signal: ac.signal };
   wadah.innerHTML = `<div class="jm-form-grid is-kisi">${spek.medan.map((m) => medanHtml(m, nilai[m.nama], cara)).join("")}</div>
-    <fieldset class="is-sumber"><legend>${esc(t("is.b.sumber_judul"))}</legend><p class="jm-bantu">${esc(t("is.b.sumber_bantu"))}</p><div class="jm-form-grid">${SUMBER.map((m) => medanHtml(m, "", "baru")).join("")}</div></fieldset>`;
+    <fieldset class="is-sumber"><legend>${esc(t("is.b.sumber_judul"))}</legend><p class="jm-bantu">${esc(t("is.b.sumber_bantu"))}</p><div class="jm-form-grid">${SUMBER.map((m) => medanHtml(m, nilai[m.nama], "baru")).join("")}</div></fieldset>`;
   const hapus = (e) => { const k = e.target.closest?.("[data-medan]"); if (k?.querySelector(".is-galat:not([hidden])")) tanda(wadah, k.dataset.medan, ""); };
   wadah.addEventListener("input", hapus, o); wadah.addEventListener("change", hapus, o); wadah.addEventListener("unggah:ubah", hapus, o);
   if (spek.medan.some((m) => m.jenis === "org")) pasangOrg(wadah, o);

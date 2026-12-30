@@ -86,6 +86,15 @@ export function kenali(lembar) {
   return { ...dasar, peta: p, iuran: terbaik.iuran, asing: terbaik.asing, kepala: terbaik.kepala, guna: calon ? "calon" : anggota ? "anggota" : "lewati", jumlah: isi.filter((b) => rapi(b[p.nama ?? p.nama_depan])).length };
 }
 
+/** Tempelan spreadsheet: lembar anggota cukup berkolom nama di baris pertama, nomor anggota tidak wajib. Lembar calon tetap dikenali seperti berkas. */
+export function kenaliTempelan(lembar) {
+  const k = kenali(lembar);
+  if (k.guna !== "lewati") return k;
+  const p = petaKolom(lembar.baris[0] ?? []);
+  if (!adaNama(p.peta)) return k;
+  return { ...k, ...p, kepala: 0, guna: "anggota", jumlah: lembar.baris.slice(1).filter((b) => rapi(b[p.peta.nama ?? p.peta.nama_depan])).length };
+}
+
 /* ---------- merakit baris ---------- */
 const JENIS = [[/baru.?registrasi|registrasi baru/i, "baru-registrasi"], [/individu|perorangan|pribadi|personal/i, "individu"], [/utama/i, "utama"], [/perusahaan|korporat|badan usaha/i, "perusahaan"], [/organisasi|asosiasi|lembaga|ngo|yayasan|universitas/i, "organisasi"], [/koperasi/i, "koperasi"]];
 const STATUS = [[/wafat|meninggal|almarhum|\balm\b/i, "wafat"], [/tidak.?ditemukan|not.?found|kontak gagal/i, "tidak-ditemukan"], [/non.?aktif|inactive|tidak aktif/i, "nonaktif"], [/pasif/i, "pasif"], [/aktif|active/i, "aktif"]];

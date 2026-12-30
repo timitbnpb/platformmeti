@@ -336,9 +336,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Akun | Ruang saya | `/direktori-anggota` | Direktori anggota | tidak | tidak |
 | Akun | Ruang saya | `/saran` | Saran dan masukan | tidak | tidak |
 | Akun | Ruang saya | `/profil-saya` | Profil saya | tidak | tidak |
-| Akun | Ruang saya | `/diikuti` | Yang diikuti | tidak | tidak |
 | Akun | Ruang saya | `/kotak-masuk` | Kotak masuk | tidak | tidak |
-| Akun | Ruang saya | `/pokja` | Kelompok kerja | tidak | tidak |
 | Akun | Ruang saya | `/buat-event` | Acara saya | tidak | tidak |
 | Akun | Ruang saya | `/manfaat` | Manfaat anggota | tidak | tidak |
 | Akun | Ruang saya | `/calon-pengurus` | Calon pengurus | tidak | tidak |

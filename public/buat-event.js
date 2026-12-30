@@ -35,17 +35,36 @@ const medan = (r = {}) => [
   { nama: "tautan", label: "evu.f.tautan", jenis: "tautan", wajib: true, maks: 600, penuh: true, nilai: r.tautan, bantu: "evu.f.tautan_b" },
   { nama: "uraian", label: "evu.f.uraian", jenis: "panjang", wajib: true, min: 10, maks: 2000, nilai: r.uraian, bantu: "evu.f.uraian_b" },
 ];
+/* Satu formulir, satu tombol kirim: tombol utama menyimpan lalu mengirim ke admin, "Simpan draf" hanya menyimpan. Poster ikut di formulir ini. */
 function formulir(r) {
-  const d = jendelaBorang({ judul: t(r ? "evu.sunting_j" : "evu.buat"), tombol: t("evu.simpan"), medan: medan(r), isiHtml: () => pesanHtml("info", t(r?.status === "tayang" ? "evu.sunting_tayang" : "evu.alur")),
-    kirim: async (b) => {
+  const bisaKirim = !r || (["draf", "ditolak"].includes(r.status) && !r.lewat);
+  let id = r ? Number(r.id) : null, draf = false; // id diingat: bila poster atau kirim gagal, percobaan berikutnya menyunting draf yang sama
+  const d = jendelaBorang({ judul: t(r ? "evu.sunting_j" : "evu.buat"), tombol: t(bisaKirim ? "evu.kirim" : "evu.simpan"), ikonTombol: bisaKirim ? "panah-kanan" : "centang", medan: medan(r),
+    isiHtml: () => pesanHtml("info", t(r?.status === "tayang" ? "evu.sunting_tayang" : "evu.alur")),
+    kirim: async (b, form) => {
       if (b.akhir && b.akhir < b.tanggal) throw Object.assign(new Error("akhir"), { teks: t("evu.s.akhir") });
       if (b.jam_selesai && (!b.jam_mulai || ((!b.akhir || b.akhir === b.tanggal) && b.jam_selesai <= b.jam_mulai))) throw Object.assign(new Error("jam"), { teks: t("evu.s.jam") });
       if (b.organisasi_id === "-") b.organisasi_id = null;
-      await api("/api/event-usul" + (r ? "/" + Number(r.id) : ""), { metode: r ? "PUT" : "POST", badan: b });
-      if (!r) S.saya.hal = 1;
-      muat("saya");
+      const file = form.elements.poster.files[0], lain2 = form.querySelector("[data-draf]");
+      if (lain2) lain2.disabled = true; // kirimBorang hanya mengunci tombol utama
+      try {
+        const h = await api("/api/event-usul" + (id ? "/" + id : ""), { metode: id ? "PUT" : "POST", badan: b });
+        if (!id) { id = Number(h.id); S.saya.hal = 1; }
+        if (file) await unggahPoster(id, file);
+        if (bisaKirim && !draf) await api(`/api/event-usul/${id}/kirim`, { metode: "POST", badan: {} });
+      } finally { if (lain2) lain2.disabled = false; if (id) muat("saya"); }
     } });
-  const f = d.querySelector("form").elements;
+  const form = d.querySelector("form"), f = form.elements, kisi = form.querySelector(".jm-form-grid");
+  kisi.insertAdjacentHTML("beforeend", `<div class="jm-medan jm-penuh"><label for="evuPosterBaru">${esc(t("evu.poster_f"))} <span class="bo-ops">${esc(t("bo.opsional"))}</span></label><input class="jm-isian" type="file" id="evuPosterBaru" name="poster" accept="image/jpeg,image/png,image/webp"><p class="jm-bantu">${esc(t(r?.status === "tayang" ? "evu.poster_bt" : "evu.poster_b"))}</p></div>
+    <details class="jm-penuh"><summary class="jm-tbl jm-tbl-kecil">${ikon("tambah", 16)}<span>${esc(t("evu.lain"))}</span></summary><div class="jm-form-grid"></div></details>`);
+  const lain = kisi.querySelector("details");
+  lain.lastElementChild.append(...["akhir", "kuota", "prov"].map((n) => f[n].closest(".jm-medan")));
+  lain.open = !!(r && (r.akhir > r.tanggal || r.kuota || r.prov));
+  form.addEventListener("invalid", (e) => { if (lain.contains(e.target)) lain.open = true; }, true);
+  if (bisaKirim) {
+    form.querySelector("[data-tutup]").insertAdjacentHTML("beforebegin", `<button type="submit" class="jm-tbl" data-draf>${ikon("centang", 16)}<span>${esc(t("evu.draf"))}</span></button>`);
+    form.addEventListener("click", (e) => { const b = e.target.closest("[type=submit]"); if (b) draf = b.hasAttribute("data-draf"); });
+  }
   // isian tempat dan tautan mengikuti cara hadir; yang tidak dipakai disembunyikan dan tidak wajib
   const atur = () => { for (const [k, pakai, wajib] of [["lokasi", f.mode.value !== "daring", true], ["prov", f.mode.value !== "daring", false], ["tautan", f.mode.value !== "tatap_muka", true]]) { f[k].closest(".jm-medan").hidden = !pakai; f[k].required = pakai && wajib; f[k].disabled = !pakai; } };
   f.mode.addEventListener("change", atur); atur();
@@ -124,15 +143,15 @@ async function posterBersih(file) {
   c.getContext("2d").drawImage(g, 0, 0, c.width, c.height);
   return new Promise((ok, gagal) => c.toBlob((b) => (b ? ok(b) : gagal(new Error("kanvas"))), "image/webp", 0.85));
 }
+async function unggahPoster(id, file) {
+  const badan = await posterBersih(file).catch(() => { throw Object.assign(new Error("gambar"), { teks: t("evu.s.gambar") }); });
+  const h = await fetch(`/api/event-usul/${Number(id)}/poster`, { method: "PUT", credentials: "same-origin", headers: { "x-pb": "1", "content-type": "application/octet-stream" }, body: badan });
+  if (!h.ok) throw Object.assign(new Error("kirim"), { kode: (await h.json().catch(() => null))?.galat || "umum" });
+}
 function poster(r) {
   jendelaBorang({ judul: t("evu.poster"), tombol: t("evu.poster_kirim"), ikonTombol: "unggah",
     isiHtml: () => `${r.poster ? `<img src="${esc(r.poster)}" alt="${esc(t("evu.poster_kini"))}" class="evu-poster">` : ""}<div class="jm-medan"><label for="evuPoster">${esc(t("evu.poster_f"))}</label><input class="jm-isian" type="file" id="evuPoster" name="poster" accept="image/jpeg,image/png,image/webp" required aria-describedby="evuPosterB"><p class="jm-bantu" id="evuPosterB">${esc(t(r.status === "tayang" ? "evu.poster_bt" : "evu.poster_b"))}</p></div>`,
-    kirim: async (_, f) => {
-      const badan = await posterBersih(f.elements.poster.files[0]).catch(() => { throw Object.assign(new Error("gambar"), { teks: t("evu.s.gambar") }); });
-      const h = await fetch(`/api/event-usul/${Number(r.id)}/poster`, { method: "PUT", credentials: "same-origin", headers: { "x-pb": "1", "content-type": "application/octet-stream" }, body: badan });
-      if (!h.ok) throw Object.assign(new Error("kirim"), { kode: (await h.json().catch(() => null))?.galat || "umum" });
-      muat("saya");
-    } });
+    kirim: async (_, f) => { await unggahPoster(r.id, f.elements.poster.files[0]); muat("saya"); } });
 }
 
 function status(id, jenis, teks) { const st = akar.querySelector(`#evu-saya [data-butir="${Number(id)}"] .bo-status`); if (st) st.innerHTML = pesanHtml(jenis, teks); }

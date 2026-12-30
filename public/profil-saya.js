@@ -11,9 +11,10 @@ import { IKON_TEK } from "/inti/ikon_tek.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { namaProyek } from "/inti/nama_proyek.js";
 import { segarkanAvatar } from "/inti/akun_menu.js";
+import { pasangApl, bisaPasang } from "/inti/pwa.js";
 import { namaProvinsi, pasangFoto, fotoIsi, labelKeahlian, sertLabelHtml } from "/profil_tampil.js";
 
-await mulaiHalaman();
+const saya = await mulaiHalaman();
 pasangFoto();
 
 const BAGIAN = [["foto", "gambar"], ["pekerjaan", "direktori"], ["lokasi", "lokasi"], ["bio", "info"], ["keahlian", "topik"], ["tautan", "tautan"], ["riwayat", "linimasa"], ["kontak", "surel"]];
@@ -217,9 +218,13 @@ function gambarSamping() {
   const kta = kartu("kartu", "pf.kta.judul", p.kta ? `<p class="ps-kta">${ikon("centang", 18)}<span>${esc(t("pf.lencana"))}${p.kta.tahun_masuk ? ` ${esc(t("pf.sejak", { th: p.kta.tahun_masuk }))}` : ""}</span></p>` : `<p class="ps-kta ps-kta-belum">${ikon("info", 18)}<span>${esc(t("pf.kta.belum"))}</span></p>`);
   const baris = (aksi, ik, kunci, data = "") => `<li><button type="button" class="ps-set" data-aksi="${aksi}" ${data}>${ikon(ik, 18)}<span>${esc(t(kunci))}</span></button></li>`;
   const set = kartu("kunci", "pf.set.judul", `<ul class="ps-sets">${baris("buka", "kunci", "pf.tab.privasi", 'data-bag="privasi"')}${baris("buka", "perisai", "pf.tab.keamanan", 'data-bag="keamanan"')}${p.foto ? baris("hapus-foto", "silang", "pf.foto.hapus") : ""}<li><a class="ps-set" href="/api/profil/saya/unduh" download>${ikon("unduh", 18)}<span>${esc(t("pf.unduh_data"))}</span></a></li></ul>`);
+  /* dipindah dari menu akun (S-8): hal yang jarang dipakai */
+  const taut = (href, ik, kunci) => `<li><a class="ps-set" href="${esc(href)}">${ikon(ik, 18)}<span>${esc(t(kunci))}</span></a></li>`;
+  const staf = ["admin", "super", "pengurus", "kurator", "wilayah"].includes(saya.peran);
+  const lain = kartu("daftar", "pf.lain", `<ul class="ps-sets">${taut("/otorisasi#sah", "lencana", "pf.lain.sah")}${taut("/portal", "direktori", "am.portal")}${taut("/langganan", "surel", "am.langganan")}${staf ? taut("/isi-data", "ubah", "ps.h.isi-data") : ""}${/^\d{2}$/.test(saya.wilayah_kode || "") ? taut(`/meti-wilayah/${saya.wilayah_kode}/kelola`, "wilayah", "am.wilayah_admin") : ""}${baris("tur", "tanya", "tur.ulang")}${baris("pasang", "tambah", "am.pasang", `id="am-pasang"${bisaPasang() ? "" : " hidden"}`)}</ul>`);
   const kenal = S.kenal?.length ? kartu("orang", "pf.kenal.judul", `<ul class="ps-kenal">${S.kenal.map((o) => `<li><span class="ps-logo">${ikon("orang", 20)}</span><span><b>${esc(o.nama)}</b>${o.jabatan_terkini ? `<small>${esc(o.jabatan_terkini)}</small>` : ""}</span></li>`).join("")}</ul>`) : "";
   const survei = S.survei?.kartuIsiHtml() ? kartu("survei", "svt.judul", S.survei.kartuIsiHtml()) : "";
-  samping.innerHTML = kartuAkunSaya() + lk + kta + survei + kartuKlaim() + set + kenal;
+  samping.innerHTML = kartuAkunSaya() + lk + kta + survei + kartuKlaim() + set + lain + kenal;
   pasangKlaim();
 }
 function muatKenal() {
@@ -545,6 +550,8 @@ document.addEventListener("click", (e) => {
   }
   else if (a === "tambah-ahli") tambahAhli($("fAhliBaru").value);
   else if (a === "hapus-foto") hapusFoto();
+  else if (a === "tur") import("/inti/tur.js").then((m) => m.bukaTur({ ulang: true })).catch(() => {});
+  else if (a === "pasang") pasangApl().then((h) => { if (h === "ok") b.hidden = true; });
   else if (a === "kirim-klaim") kirimKlaim(b);
   else if (a === "ajukan-ulang") { Z.ulang = true; Z.klaim = { id: "", nama: "", bukti: "" }; gambarSamping(); }
   else if (a === "keluar-satu") {

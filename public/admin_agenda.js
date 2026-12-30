@@ -3,6 +3,8 @@
 import { t, ada, angka, tanggal } from "/i18n.js";
 import { cariHtml, pilihHtml, hitungHtml } from "/inti/komponen.js";
 import { acaraMeti } from "/inti/unit.js";
+import { pasangDraf } from "/inti/borang.js";
+import { hariIni } from "/inti/umur.js";
 import { esc, api, nanti, debounce, hantuHtml, kosongHtml, galatHtml, galatTeks, ikon, pesanHtml, GalatApi } from "/inti/umum.js";
 
 const MAKS_NOTULEN = 30000;
@@ -89,7 +91,7 @@ export function panelAgenda(el, saya) {
       const x = S.bukti.get(b.id), n = x ? x.jumlah_foto || 0 : 0, dn = x ? x.dok_n || 0 : 0, nt = !!(x && x.ada_notulensi);
       return `<tr class="jm-ag-baris" data-ref="${esc(b.id)}" tabindex="0">
         <td class="jm-nowrap" data-l="${esc(t("adm.agenda.k.tgl"))}">${blokTgl(b.tanggal)}</td>
-        <td data-l="${esc(t("adm.agenda.k.judul"))}"><button type="button" class="jm-adm-nm" data-m="buka" data-ref="${esc(b.id)}"><strong>${esc(b.judul)}</strong></button>${b.mitra ? `<small class="jm-ag-mitra">${esc(b.mitra)}</small>` : ""}</td>
+        <td data-l="${esc(t("adm.agenda.k.judul"))}"><span class="jm-ag-jdl"><button type="button" class="jm-adm-nm" data-m="buka" data-ref="${esc(b.id)}"><strong>${esc(b.judul)}</strong></button>${bisaTulis ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-m="salin" data-ref="${esc(b.id)}" title="${esc(t("adm.agenda.salin"))}" aria-label="${esc(t("adm.agenda.salin_n", { judul: b.judul }))}">${ikon("salin", 16)}</button>` : ""}</span>${b.mitra ? `<small class="jm-ag-mitra">${esc(b.mitra)}</small>` : ""}</td>
         <td data-l="${esc(t("adm.agenda.k.jenis"))}"><span class="jm-pil">${esc(label(b.jenis))}</span></td>
         <td data-l="${esc(t("adm.agenda.k.sumber"))}"><span class="jm-pil">${esc(t("adm.agenda.sumber." + b.sumber_tipe))}</span></td>
         <td class="jm-ag-c" data-l="${esc(t("adm.agenda.k.foto"))}">${ikonStatus(n > 0, "gambar", n ? t("adm.agenda.foto_n", { n: angka(n) }) : t("adm.agenda.foto_nol"), n ? angka(n) : t("adm.agenda.st_belum"))}</td>
@@ -150,10 +152,19 @@ export function panelAgenda(el, saya) {
       </form></div>`;
     S.dok = det.dokumen || [];
     dokDaftar();
+    pasangNotulen();
     hitungKar();
     kisi(det.foto || []);
   }
 
+  /* notulen dan tempat saja: medan dokumen dan foto tersimpan sendiri saat berubah */
+  let drafNotulen = null, drafKg = null;
+  function pasangNotulen() {
+    drafNotulen = null;
+    if (!bisaTulis) return;
+    drafNotulen = pasangDraf($("agNotulen").closest(".jm-form"), "notulen:" + S.ref);
+    if (drafNotulen.pulih) kabar("info", t("bo.draf_pulih"));
+  }
   const hitungKar = () => { const a = $("agNotulen"), h = $("agHitungK"); if (a && h) h.textContent = t("adm.agenda.karakter", { n: angka(a.value.length), maks: angka(MAKS_NOTULEN) }); };
 
   function kisi(foto) {
@@ -295,18 +306,21 @@ export function panelAgenda(el, saya) {
 
   /* ---------- tambah, ubah, hapus kegiatan ---------- */
 
-  function formTambah() {
+  /* asal = kegiatan yang disalin (rapat rutin): nama, tempat, dan jenis ikut; tanggalnya hari ini */
+  function formTambah(asal) {
     S.ref = "";
     kabar("ok", "");
     host.innerHTML = `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("tambah", 20)}<h3>${esc(t("adm.agenda.tambah_judul"))}</h3></header>
       <form class="jm-adm-isi jm-form" id="kgForm" novalidate>
-        <div class="jm-medan"><label for="kgNama">${esc(t("adm.agenda.f.nama"))}</label><input class="jm-isian" id="kgNama" maxlength="200" autocomplete="off" required></div>
-        <div class="jm-ag-dua"><div class="jm-medan"><label for="kgTgl">${esc(t("adm.agenda.f.tgl"))}</label><input class="jm-isian" id="kgTgl" type="date" required></div>
+        <div class="jm-medan"><label for="kgNama">${esc(t("adm.agenda.f.nama"))}</label><input class="jm-isian" id="kgNama" maxlength="200" autocomplete="off" required value="${esc(asal?.judul || "")}"></div>
+        <div class="jm-ag-dua"><div class="jm-medan"><label for="kgTgl">${esc(t("adm.agenda.f.tgl"))}</label><input class="jm-isian" id="kgTgl" type="date" required value="${esc(hariIni())}"></div>
         <div class="jm-medan"><label for="kgAkhir">${esc(t("adm.agenda.f.tgl_akhir"))}</label><input class="jm-isian" id="kgAkhir" type="date"></div></div>
-        <div class="jm-medan"><label for="kgTempat">${esc(t("adm.agenda.tempat"))}</label><input class="jm-isian" id="kgTempat" maxlength="200" autocomplete="off"></div>
-        <div class="jm-medan"><label for="kgJenis">${esc(t("adm.agenda.fj"))}</label>${pilihHtml({ id: "kgJenis", ikon: "jenis", label: t("adm.agenda.fj"), opsi: JENIS_BARU.map((j) => [j, label(j)]), nilai: "lainnya" })}</div>
+        <div class="jm-medan"><label for="kgTempat">${esc(t("adm.agenda.tempat"))}</label><input class="jm-isian" id="kgTempat" maxlength="200" autocomplete="off" value="${esc(asal?.tempat || "")}"></div>
+        <div class="jm-medan"><label for="kgJenis">${esc(t("adm.agenda.fj"))}</label>${pilihHtml({ id: "kgJenis", ikon: "jenis", label: t("adm.agenda.fj"), opsi: JENIS_BARU.map((j) => [j, label(j)]), nilai: JENIS_BARU.includes(asal?.jenis) ? asal.jenis : "lainnya" })}</div>
         <div class="jm-aksi"><button type="button" class="jm-tbl" data-m="kembali">${ikon("panah-kiri", 18)}${esc(t("jm.batal"))}</button><button type="submit" class="jm-tbl jm-tbl-utama" id="kgBuat">${ikon("centang", 18)}${esc(t("adm.agenda.tambah_simpan"))}</button></div>
       </form></section>`;
+    drafKg = pasangDraf($("kgForm"), "agenda-baru:" + (asal?.id || ""));
+    if (drafKg.pulih) kabar("info", t("bo.draf_pulih"));
   }
   function badanKegiatan() {
     const judul = $("kgNama").value.trim(), tanggal_ = $("kgTgl").value, akhir = $("kgAkhir").value, tempat = $("kgTempat").value.trim();
@@ -320,6 +334,7 @@ export function panelAgenda(el, saya) {
     const tbl = $("kgBuat"); tbl.disabled = true; kabar("ok", "");
     try {
       const r = await api("/api/agenda/kegiatan", { metode: "POST", badan });
+      drafKg?.buang();
       S.acara.unshift({ id: r.ref, judul: badan.judul, tanggal: badan.tanggal, tanggal_selesai: badan.tanggal_selesai, jenis: badan.jenis, tempat: badan.tempat, sumber_tipe: "admin" });
       kabar("ok", t("adm.agenda.keg_dibuat"));
       await bukaEditor(r.ref);
@@ -381,6 +396,8 @@ export function panelAgenda(el, saya) {
     const tempat = ($("agTempat") || $("kgTempat")).value.trim(), notulensi = $("agNotulen").value;
     try {
       await api("/api/agenda/" + encodeURIComponent(S.ref), { metode: "PUT", badan: { tempat: tempat || null, notulensi: notulensi.trim() ? notulensi : null } });
+      drafNotulen?.buang();
+      pasangNotulen(); // draf lama dibuang, isian yang tersimpan menjadi awal yang baru
       kabar("ok", t("adm.agenda.tersimpan"));
       await segarkanRingkas();
     } catch (e) { kabar("galat", galatTeks(e.kode || "umum")); }
@@ -432,12 +449,13 @@ export function panelAgenda(el, saya) {
     switch (b.dataset.m) {
       case "urut": S.arah = S.urut === b.dataset.k ? -S.arah : 1; S.urut = b.dataset.k; nanti(isiTabel); break;
       case "buka": bukaEditor(b.dataset.ref); break;
-      case "kembali": kabar("ok", ""); nanti(rangkaDaftar); break;
+      case "kembali": if ($("kgForm")) drafKg?.buang(); kabar("ok", ""); nanti(rangkaDaftar); break; // di formulir baru tombol ini berlabel Batal
       case "hapus": konfirmasi("foto", b.dataset.id); break;
       case "hapus-dok": konfirmasi("dok", b.dataset.id); break;
       case "hapus-keg": konfirmasi("keg"); break;
       case "simpan-keg": simpanKegiatan(); break;
       case "tambah": formTambah(); break;
+      case "salin": formTambah(S.acara.find((x) => x.id === b.dataset.ref)); break;
     }
   }
   host.addEventListener("dragover", (e) => { const z = e.target.closest(".jm-ag-zona"); if (z) { e.preventDefault(); z.classList.add("jm-ag-zona-on"); } });

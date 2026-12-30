@@ -112,6 +112,11 @@ export async function putusanSaya(env, akun) {
   gerbangMasuk(akun);
   return baca(env, `SELECT ${KOL_PUTUS} FROM anggota_putusan WHERE ${MILIK} ORDER BY id DESC LIMIT 50`, akun.id);
 }
+/** Akun ini terkait dengan satu baris anggota? Syarat yang sama dengan berhentiAjukan. */
+export async function terkaitAnggota(env, akun) {
+  gerbangMasuk(akun);
+  return (await baca(env, "SELECT 1 ada FROM anggota_basis WHERE akun_id = ?1 OR id IN (SELECT anggota_id FROM kta WHERE akun_id = ?1) LIMIT 1", akun.id)).length > 0;
+}
 // false = anggota tidak ada. Sudah ada keputusan terbuka = 409 (indeks unik).
 export async function putusanBuat(env, akun, d) {
   gerbangAdm(akun);

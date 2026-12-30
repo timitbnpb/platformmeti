@@ -6,9 +6,6 @@
 .sy-org{display:inline-flex;align-items:center;gap:10px;min-height:var(--target);padding:4px 14px 4px 4px;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--card);color:var(--head);font:600 var(--t-tombol)/var(--lh-rapat) var(--font);text-decoration:none;max-width:100%}
 .sy-org>span:last-child{overflow-wrap:anywhere}
 .sy-org-0{padding-left:14px;color:var(--ink2);border-style:dashed}
-.sy-lk{display:grid;gap:10px}
-.sy-lk-angka{display:flex;align-items:baseline;gap:10px;margin:0;color:var(--ink2);font:400 var(--t-body)/var(--lh-isi) var(--font)}
-.sy-lk-angka b{color:var(--head);font:700 var(--t-angka)/1 var(--font)}
 .sy-cek{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .sy-cek-b{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border:1px dashed var(--line-ctl);border-radius:var(--r-pil);background:var(--card);color:var(--ink2);font:600 var(--t-kecil)/1 var(--font);text-decoration:none}
 .sy-cek-b.ok{border:1px solid transparent;background:var(--ok-bg);color:var(--ok)}
@@ -28,26 +25,18 @@
 
 /* daftar entitas */
 .sy-daftar{display:grid;gap:12px;margin:0 0 16px;padding:0;list-style:none}
-.sy-ent{display:grid;grid-template-columns:44px minmax(0,1.3fr) minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.sy-ent{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
 .sy-ent-nama{display:grid;gap:6px;min-width:0}
 .sy-ent-nama>a{color:var(--head);font:600 var(--t-body)/var(--lh-rapat) var(--font);text-decoration:none;overflow-wrap:anywhere}
 .sy-meta{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
 .sy-lead{position:relative;display:grid;place-items:center;width:44px;height:44px;flex:none;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--soft-hijau);color:var(--accent);overflow:hidden}
 .sy-lead>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--paper);padding:3px}
 .sy-lead .jm-ikt{width:22px;height:22px}
-.sy-ubah{display:flex;align-items:flex-start;gap:8px;min-width:0;color:var(--ink2);font:400 var(--t-kecil)/var(--lh-rapat) var(--font)}
-.sy-ubah>span{display:grid;gap:2px;min-width:0;overflow-wrap:anywhere}
-.sy-ubah b{color:var(--head);font-weight:600}
-.sy-ubah-0{color:var(--ink2);opacity:.6}
-@media (max-width:759px){
-  .sy-ent{grid-template-columns:44px minmax(0,1fr) auto}
-  .sy-ubah{grid-column:1/-1;grid-row:2}
-  .sy-ent>.jm-ikuti{grid-column:3;grid-row:1;white-space:nowrap}
-}
+.sy-ent>.jm-ikuti{white-space:nowrap}
 @media (max-width:639px){
-  div.sy-seg.sy-seg[role="tablist"]{grid-template-columns:repeat(6,minmax(0,1fr))!important}
-  div.sy-seg.sy-seg[role="tablist"]>button{grid-column:span 2}
-  div.sy-seg.sy-seg[role="tablist"]>button:nth-child(n+4){grid-column:span 3}
+  div.sy-seg[role="tablist"]:has(>:nth-child(5)){grid-template-columns:repeat(6,minmax(0,1fr))!important}
+  div.sy-seg[role="tablist"]:has(>:nth-child(5))>button{grid-column:span 2}
+  div.sy-seg[role="tablist"]:has(>:nth-child(5))>button:nth-child(n+4){grid-column:span 3}
 }
 
 /* umpan baru */
@@ -74,7 +63,6 @@
 .sy-dua{display:grid;gap:24px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .sy-dua>div{min-width:0}
 .sy-sub{display:flex;align-items:center;gap:8px;margin:0 0 12px;color:var(--head);font:600 var(--t-h3)/var(--lh-rapat) var(--font)}
-.sy-dua .sy-ent{grid-template-columns:44px minmax(0,1fr) auto}
 @media (max-width:999px){.sy-dua{grid-template-columns:minmax(0,1fr)}}
 
 /* keadaan kosong (pola .pfs-kosong) */

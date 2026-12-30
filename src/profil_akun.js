@@ -234,7 +234,7 @@ export const rute = {
     const id = idAkun(p, p.params.id);
     if (id == null || !env.BERKAS) return gagal("tidak_ditemukan");
     const f = await hak.profilFotoKunci(env, akun, id);
-    if (!f?.ada) return gagal("tidak_ditemukan");
+    if (!f?.ada) return p.params.id === "saya" ? new Response(null, { status: 204, headers: PRIVAT }) : gagal("tidak_ditemukan"); // belum memasang foto itu wajar, bukan galat di konsol
     const o = await env.BERKAS.get(f.kunci);
     if (!o) return gagal("tidak_ditemukan");
     const etag = o.httpEtag || `"${f.v}"`;

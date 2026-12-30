@@ -1,16 +1,14 @@
-/* /diikuti: daftar yang diikuti + "Ringkasan minggu ini" (7 hari: ajuan lembaga dan koreksi yang disetujui, berita, regulasi baru).
-   Data: /api/ikuti, /api/ikuti/ringkasan; nama dari /data/*.json. Membuka halaman ini menandai ringkasan sudah dilihat (lonceng turun). */
+/* Tab "Diikuti" di /saya: daftar yang diikuti + "Ringkasan minggu ini" (7 hari: ajuan lembaga dan koreksi yang disetujui, berita, regulasi baru).
+   Data: /api/ikuti, /api/ikuti/ringkasan; nama dari /data/*.json. Membuka tab ini menandai ringkasan sudah dilihat (lonceng turun). */
 import { rumahTopik } from "/inti/rumah_tek.js";
 import { t, tanggal, tanggalDariUnix } from "/i18n.js";
 import { api, esc, ikon, galatTeks, kosongHtml, pesanHtml } from "/inti/umum.js";
-import { mulaiHalaman } from "/inti/kepala.js";
 import { siapHtml } from "/inti/siap.js";
 import { exHtml } from "/inti/komponen.js";
 import { namaProyek } from "/inti/nama_proyek.js";
 import { namaProvinsi } from "/profil_tampil.js";
 
-await mulaiHalaman();
-const akar = document.getElementById("isi");
+let akar;
 const IK = { proyek: "proyek", organisasi: "direktori", provinsi: "wilayah", regulasi: "regulasi", tender: "peluang" };
 const BERKAS = { proyek: "proyek", organisasi: "organisasi?ringkas", regulasi: "regulasi" };
 const tautan = (jenis, ref) => jenis === "topik" ? rumahTopik(ref) : (jenis === "proyek" ? "/p/" : jenis === "organisasi" ? "/o/" : jenis === "provinsi" ? "/wilayah/" : jenis === "regulasi" ? "/regulasi?id=" : jenis === "topik" ? "/topik?id=" : "") + (jenis === "tender" ? "/lelang?putaran=" + encodeURIComponent(ref.startsWith("lel_") ? ref : "lel_" + ref) + "#putaran" : encodeURIComponent(ref));
@@ -46,11 +44,12 @@ function barisRingkasan(x) {
 function gambar(d, r) {
   const ringkas = r.item.length
     ? `<div class="jm-gulir"><table class="jm-tabel"><thead><tr>${["dk.c.tanggal", "dk.c.entitas", "dk.c.pembaruan"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${r.item.map(barisRingkasan).join("")}</tbody></table></div>`
-    : kosongHtml(d.baris.length ? "dk.ringkas_kosong" : "dk.kosong");
+    : kosongHtml("dk.ringkas_kosong");
   const daftar = d.baris.length
     ? `<div class="jm-gulir"><table class="jm-tabel"><thead><tr>${["dk.c.entitas", "dk.c.sejak"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}<th scope="col" data-urut="tidak">${esc(t("dk.c.surel"))}</th><th scope="col" data-urut="tidak">${esc(t("dk.c.aksi"))}</th></tr></thead><tbody>${d.baris.map((x) => `<tr><td data-l="${esc(t("dk.c.entitas"))}">${ent(x.jenis, x.ref)}</td><td class="jm-nowrap" data-l="${esc(t("dk.c.sejak"))}">${tgl(x.dibuat)}</td><td data-l="${esc(t("dk.c.surel"))}"><label class="dk-surel"><input type="checkbox" data-surel="${esc(x.jenis)}|${esc(x.ref)}"${x.surel ? " checked" : ""}><span>${esc(t("dk.surel"))}</span></label></td><td data-l="${esc(t("dk.c.aksi"))}"><button type="button" class="jm-tbl jm-tbl-kecil" data-lepas="${esc(x.jenis)}|${esc(x.ref)}" title="${esc(t("dk.lepas"))}">${ikon("silang", 16)}<span>${esc(t("dk.lepas"))}</span></button></td></tr>`).join("")}</tbody></table></div>`
     : kosongHtml("dk.kosong");
-  akar.innerHTML = exHtml({ id: "ringkasan", ikon: "kalender", judulHtml: esc(t("dk.ringkasan")), subHtml: esc(t("dk.ringkasan_sub")), isiHtml: ringkas })
+  // belum mengikuti apa pun: cukup satu kartu, bukan pesan kosong yang sama dua kali
+  akar.innerHTML = (d.baris.length || r.item.length ? exHtml({ id: "ringkasan", ikon: "kalender", judulHtml: esc(t("dk.ringkasan")), subHtml: esc(t("dk.ringkasan_sub")), isiHtml: ringkas }) : "")
     + exHtml({ id: "daftar", ikon: "bintang", judulHtml: esc(t("dk.daftar", { n: d.baris.length })), isiHtml: `<div id="dkPesan" aria-live="polite"></div>${daftar}${d.baris.length ? `<p class="jm-bantu">${ikon("info", 14)} ${esc(t("dk.surel_ket"))}</p>` : ""}` });
 }
 
@@ -64,22 +63,28 @@ async function muat() {
     akar.innerHTML = e.kode === "fitur_belum_aktif" ? siapHtml("dk.siap") + kosongHtml("dk.kosong") : pesanHtml("galat", galatTeks(e.kode || "umum"));
   }
 }
-/* Pilihan pengingat surel per hal (F65-215): bawaan mati; centang berubah seketika, gagal simpan mengembalikannya. */
-akar.addEventListener("change", async (e) => {
-  const c = e.target.closest("[data-surel]");
-  if (!c) return;
-  const [jenis, ref] = c.dataset.surel.split("|"), aktif = c.checked;
-  c.disabled = true;
-  try { await api("/api/ikuti/surel", { metode: "PUT", badan: { jenis, ref, aktif } }); document.getElementById("dkPesan").innerHTML = ""; }
-  catch (er) { c.checked = !aktif; document.getElementById("dkPesan").innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); }
-  c.disabled = false;
-});
-akar.addEventListener("click", async (e) => {
-  const b = e.target.closest("[data-lepas]");
-  if (!b) return;
-  const [jenis, ref] = b.dataset.lepas.split("|");
-  b.disabled = true;
-  try { await api(`/api/ikuti/${encodeURIComponent(jenis)}/${encodeURIComponent(ref)}`, { metode: "DELETE" }); await muat(); }
-  catch (er) { b.disabled = false; document.getElementById("dkPesan").innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); }
-});
-muat();
+/** Dipanggil sekali oleh /saya saat tab Diikuti pertama dibuka. */
+export async function pasang(el) {
+  akar = el;
+  /* Pilihan pengingat surel per hal (F65-215): bawaan mati; centang berubah seketika, gagal simpan mengembalikannya. */
+  akar.addEventListener("change", async (e) => {
+    const c = e.target.closest("[data-surel]");
+    if (!c) return;
+    const [jenis, ref] = c.dataset.surel.split("|"), aktif = c.checked;
+    c.disabled = true;
+    try { await api("/api/ikuti/surel", { metode: "PUT", badan: { jenis, ref, aktif } }); document.getElementById("dkPesan").innerHTML = ""; }
+    catch (er) { c.checked = !aktif; document.getElementById("dkPesan").innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); }
+    c.disabled = false;
+  });
+  akar.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-lepas]");
+    if (!b) return;
+    const [jenis, ref] = b.dataset.lepas.split("|");
+    b.disabled = true;
+    try { await api(`/api/ikuti/${encodeURIComponent(jenis)}/${encodeURIComponent(ref)}`, { metode: "DELETE" }); document.dispatchEvent(new CustomEvent("jm:ikuti")); }
+    catch (er) { b.disabled = false; document.getElementById("dkPesan").innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); }
+  });
+  document.addEventListener("jm:ikuti", muat);
+  document.addEventListener("jm:bahasa", muat);
+  await muat();
+}

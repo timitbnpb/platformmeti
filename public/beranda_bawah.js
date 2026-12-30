@@ -4,7 +4,7 @@
 import { t, ada, angka, tanggal } from "/i18n.js";
 import { esc, ikon, api } from "/inti/umum.js";
 import { SEMUA, kodeHal } from "/inti/peta_situs.js";
-import { exHtml, lihatSemuaHtml, sumberHtml } from "/inti/komponen.js";
+import { exHtml, lihatSemuaHtml, sumberHtml, rentangTeks } from "/inti/komponen.js";
 
 const IK_JENIS = { swasta: "koper", internasional: "globe", global: "kapal", bumn: "perisai", "kementerian-lembaga": "palu", pemda: "gedung", keuangan: "transaksi", asosiasi: "sambung", ormawa: "wisuda", "perguruan-tinggi": "akademi", "lsm-yayasan": "suka", koperasi: "orang", "think-tank": "kajian", donor: "berlian" };
 const namaJenis = (k) => (ada("is.o.kategori." + k) ? t("is.o.kategori." + k) : k);
@@ -40,7 +40,7 @@ const PINTU = [["proyek", "/proyek", "proyek", "proyek", "beranda.j.proyek"], ["
   ["direktori", "/direktori", "direktori", "organisasi", "beranda.j.direktori"], ["pustaka", "/pustaka", "buku", "dokumen", "beranda.j.pustaka"], ["topik", "/topik", "wisuda", "topik", "beranda.j.topik"], ["analisis", "/ruang-analisis", "kalkulator", "kartu", "ps.h.ruang-analisis", "beranda.j.insight.ket"]];
 function pintuHtml(B) {
   const p = B.katalog.pintu;
-  return `<section class="bw-pintu" aria-labelledby="bwPintuJ"><header><h2 id="bwPintuJ">${esc(t("beranda.s06.h"))}</h2><p class="bd-sbr">${esc(t("beranda.s06.p") + " " + t("bd.baru.s", { tanggal: tanggal(B.dibangun_pada) }))}</p></header>
+  return `<section class="bw-pintu" aria-labelledby="bwPintuJ"><header><h2 id="bwPintuJ">${esc(t("beranda.s06.h"))}</h2><p class="bd-sbr">${esc(t("beranda.s06.p") + " " + rentangTeks(B.katalog.tanggal, PINTU.map(([k]) => ({ direktori: "organisasi", pustaka: "dokumen" })[k] || k)))}</p></header>
     <ul>${PINTU.filter(([k]) => p[k]?.n).map(([k, u, ik, sat, judul, ket], i) => `<li><a class="bw-pt bw-c${Number((i % WARNA) + 1)}" href="${esc(u)}"><span class="bw-pt-ik">${ikon(ik, 24)}</span><span class="bw-pt-n"><b>${esc(angka(p[k].n))}</b> ${esc(t("beranda.jn." + sat))}</span><strong>${esc(t(judul))}</strong><small>${esc(t(ket || judul + ".ket"))}</small>${deretHtml(p[k].seri)}</a></li>`).join("")}</ul></section>`;
 }
 

@@ -300,8 +300,11 @@ function kelompokHtml(rows, turun) {
 const teksLalu = (lalu) => { const r = lalu.filter((b) => b.jenis === "regulasi").length; return r ? t("kal.lalu_reg", { n: angka(lalu.length - r), r: angka(r) }) : t("kal.lalu", { n: angka(lalu.length) }); };
 const sumberKal = () => sumberHtml(esc(t("kal.catatan", { tanggal: tanggal(D.dibangun_pada) })));
 function agendaHtml(rows) {
-  const dep = rows.filter((b) => b.akhir >= KINI), lalu = rows.filter((b) => b.akhir < KINI);
-  const isi = (dep.length ? kelompokHtml(dep, false) : kosongHtml("kal.kosong")) + (lalu.length ? `<details class="kal-lalu"><summary>${ikon("jejak", 18)}<span>${esc(teksLalu(lalu))}</span></summary>${kelompokHtml(lalu, true)}</details>` : "");
+  const dep = rows.filter((b) => b.akhir >= KINI).sort((a, c) => a.tanggal.localeCompare(c.tanggal)), lalu = rows.filter((b) => b.akhir < KINI);
+  /* Bulan-bulan terdekat sampai paling sedikit enam acara; sisanya dilipat. Tampilan Agenda di desktop memang diminta utuh. */
+  const batas = S.tampil === "agenda" && !HP.matches ? "" : bulanDari(dep[5]?.tanggal ?? ""), dekat = batas ? dep.filter((b) => bulanDari(b.tanggal) <= batas) : dep, sisa = dep.slice(dekat.length);
+  const isi = (dep.length ? kelompokHtml(dekat, false) : kosongHtml("kal.kosong"))
+    + (sisa.length ? `<details class="kal-lalu kal-lagi"><summary>${ikon("kalender", 18)}<span>${esc(t("kal.lagi", { n: angka(sisa.length) }))}</span></summary>${kelompokHtml(sisa, false)}</details>` : "") + (lalu.length ? `<details class="kal-lalu"><summary>${ikon("jejak", 18)}<span>${esc(teksLalu(lalu))}</span></summary>${kelompokHtml(lalu, true)}</details>` : "");
   return exHtml({ id: "ex-agenda", ikon: "daftar2", topik: t("kal.ex.agenda.ey"), judulHtml: dep.length ? hlHtml("kal.ex.agenda.j", angka(dep.length)) : esc(t("kal.ex.agenda.j0")), subHtml: esc(t("kal.ex.agenda.sub")),
     aksiHtml: aksiHtml({ csv: true }) + sumberKal(), isiHtml: `<div class="kal-agenda">${isi}</div>` });
 }
@@ -359,7 +362,7 @@ function gambarIsi() {
 /* ---------- popup acara / hari (dialog modal; di HP jadi lembar bawah lewat CSS) ---------- */
 const pop = () => document.getElementById("kalPop");
 const tglRentang = (b) => `${t("kal.hari." + hariKe(b.tanggal))}, ${tanggal(b.tanggal)}${b.akhir > b.tanggal ? ` - ${t("kal.hari." + hariKe(b.akhir))}, ${tanggal(b.akhir)}` : ""}`;
-const tutupX = () => `<button type="button" class="kal-pop-x" data-pop="tutup" aria-label="${esc(t("kal.pop.tutup"))}">${ikon("silang", 22)}</button>`;
+const tutupHtml = () => `<button type="button" class="kal-pop-x" data-pop="tutup" aria-label="${esc(t("kal.pop.tutup"))}">${ikon("silang", 22)}</button>`;
 const tampilPop = (html, opener) => {
   const d = pop(); d.innerHTML = html; OPENER = opener || OPENER;
   if (!d.open) d.showModal();
@@ -396,12 +399,14 @@ function bukaAcara(id, opener) {
   const terkait = D.baris.filter((x) => x.id !== b.id && x.jenis === b.jenis).sort((p, q) => Math.abs(utc(p.tanggal) - utc(b.tanggal)) - Math.abs(utc(q.tanggal) - utc(b.tanggal))).slice(0, 3).map((x) => acaraDari([x])[0]);
   const url = `${location.origin}/kalender#acara-${b.id}`, bagi = tautanBagi(url, b.judul);
   const tglTeks = tglRentang(b);
-  tampilPop(`<div class="kal-pop-isi"><div class="kal-pop-ban kal-g-${esc(kelasJenis(b.jenis))}${g.startsWith("/img/acara/") ? " kal-ban-p" : ""}">${g ? (g.startsWith("/img/acara/") ? `<img class="kal-ban-blur" src="${esc(g)}" alt="" aria-hidden="true" decoding="async" data-galat="hapus"><img class="kal-ban-poster" src="${esc(g)}" alt="" decoding="async" data-galat="hapus">` : `<img src="${esc(g)}" alt="" decoding="async" data-galat="hapus">`) : ""}<span class="kal-pop-ik">${ikon(IK_JENIS_G[b.jenis] || "kalender", 56)}</span>${tutupX()}</div>
-    <div class="kal-pop-kep">${pilJenis(b.jenis)}<h2 id="kalPopJ">${esc(b.judul)}</h2>
-      <p class="kal-pop-sub"><span>${ikon("kalender", 18)}<span>${esc(tglTeks)}</span></span>${lok ? `<span>${ikon("lokasi", 18)}<span>${esc(lok)}</span></span>` : ""}</p></div>
+  /* tanpa gambar: tidak ada spanduk kosong, ikon jenisnya duduk di kepala */
+  const ikHtml = () => `<span class="kal-pop-ik">${ikon(IK_JENIS_G[b.jenis] || "kalender", g ? 56 : 28)}</span>`;
+  tampilPop(`<div class="kal-pop-isi">${g ? `<div class="kal-pop-ban kal-g-${esc(kelasJenis(b.jenis))}${g.startsWith("/img/acara/") ? " kal-ban-p" : ""}">${(g.startsWith("/img/acara/") ? `<img class="kal-ban-blur" src="${esc(g)}" alt="" aria-hidden="true" decoding="async" data-galat="hapus"><img class="kal-ban-poster" src="${esc(g)}" alt="" decoding="async" data-galat="hapus">` : `<img src="${esc(g)}" alt="" decoding="async" data-galat="hapus">`)}${ikHtml()}${tutupHtml()}</div>` : ""}
+    <div class="kal-pop-kep">${g ? "" : tutupHtml() + ikHtml()}${pilJenis(b.jenis)}<h2 id="kalPopJ">${esc(b.judul)}</h2>
+      <p class="kal-pop-sub"><span>${ikon("kalender", 18)}<span>${esc(tglTeks)}${hari > 1 ? `, ${esc(t("kal.pop.durasi", { n: angka(hari) }))}` : ""}</span></span>${lok ? `<span>${ikon("lokasi", 18)}<span>${esc(lok)}${peta ? ` <a class="kal-peta" href="${esc(peta)}" target="_blank" rel="noopener noreferrer">${ikon("peta", 16)}<span>${esc(t("kal.pop.peta"))}</span></a>` : ""}</span></span>` : ""}</p></div>
     <div class="kal-pop-bd"><div class="kal-pop-kiri">${b.deskripsi ? `<p class="kal-pop-desk">${esc(b.deskripsi)}</p>` : ""}
       ${terkait.length ? `<section><h3>${esc(t("kal.pop.terkait"))}</h3><ul class="kal-trk-daftar">${terkait.map(kartuTerkait).join("")}</ul></section>` : ""}</div>
-    <aside class="kal-pop-kanan"><ul class="kal-pop-meta">${f("kalender", "kal.pop.tanggal", `${esc(tglTeks)}${hari > 1 ? ` <em>${esc(t("kal.pop.durasi", { n: angka(hari) }))}</em>` : ""}`)}${f("lokasi", "kal.pop.lokasi", lok ? `${esc(lok)}${peta ? ` <a class="kal-peta" href="${esc(peta)}" target="_blank" rel="noopener noreferrer">${ikon("peta", 16)}<span>${esc(t("kal.pop.peta"))}</span></a>` : ""}` : "")}${f("orang", "kal.pop.mitra", mitraHtml(b))}${f("gedung", "ukl.unit", b.unit ? esc(namaUnit(b.unit)) : "")}${f("peringatan", "ukl.bentrok_dengan", bentrokHtml(b))}${f("info", "kal.pop.sumber", sumberHtmlPop(b))}${f("tautan", "kal.pop.kontak", kontak)}</ul>
+    <aside class="kal-pop-kanan"><ul class="kal-pop-meta">${f("orang", ["regulasi", "tenggat"].includes(b.jenis) ? "kal.pop.penerbit" : "kal.pop.mitra", mitraHtml(b))}${f("gedung", "ukl.unit", b.unit ? esc(namaUnit(b.unit)) : "")}${f("peringatan", "ukl.bentrok_dengan", bentrokHtml(b))}${f("info", "kal.pop.sumber", sumberHtmlPop(b))}${f("tautan", "kal.pop.kontak", kontak)}</ul>
       <div class="kal-pop-aksi"><a class="jm-tbl" href="${esc(gcal(b))}" target="_blank" rel="noopener noreferrer">${ikon("kalender", 18)}<span>${esc(t("kal.pop.gcal"))}</span></a>
         <button type="button" class="jm-tbl" data-pop="ics" data-id="${esc(b.id)}">${ikon("unduh", 18)}<span>${esc(t("kal.pop.ics"))}</span></button>
         <button type="button" class="jm-tbl" data-pop="bagi" aria-expanded="false">${ikon("bagikan", 18)}<span>${esc(t("kal.pop.bagi"))}</span></button>
@@ -415,7 +420,7 @@ const bentrokHtml = (b) => lawanBentrok(b).map((x) => `${esc(x.judul)} <em>${esc
 const pilJenisHtml = (j) => pilJenis(j);
 const metaGabHtml = (ik, k, teks) => (teks ? `<li>${ikon(ik, 20)}<span><small>${esc(t(k))}</small>${esc(teks)}</span></li>` : "");
 function bukaGabungan(b, opener) {
-  tampilPop(`<div class="kal-pop-isi"><div class="kal-pop-kep">${tutupX()}${pilJenisHtml(b.jenis)}<h2 id="kalPopJ">${esc(b.judul)}</h2></div>
+  tampilPop(`<div class="kal-pop-isi"><div class="kal-pop-kep">${tutupHtml()}${pilJenisHtml(b.jenis)}<h2 id="kalPopJ">${esc(b.judul)}</h2></div>
     <div class="kal-pop-bd"><ul class="kal-pop-meta">${metaGabHtml("kalender", "kal.pop.tanggal", tglRentang(b))}${metaGabHtml("jam", "ukl.jam", jamRuang(b))}${metaGabHtml("denah", "ukl.ruang_rapat", jadwalRuang(b)?.ruang_rapat || "")}${metaGabHtml("gedung", "ukl.unit", b.unit ? namaUnit(b.unit) : "")}${metaGabHtml("peringatan", "ukl.bentrok_dengan", lawanBentrok(b).map((x) => `${x.judul} (${tanggal(x.mulai)})`).join("; "))}</ul>
     ${b.jenis === "batas" ? `<p class="jm-bantu">${esc(t("ukl.batas_ket"))}</p>` : ""}<div class="kal-pop-aksi"><a class="jm-tbl" href="${esc(b.tautan)}">${ikon("tautan", 18)}<span>${esc(t("ukl.buka"))}</span></a>${/^\/acara\/[a-z0-9-]+$/.test(b.tautan) ? `<button type="button" class="jm-tbl" data-ingat="${esc(b.tautan.slice(7))}" data-nama="${esc(b.judul)}">${ikon("lonceng", 18)}<span>${esc(t("ing.tombol"))}</span></button>` : ""}</div></div></div>`, opener);
 }
@@ -431,7 +436,7 @@ async function bannerBukti(ref, g) {
 function bukaHari(h, opener) {
   const r = ROWS.filter((b) => b.tanggal <= h && b.akhir >= h), lanjut = ROWS.filter((b) => b.tanggal > h).sort((a, c) => a.tanggal.localeCompare(c.tanggal))[0];
   const item = barisHtml;
-  tampilPop(`<div class="kal-pop-isi"><div class="kal-pop-kep">${tutupX()}<span class="kal-pop-ik">${ikon("kalender", 28)}</span><h2 id="kalPopJ">${esc(t("kal.pop.hari", { tanggal: tanggal(h, { gaya: "panjang" }) }))}</h2></div><div class="kal-pop-bd">
+  tampilPop(`<div class="kal-pop-isi"><div class="kal-pop-kep">${tutupHtml()}<span class="kal-pop-ik">${ikon("kalender", 28)}</span><h2 id="kalPopJ">${esc(t("kal.pop.hari", { tanggal: tanggal(h, { gaya: "panjang" }) }))}</h2></div><div class="kal-pop-bd">
     ${r.length ? `<ul class="kal-daftar">${r.map(item).join("")}</ul>` : `<p>${esc(t("kal.pop.kosong"))}</p>${lanjut ? `<h3>${esc(t("kal.pop.berikut"))}</h3><ul class="kal-daftar">${item(lanjut)}</ul>` : ""}`}</div></div>`, opener);
 }
 const gcal = (b) => `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(b.judul)}&dates=${b.tanggal.replaceAll("-", "")}/${iso(utc(b.akhir) + 864e5).replaceAll("-", "")}&details=${encodeURIComponent([mitraTeks(b), urlB(b)].filter(Boolean).join("\n"))}&location=${encodeURIComponent(lokasiTeks(b.lokasi))}`;

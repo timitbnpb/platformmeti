@@ -1,7 +1,7 @@
-/* /daftar (terbuka untuk tamu): formulir bertahap pendaftaran anggota. /daftar/lacak#<token>: status, iuran, rekening, unggah bukti.
+/* /daftar (terbuka untuk tamu): pendaftaran anggota dua langkah (kategori, lalu data). /daftar/lacak#<token>: status, iuran, rekening, unggah bukti.
    Tanpa NIK/KTP dan data keuangan. Token dikirim di BADAN permintaan. Teks lewat kamus i18n. */
 import { t, angka, tanggal, tanggalDariUnix, bahasa, bahasaData } from "/i18n.js";
-import { api, galatTeks, esc, pesanHtml, ikon, rupiah } from "/inti/umum.js";
+import { api, galatHtml, galatTeks, esc, pesanHtml, ikon, rupiah } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { pilihHtml } from "/inti/komponen.js";
 import { khUbin } from "/inti/kh.js";
@@ -9,6 +9,7 @@ import { unggahHtml } from "/inti/unggah.js";
 import { PROV } from "/inti/prov_singkat.js";
 import { susunDraf, simpanDraf, bacaDraf, hapusDraf, kirimFoto, salahLangkah, catatLangkah } from "/inti/daftar_draf.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
+import { tautanAdmin } from "/inti/hubungi_admin.js";
 
 await mulaiHalaman();
 const $ = (id) => document.getElementById(id);
@@ -32,11 +33,11 @@ const area = (id, kunci, maks) => `<div class="jm-medan jm-ambang"><textarea cla
 const pesan = (jenis, teks) => { const p = $("dft-pesan"); if (p) p.innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
 
 /* ======================================== formulir bertahap ======================================== */
-const S = { langkah: 1, jenis: "ngo", kepakaran: new Set() };
+const S = { langkah: 1, jenis: "individu", kepakaran: new Set() };
 const KUNCI_FOTO = "jm-daftar-foto"; // penanda unggah foto gagal, dibaca halaman lacak
 const toko = () => { try { return sessionStorage; } catch { return null; } };
 const simpan = () => { if (S.siap && !S.terkirim) simpanDraf(toko(), susunDraf($("dft-form").querySelectorAll("input,textarea,select"), S.langkah, S.undangan)); };
-const LANGKAH = ["dft.l1", "dft.l2", "dft.l3", "dft.l4"];
+const LANGKAH = ["dft.l1", "dft.l2"];
 
 function bentuk() {
   const prov = Object.entries(PROV).map(([k, v]) => [k, v[0]]);
@@ -47,31 +48,33 @@ function bentuk() {
       <div class="dft-jenis">${KAT.map((k) => `<label class="dft-ubin"><input type="radio" name="jenis" value="${k.kode}"${k.kode === S.jenis ? " checked" : ""}><span class="dft-no">${esc(String(k.no).padStart(2, "0"))}</span><span class="dft-ubin-teks"><b>${esc(L(k.nama))}</b><small>${esc(t("dft.orang", { n: k.perwakilan }))}, ${esc(rupiah(k.iuran_awal))}</small></span></label>`).join("")}</div>
     </fieldset>
     <fieldset class="dft-set" data-langkah="2" hidden><legend ${tx("dft.l2.j")}>${esc(t("dft.l2.j"))}</legend>
-      <div class="dft-dua">${medan("nama", "dft.nama", { auto: "name", perlu: true })}${medan("gelar", "dft.gelar", { maks: 40 })}</div>
+      ${medan("nama", "dft.nama", { auto: "name", perlu: true })}
       <div class="dft-dua">${medan("surel", "dft.surel", { tipe: "email", maks: 120, auto: "email", perlu: true, mode: "email" })}${medan("hp", "dft.hp", { tipe: "tel", maks: 20, auto: "tel", perlu: true, mode: "tel" })}</div>
-      <div class="dft-dua">${medan("jabatan", "dft.jabatan", { auto: "organization-title" })}${medan("organisasi", "dft.organisasi", { maks: 160, auto: "organization" })}</div>
-      <div class="dft-dua">${medan("kota", "dft.kota", { maks: 80, auto: "address-level2" })}${pilihHtml({ id: "prov", ikon: "wilayah", label: t("dft.prov"), opsi: [["", t("dft.prov.pilih"), "wilayah"], ...prov.map(([k, n]) => [k, n, "wilayah"])] })}</div>
-      <p class="dft-wilayah" id="dft-mw" hidden>${ikon("wilayah", 16)}<span></span></p>
-      ${medan("pendidikan", "dft.pendidikan", { maks: 120 })}
-    </fieldset>
-    <fieldset class="dft-set" data-langkah="3" hidden><legend ${tx("dft.l3.j")}>${esc(t("dft.l3.j"))}</legend>
       <div class="dft-org" id="dft-org" hidden>
-        ${medan("badan_nama", "dft.badan.nama", { maks: 160 })}
-        <div class="dft-dua">${pilihHtml({ id: "badan_sektor", ikon: "jenis", label: t("dft.badan.sektor"), opsi: [["", t("dft.badan.sektor"), "jenis"], ...SEKTOR.map((n) => [t("dft.sek." + n), t("dft.sek." + n), "jenis"])] })}${medan("badan_situs", "dft.badan.situs", { tipe: "url", maks: 200, mode: "url" })}</div>
-        ${area("badan_alamat", "dft.badan.alamat", 300)}
-        <div class="dft-dua">${medan("pj_nama", "dft.pj.nama")}${medan("pj_kontak", "dft.pj.kontak")}</div>
+        ${medan("badan_nama", "dft.badan.nama", { maks: 160, auto: "organization" })}
+        <label class="jm-cek dft-setuju"><input type="checkbox" id="pj_saya" checked><span ${tx("dft.pj.saya")}>${esc(t("dft.pj.saya"))}</span></label>
+        <div class="dft-dua" id="dft-pj" hidden>${medan("pj_nama", "dft.pj.nama")}${medan("pj_kontak", "dft.pj.kontak")}</div>
       </div>
-      <p class="dft-sub" ${tx("dft.kepakaran")}>${esc(t("dft.kepakaran"))}</p>
-      <div class="dft-tek">${TEK.map((k) => `<label class="dft-chip"><input type="checkbox" name="kepakaran" value="${k}">${IKON_TEK[k]}<span>${esc(t("pj.tek." + k))}</span></label>`).join("")}</div>
-      ${area("pengalaman", "dft.pengalaman", 1000)}
-      ${medan("tautan", "dft.tautan", { tipe: "url", maks: 200, mode: "url" })}
-    </fieldset>
-    <fieldset class="dft-set" data-langkah="4" hidden><legend ${tx("dft.l4.j")}>${esc(t("dft.l4.j"))}</legend>
       ${area("alasan", "dft.alasan", 1000)}
-      <p class="dft-sub" ${tx("dft.foto")}>${esc(t("dft.foto"))}</p>
-      ${unggahHtml({ id: "foto", terima: "image/jpeg,image/png,image/webp", maks: 2 * 1024 * 1024, bantu: t("dft.foto.bantu"), ikon: "gambar" })}
       <label class="jm-cek dft-setuju"><input type="checkbox" id="setuju" required>${ikon("perisai", 18)}<span ${tx("dft.setuju")}>${esc(t("dft.setuju"))}</span></label>
       <p class="dft-kecil"><a href="${esc(KEBIJAKAN)}" target="_blank" rel="noopener noreferrer" ${tx("dft.privasi")}>${esc(t("dft.privasi"))}</a></p>
+      <details class="dft-lipat"><summary ${tx("dft.lengkapi")}>${esc(t("dft.lengkapi"))}</summary><div class="dft-set">
+        <div class="dft-dua">${medan("gelar", "dft.gelar", { maks: 40 })}${medan("jabatan", "dft.jabatan", { auto: "organization-title" })}</div>
+        <div id="dft-kampus">${medan("organisasi", "dft.organisasi", { maks: 160, auto: "organization" })}</div>
+        <div class="dft-dua">${medan("kota", "dft.kota", { maks: 80, auto: "address-level2" })}${pilihHtml({ id: "prov", ikon: "wilayah", label: t("dft.prov"), opsi: [["", t("dft.prov.pilih"), "wilayah"], ...prov.map(([k, n]) => [k, n, "wilayah"])] })}</div>
+        <p class="dft-wilayah" id="dft-mw" hidden>${ikon("wilayah", 16)}<span></span></p>
+        ${medan("pendidikan", "dft.pendidikan", { maks: 120 })}
+        <div class="dft-org" id="dft-org-lain" hidden>
+          <div class="dft-dua">${pilihHtml({ id: "badan_sektor", ikon: "jenis", label: t("dft.badan.sektor"), opsi: [["", t("dft.badan.sektor"), "jenis"], ...SEKTOR.map((n) => [t("dft.sek." + n), t("dft.sek." + n), "jenis"])] })}${medan("badan_situs", "dft.badan.situs", { tipe: "url", maks: 200, mode: "url" })}</div>
+          ${area("badan_alamat", "dft.badan.alamat", 300)}
+        </div>
+        <p class="dft-sub" ${tx("dft.kepakaran")}>${esc(t("dft.kepakaran"))}</p>
+        <div class="dft-tek">${TEK.map((k) => `<label class="dft-chip"><input type="checkbox" name="kepakaran" value="${k}">${IKON_TEK[k]}<span>${esc(t("pj.tek." + k))}</span></label>`).join("")}</div>
+        ${area("pengalaman", "dft.pengalaman", 1000)}
+        ${medan("tautan", "dft.tautan", { tipe: "url", maks: 200, mode: "url" })}
+        <p class="dft-sub" ${tx("dft.foto")}>${esc(t("dft.foto"))}</p>
+        ${unggahHtml({ id: "foto", terima: "image/jpeg,image/png,image/webp", maks: 2 * 1024 * 1024, bantu: t("dft.foto.bantu"), ikon: "gambar" })}
+      </div></details>
       ${sebelumHtml()}
       <p class="dft-info">${ikon("info", 18)}<span ${tx("dft.tanpa_nik")}>${esc(t("dft.tanpa_nik"))}</span></p>
       <input class="dft-madu" type="text" id="situs_web" name="situs_web" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -82,13 +85,14 @@ function bentuk() {
   f.addEventListener("change", (e) => {
     if (e.target.name === "jenis") { S.jenis = e.target.value; org(); }
     if (e.target.id === "prov") mw();
+    if (e.target.id === "pj_saya") $("dft-pj").hidden = e.target.checked;
   });
   f.addEventListener("input", simpan); f.addEventListener("change", simpan);
   // begitu kolom yang ditandai diubah, tandanya hilang
   for (const jenis of ["input", "change"]) f.addEventListener(jenis, (e) => { if (e.target.getAttribute("aria-invalid")) { $(e.target.getAttribute("aria-describedby"))?.remove(); e.target.removeAttribute("aria-invalid"); e.target.removeAttribute("aria-describedby"); } });
   $("dft-lanjut").addEventListener("click", () => { if (valid(S.langkah)) ke(S.langkah + 1); });
   $("dft-balik").addEventListener("click", () => (history.state?.dft > 1 && history.state.dft === S.langkah ? history.back() : ke(S.langkah - 1)));
-  f.addEventListener("submit", (e) => { e.preventDefault(); if (valid(4)) kirim(); });
+  f.addEventListener("submit", (e) => { e.preventDefault(); if (S.langkah < 2) ke(2); else if (valid(2)) kirim(); });
   org(); ke(1); S.siap = true;
 }
 addEventListener("popstate", (e) => { if ($("dft-form") && !S.terkirim) ke(e.state?.dft || 1, false); });
@@ -100,10 +104,14 @@ function pulihkan() {
   if (kat(d.jenis)) { S.jenis = d.jenis; const r = isi.querySelector(`input[name="jenis"][value="${S.jenis}"]`); if (r) r.checked = true; }
   for (const [id, v] of Object.entries(d.nilai)) { const el = $(id); if (el && el.closest("#dft-form") && el.type !== "file") el.value = v; }
   for (const x of isi.querySelectorAll('input[name="kepakaran"]')) x.checked = d.kepakaran.includes(x.value);
+  if (d.nilai.pj_nama) $("pj_saya").checked = false; // centang tidak ikut draf: penanggung jawab orang lain pernah diisi
   org(); mw(); isi.hidden = false; ke(Number(d.langkah) || 1);
 }
 function org() {
-  $("dft-org").hidden = !kat(S.jenis)?.organisasi;
+  const badan = !!kat(S.jenis)?.organisasi;
+  $("dft-org").hidden = $("dft-org-lain").hidden = !badan;
+  $("dft-kampus").hidden = badan; // badan: nama organisasi = nama badan, tidak ditanya dua kali
+  $("dft-pj").hidden = $("pj_saya").checked;
   const lab = document.querySelector('label[for="organisasi"]');
   const kunci = S.jenis === "pelajar" ? "dft.kampus" : "dft.organisasi";
   lab.textContent = t(kunci); lab.setAttribute("data-i18n", kunci);
@@ -114,12 +122,12 @@ function mw() {
   if (k) p.querySelector("span").textContent = t("dft.mw", { nama: PROV[k][0] });
 }
 function ke(n, catat = true) {
-  S.langkah = Math.min(4, Math.max(1, n));
+  S.langkah = Math.min(2, Math.max(1, n));
   for (const s of isi.querySelectorAll("fieldset[data-langkah]")) s.hidden = +s.dataset.langkah !== S.langkah;
   for (const li of isi.querySelectorAll(".dft-langkah li")) { li.classList.toggle("on", +li.dataset.l === S.langkah); li.classList.toggle("selesai", +li.dataset.l < S.langkah); if (+li.dataset.l === S.langkah) li.setAttribute("aria-current", "step"); else li.removeAttribute("aria-current"); }
   $("dft-balik").hidden = S.langkah === 1;
-  $("dft-lanjut").hidden = S.langkah === 4;
-  $("dft-kirim").hidden = S.langkah !== 4;
+  $("dft-lanjut").hidden = S.langkah === 2;
+  $("dft-kirim").hidden = S.langkah !== 2;
   pesan("galat", "");
   if (S.siap) { isi.querySelector(".dft-langkah").scrollIntoView({ block: "nearest" }); if (catat) catatLangkah(history, S.langkah); }
   simpan();
@@ -139,7 +147,7 @@ function tandaiSalah(daftar) {
   if (daftar.length) $(daftar[0][0]).focus();
 }
 function valid(n) {
-  const salah = salahLangkah(n, nilai, { organisasi: kat(S.jenis)?.organisasi, setuju: n === 4 && $("setuju").checked });
+  const salah = salahLangkah(n, nilai, { organisasi: kat(S.jenis)?.organisasi, pjSaya: $("pj_saya").checked, setuju: $("setuju").checked });
   pesan("galat", "");
   tandaiSalah(salah);
   return !salah.length;
@@ -148,10 +156,11 @@ const nol = (v) => (v === "" ? null : v);
 async function kirim() {
   const tombol = $("dft-kirim"), lbl = tombol.querySelector("span");
   tombol.disabled = true; lbl.textContent = t("jm.memuat");
-  const badan = { jenis: S.jenis, nama: nilai("nama"), gelar: nol(nilai("gelar")), surel: nilai("surel"), hp: nilai("hp"), jabatan: nol(nilai("jabatan")), organisasi: nol(nilai("organisasi")), kota: nol(nilai("kota")),
+  const berbadan = !!kat(S.jenis)?.organisasi, pjSaya = $("pj_saya").checked;
+  const badan = { jenis: S.jenis, nama: nilai("nama"), gelar: nol(nilai("gelar")), surel: nilai("surel"), hp: nilai("hp"), jabatan: nol(nilai("jabatan")), organisasi: nol(nilai(berbadan ? "badan_nama" : "organisasi")), kota: nol(nilai("kota")),
     prov: nol($("prov").value), pendidikan: nol(nilai("pendidikan")), kepakaran: [...isi.querySelectorAll('input[name="kepakaran"]:checked')].map((x) => x.value), pengalaman: nol(nilai("pengalaman")), tautan: nol(nilai("tautan")),
     alasan: nilai("alasan"), setuju: true, situs_web: $("situs_web").value, ...(S.undangan && { undangan: S.undangan }) };
-  if (kat(S.jenis)?.organisasi) Object.assign(badan, { badan_nama: nilai("badan_nama"), badan_sektor: nol($("badan_sektor").value), badan_situs: nol(nilai("badan_situs")), badan_alamat: nol(nilai("badan_alamat")), pj_nama: nilai("pj_nama"), pj_kontak: nilai("pj_kontak") });
+  if (berbadan) Object.assign(badan, { badan_nama: nilai("badan_nama"), badan_sektor: nol($("badan_sektor").value), badan_situs: nol(nilai("badan_situs")), badan_alamat: nol(nilai("badan_alamat")), pj_nama: nilai(pjSaya ? "nama" : "pj_nama"), pj_kontak: nilai(pjSaya ? "hp" : "pj_kontak") });
   try {
     const { token } = await api("/api/daftar", { metode: "POST", badan });
     S.terkirim = true; hapusDraf(toko());
@@ -169,7 +178,8 @@ async function lacak(token) {
   isi.innerHTML = `<div class="jm-hantu" role="status"><i></i><i></i><i></i></div>`;
   let d;
   try { d = await api("/api/daftar/lacak", { metode: "POST", badan: { token } }); } catch (e) {
-    isi.innerHTML = `<div class="dft-selesai">${ikon("peringatan", 36)}<h2 ${tx("dft.lacak.tak")}>${esc(t("dft.lacak.tak"))}</h2><a class="jm-tbl" href="/daftar" ${tx("dft.daftar_baru")}>${esc(t("dft.daftar_baru"))}</a></div>`;
+    if (e.kode !== "tidak_ditemukan") { isi.innerHTML = galatHtml(e.kode, true); return; } // jaringan putus atau terlalu sering: tautannya tidak salah
+    isi.innerHTML = `<div class="dft-selesai">${ikon("peringatan", 36)}<h2 ${tx("dft.lacak.tak")}>${esc(t("dft.lacak.tak"))}</h2><p ${tx("dft.lacak.tak_cara")}>${esc(t("dft.lacak.tak_cara"))}</p><div class="dft-aksi"><a class="jm-tbl jm-tbl-utama" href="${esc(tautanAdmin(t("dft.admin.judul"), t("dft.lacak.tak_pesan")).href)}" ${tx("dft.hubungi")}>${esc(t("dft.hubungi"))}</a><a class="jm-tbl" href="/daftar" ${tx("dft.daftar_baru")}>${esc(t("dft.daftar_baru"))}</a></div></div>`;
     return;
   }
   const p = d.pendaftaran, r = d.rekening;
@@ -179,11 +189,18 @@ async function lacak(token) {
     ? `<dl class="dft-rek"><div><dt ${tx("dft.rek.bank")}>${esc(t("dft.rek.bank"))}</dt><dd>${esc(r.bank)}</dd></div><div><dt ${tx("dft.rek.nomor")}>${esc(t("dft.rek.nomor"))}</dt><dd class="dft-nomor"><b id="dft-no">${esc(r.nomor)}</b><button type="button" class="jm-tbl" id="dft-salin">${ikon("salin", 16)}<span ${tx("dft.salin")}>${esc(t("dft.salin"))}</span></button></dd></div><div><dt ${tx("dft.rek.nama")}>${esc(t("dft.rek.nama"))}</dt><dd>${esc(r.nama)}</dd></div>${r.catatan ? `<div><dt ${tx("dft.rek.catatan")}>${esc(t("dft.rek.catatan"))}</dt><dd>${esc(r.catatan)}</dd></div>` : ""}</dl>`
     : `<p class="dft-info">${ikon("info", 18)}<span ${tx("dft.rek.kosong")}>${esc(t("dft.rek.kosong"))}</span></p>`;
   const bisaBayar = p.status !== "ditolak" && p.bayar !== "lunas";
+  const tautan = `${location.origin}/daftar/lacak#${token}`, admin = tautanAdmin(t("dft.admin.judul"), t("dft.admin.pesan", { nama: p.nama }));
+  const ketStatus = p.status !== "disetujui" ? t("dft.st." + p.status + ".d") : p.akun_aktif ? t("dft.aktif") : t("dft.disetujui_pada", { tanggal: tanggalDariUnix(p.diputus_pada) });
   const bukti = d.bukti.length ? `<ul class="dft-bukti">${d.bukti.map((b) => `<li>${ikon(b.tipe === "application/pdf" ? "pdf" : "gambar", 18)}<span>${esc(tanggalDariUnix(b.dibuat))}</span>${pil("dft.bukti." + b.status, { diterima: "ok", ditolak: "bad", menunggu: "warn" }[b.status])}${b.catatan ? `<small>${esc(b.catatan)}</small>` : ""}</li>`).join("")}</ul>` : "";
   isi.innerHTML = `<div class="dft-lacak">
+    <section class="dft-blok dft-lebar"><h2>${ikon("salin", 20)}<span ${tx("dft.tautan.j")}>${esc(t("dft.tautan.j"))}</span></h2>
+      <p class="dft-kecil" ${tx("dft.tautan.d")}>${esc(t("dft.tautan.d"))}</p>
+      <input class="jm-isian" id="dft-url" readonly value="${esc(tautan)}" aria-label="${esc(t("dft.tautan.j"))}">
+      <div class="dft-aksi"><button type="button" class="jm-tbl jm-tbl-utama" id="dft-salin-url">${ikon("salin", 16)}<span ${tx("dft.salin")}>${esc(t("dft.salin"))}</span></button><a class="jm-tbl" href="${esc("https://wa.me/?text=" + encodeURIComponent(t("dft.tautan.wa_pesan", { tautan })))}" target="_blank" rel="noopener noreferrer">${ikon("whatsapp", 16)}<span ${tx("dft.tautan.wa")}>${esc(t("dft.tautan.wa"))}</span></a><a class="jm-tbl" href="${esc(admin.href)}"${admin.ikon === "whatsapp" ? ' target="_blank" rel="noopener noreferrer"' : ""}>${ikon(admin.ikon, 16)}<span ${tx("dft.hubungi")}>${esc(t("dft.hubungi"))}</span></a></div></section>
     <section class="dft-blok"><h2>${ikon("centang", 20)}<span ${tx("dft.status")}>${esc(t("dft.status"))}</span></h2>
       <p class="dft-besar">${esc(p.nama)} ${pil("dft.st." + p.status, st)}</p>
-      <p class="dft-info">${ikon("info", 18)}<span>${esc(t("dft.st." + p.status + ".d"))}</span></p>
+      <p class="dft-info">${ikon("info", 18)}<span>${esc(ketStatus)}</span></p>
+      ${p.akun_aktif ? `<a class="jm-tbl jm-tbl-utama" href="/masuk" ${tx("jm.masuk")}>${esc(t("jm.masuk"))}</a>` : ""}
       ${p.catatan ? `<p class="dft-info">${ikon("peringatan", 18)}<span>${esc(p.catatan)}</span></p>` : ""}
       <p class="dft-kecil"><span ${tx("dft.dibuat")}>${esc(t("dft.dibuat"))}</span> ${esc(tanggalDariUnix(p.dibuat))}</p></section>
     <section class="dft-blok"><h2>${ikon("kartu", 20)}<span ${tx("dft.iuran")}>${esc(t("dft.iuran"))}</span></h2>
@@ -198,12 +215,14 @@ async function lacak(token) {
       <div id="dft-foto-pesan" aria-live="polite"></div>
       ${unggahHtml({ id: "foto", terima: "image/jpeg,image/png,image/webp", maks: 2 * 1024 * 1024, bantu: t("dft.foto.bantu"), ikon: "gambar" })}
       <div class="dft-aksi"><button type="button" class="jm-tbl" id="dft-foto-kirim" disabled>${ikon("gambar", 18)}<span ${tx("dft.foto.kirim")}>${esc(t("dft.foto.kirim"))}</span></button></div></section>` : ""}</div>
-    <p class="dft-kecil dft-simpan">${ikon("kunci", 14)}<span ${tx("dft.simpan_tautan")}>${esc(t("dft.simpan_tautan"))}</span></p>`;
-  $("dft-salin")?.addEventListener("click", async (e) => {
-    const b = e.currentTarget, no = $("dft-no").textContent;
-    try { await navigator.clipboard.writeText(no); } catch { const r2 = document.createRange(); r2.selectNodeContents($("dft-no")); getSelection().removeAllRanges(); getSelection().addRange(r2); document.execCommand?.("copy"); }
-    b.querySelector("span").textContent = t("dft.tersalin"); setTimeout(() => { b.querySelector("span").textContent = t("dft.salin"); }, 2000);
+`;
+  const salin = (tombol, sumber) => tombol?.addEventListener("click", async () => {
+    const el = sumber(), teks = el.value ?? el.textContent, label = tombol.querySelector("span");
+    try { await navigator.clipboard.writeText(teks); } catch { const r2 = document.createRange(); r2.selectNodeContents(el); getSelection().removeAllRanges(); getSelection().addRange(r2); el.select?.(); document.execCommand?.("copy"); }
+    label.textContent = t("dft.tersalin"); setTimeout(() => { label.textContent = t("dft.salin"); }, 2000);
   });
+  salin($("dft-salin"), () => $("dft-no"));
+  salin($("dft-salin-url"), () => $("dft-url"));
   const fotoTbl = $("dft-foto-kirim");
   if (fotoTbl) {
     const kabar = (kode) => { $("dft-foto-pesan").innerHTML = !kode ? pesanHtml("ok", t("dft.foto.terkirim")) : pesanHtml("galat", kode === "tidak_ditemukan" ? t("dft.foto.sudah") : `${t("dft.foto.gagal")} ${galatTeks(kode)}`); };
@@ -240,7 +259,7 @@ async function lacak(token) {
 
 /* ======================================== halaman pilih kategori ======================================== */
 const KUNCI_LANDING = { atas: "dft-atas", bawah: "dft-bawah" };
-const P = { kat: "ngo" };
+const P = { kat: "individu" };
 const rupiahKat = (n) => (n == null ? "-" : rupiah(n));
 function detail(k) {
   const ada = new Set(k.manfaat), daftar = [L(k.hak_wakil), ...D.manfaat.filter((m) => ada.has(m.kunci)).map((m) => L(m.teks))];
@@ -270,7 +289,7 @@ function banding() {
     ...D.manfaat.map((m) => ({ j: L(m.teks), v: (k) => (k.manfaat.includes(m.kunci) ? 1 : 0), cek: true }))];
   return `<section class="dft-bagian" aria-labelledby="dft-banding-j"><header class="dft-bagian-kepala"><p class="jm-kh-ey">${ikon("tabel", 16)}<span ${tx("dft.banding.ey")}>${esc(t("dft.banding.ey"))}</span></p><h2 id="dft-banding-j" ${tx("dft.banding.j")}>${esc(t("dft.banding.j"))}</h2><p ${tx("dft.banding.d")}>${esc(t("dft.banding.d"))}</p></header>
     <div class="jm-gulir"><table class="jm-tabel dft-tabel"><thead><tr><th scope="col">${esc(t("dft.banding.manfaat"))}</th>${KAT.map((k) => `<th scope="col" class="jm-tengah">${esc(L(k.nama))}</th>`).join("")}</tr></thead>
-    <tbody>${baris.map((b) => `<tr><th scope="row" data-l="${esc(t("dft.banding.manfaat"))}">${esc(b.j)}</th>${KAT.map((k) => `<td class="jm-tengah" data-l="${esc(L(k.nama))}" data-urut="${b.v(k)}">${b.cek ? (b.v(k) ? `${centang}<span class="sr">${esc(t("dft.ya"))}</span>` : `<span class="dft-tidak" aria-hidden="true">-</span><span class="sr">${esc(t("dft.tidak"))}</span>`) : esc(b.tampil(k))}</td>`).join("")}</tr>`).join("")}</tbody></table></div></section>`;
+    <tbody>${baris.map((b) => `<tr><th scope="row">${esc(b.j)}</th>${KAT.map((k) => `<td class="jm-tengah" data-urut="${b.v(k)}">${b.cek ? (b.v(k) ? `${centang}<span class="sr">${esc(t("dft.ya"))}</span>` : `<span class="dft-tidak" aria-hidden="true">-</span><span class="sr">${esc(t("dft.tidak"))}</span>`) : esc(b.tampil(k))}</td>`).join("")}</tr>`).join("")}</tbody></table></div></section>`;
 }
 function alur() {
   return `<section class="dft-bagian" aria-labelledby="dft-alur-j"><header class="dft-bagian-kepala"><p class="jm-kh-ey">${ikon("linimasa", 16)}<span ${tx("dft.alur.ey")}>${esc(t("dft.alur.ey"))}</span></p><h2 id="dft-alur-j" ${tx("dft.alur.j")}>${esc(t("dft.alur.j"))}</h2><p ${tx("dft.alur.d")}>${esc(t("dft.alur.d"))}</p></header>
@@ -306,8 +325,8 @@ function landing() {
   });
 }
 
-const m = location.pathname === "/daftar/lacak" ? RE_LACAK.exec(location.hash.slice(1)) : null;
-if (m) { $("dft-tarif").hidden = true; lacak(m[0]); } else { bentuk(); isi.hidden = true; landing(); pulihkan(); undangan(); }
+// tautan lacak yang terpotong dijelaskan, bukan diganti halaman daftar
+if (location.pathname === "/daftar/lacak") { $("dft-tarif").hidden = $("dft-terbuka").hidden = true; lacak(location.hash.slice(1)); } else { bentuk(); isi.hidden = true; landing(); pulihkan(); undangan(); }
 
 /* /daftar#undangan=<token> (fragmen, supaya token tidak tercatat di log server): tautan lengkapi data dari sekretariat (SURAT-ANGGOTA-UNIT.md P-7). Isian awal diambil dengan token di BADAN permintaan;
    token dihapus dari bilah alamat supaya tidak tersimpan di riwayat. Orangnya tetap memeriksa, melengkapi, dan menyetujui sendiri. */

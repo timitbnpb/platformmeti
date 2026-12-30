@@ -1,9 +1,10 @@
 /* /event/<slug> untuk pembuat event anggota yang sudah tayang: catat hadir dari kode tiket dan tutup acara. Hak ditegakkan server.
    Sertifikat peserta baru terbit sesudah sekretariat METI meninjau. Dimuat malas, hanya bagi pembuatnya. */
 import { t, angka, jam, tanggal, tanggalDariUnix } from "/i18n.js";
-import { api, esc, ikon, pesanHtml, galatTeks } from "/inti/umum.js";
+import { api, esc, ikon, pesanHtml, galatTeks, kodeTiket } from "/inti/umum.js";
 
-export function pasangPembuat(el, slug, awal) {
+/** kode = isi QR tiket yang baru dipindai: terisi di kotaknya, pencatatan tetap menunggu ketukan. */
+export function pasangPembuat(el, slug, awal, kode = "") {
   let K = awal?.kelola?.[slug];
   if (!el || !K) return;
   const url = `/api/event/${encodeURIComponent(slug)}`;
@@ -12,7 +13,7 @@ export function pasangPembuat(el, slug, awal) {
     el.innerHTML = `<div class="ev-blok"><h3>${ikon("centang", 18)}<span>${esc(t("ev.pb.j"))}</span></h3><p class="jm-bantu">${esc(t("ev.pb.bantu"))}</p>
       <p>${esc(t("ev.pb.n_hadir", { n: angka(K.hadir) }))}</p>
       ${K.ditutup ? `<p class="ev-tk-st ev-tk-ok">${ikon("kunci", 18)}<span>${esc(t(K.disahkan ? "ev.pb.disahkan" : "ev.pb.menunggu", { waktu: waktu(K.ditutup) }))}</span></p>`
-        : `<form id="evPbForm" novalidate><div class="jm-medan"><label for="evPbKode">${esc(t("ev.tk.kode"))}</label><input class="jm-isian" id="evPbKode" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false"></div><button type="submit" class="jm-tbl jm-tbl-utama">${ikon("centang", 16)}<span>${esc(t("ev.pb.catat"))}</span></button></form>`}
+        : `<form id="evPbForm" novalidate><div class="jm-medan"><label for="evPbKode">${esc(t("ev.tk.kode"))}</label><input class="jm-isian" id="evPbKode" maxlength="300" autocomplete="off" autocapitalize="off" spellcheck="false"></div><button type="submit" class="jm-tbl jm-tbl-utama">${ikon("centang", 16)}<span>${esc(t("ev.pb.catat"))}</span></button></form>`}
       <div role="status" aria-live="polite" data-hasil></div>
       ${K.disahkan ? "" : `<div class="jm-aksi"><button type="button" class="jm-tbl" data-pb-tutup="${K.ditutup ? 0 : 1}">${esc(t(K.ditutup ? "ev.pb.buka" : "ev.pb.tutup"))}</button></div>`}</div>`;
   };
@@ -20,7 +21,7 @@ export function pasangPembuat(el, slug, awal) {
   const muatUlang = async () => { K = (await api("/api/event")).kelola?.[slug] ?? K; gambar(); };
   el.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const m = el.querySelector("#evPbKode"), tbl = e.target.querySelector("button"), kode = m.value.trim();
+    const m = el.querySelector("#evPbKode"), tbl = e.target.querySelector("button"), kode = kodeTiket(m.value);
     if (!kode) return m.focus();
     tbl.disabled = true;
     try {
@@ -38,4 +39,6 @@ export function pasangPembuat(el, slug, awal) {
     catch (err) { hasil("galat", galatTeks(err.kode || "umum")); b.disabled = false; }
   });
   gambar();
+  const kotak = kode && el.querySelector("#evPbKode");
+  if (kotak) { kotak.value = kode; el.scrollIntoView({ block: "center" }); el.querySelector("#evPbForm button").focus(); }
 }

@@ -18,11 +18,11 @@ const namaProv = (k) => PROV[k]?.[0] ?? k;
 /* ---------- isian di profil saya ---------- */
 const cekHtml = (nama, nilai, teks, on) => `<label><input type="checkbox" name="${esc(nama)}" value="${esc(nilai)}"${on ? " checked" : ""}><span>${esc(teks)}</span></label>`;
 const grupHtml = (legenda, isiHtml) => `<fieldset class="bo-pilih jm-penuh"><legend>${esc(legenda)}</legend><div class="bo-aksi">` + isiHtml + "</div></fieldset>";
-const peranHtml = (p, r) => `<details class="jm-kartu kg-blok" data-peran="${esc(p)}"${r ? " open" : ""}><summary class="jm-ex-hd kg-bar"><span class="kg-sel"><b>${esc(t("apr.p." + p))}</b><small>${esc(t("apr.d." + p))}</small></span>${r ? `<span class="jm-pil ${r.tampil ? "jm-pil-ok" : "jm-pil-warn"}">${esc(t(r.tampil ? "apr.tampil_ya" : "apr.tampil_tidak"))}</span>` : ""}</summary>
-  <label class="jm-cek bo-cek"><input type="checkbox" name="aktif-${esc(p)}"${r ? " checked" : ""}><span>${esc(t("apr.f.aktif"))}</span></label>
+// peran dipilih dengan kotak centang; rinciannya baru tampil sesudah dicentang (keanggotaan.css, tanpa JS)
+const peranHtml = (p, r) => `<div class="kg-blok" data-peran="${esc(p)}"><label class="jm-cek bo-cek"><input type="checkbox" name="aktif-${esc(p)}"${r ? " checked" : ""}><span class="kg-sel"><b>${esc(t("apr.p." + p))}</b><small>${esc(t("apr.d." + p))}</small></span></label>
   <div class="jm-form-grid">${medanHtml({ nama: "uraian-" + p, label: "apr.f.uraian", jenis: "panjang", maks: 500, nilai: r?.uraian, bantu: "apr.b.uraian" })}${medanHtml({ nama: "mencari-" + p, label: "apr.f.mencari", jenis: "panjang", maks: 300, nilai: r?.mencari, bantu: "apr.b.mencari" })}
   ${grupHtml(t("apr.f.teknologi"), TEK.map((k) => cekHtml("tek-" + p, k, t("pj.tek." + k), r?.teknologi.includes(k))).join(""))}${grupHtml(t("apr.f.wilayah"), provOpsi().map(([k, n]) => cekHtml("wil-" + p, k, n, r?.wilayah.includes(k))).join(""))}</div>
-  <label class="jm-cek bo-cek"><input type="checkbox" name="tampil-${esc(p)}"${r?.tampil ? " checked" : ""}><span>${esc(t("apr.f.tampil"))}</span></label></details>`;
+  <label class="jm-cek bo-cek"><input type="checkbox" name="tampil-${esc(p)}"${r?.tampil ? " checked" : ""}><span>${esc(t("apr.f.tampil"))}</span></label></div>`;
 export function pasangPeranSaya(el) {
   if (!el) return;
   const borangHtml = (baris) => `<form class="jm-form" id="aprForm"><p class="jm-bantu">${esc(t("apr.saya_d"))}</p><div class="kg-papan">${PERAN.map((p) => peranHtml(p, baris.find((r) => r.peran === p))).join("")}</div><div class="bo-status" aria-live="polite"></div>

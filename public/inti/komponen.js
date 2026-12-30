@@ -39,8 +39,8 @@ export const tabTautan = (items) =>
   `<div class="jm-tab">${items.map((x) => `<a href="${esc(x.href)}"${x.aktif ? ' aria-current="page"' : ""}>${ikon(x.ikon, 18)}<span>${esc(x.label)}</span></a>`).join("")}</div>`;
 
 /** Subnav: halaman lain di subkelompok yang sama, dari peta situs. Kosong bila hanya satu halaman. */
-export function subnavHtml(jalur) {
-  const daftar = saudara(jalur), kini = rumah(jalur);
+export function subnavHtml(jalur, tamu = false) {
+  const daftar = saudara(jalur).filter((x) => !tamu || x.publik), kini = rumah(jalur); // tamu hanya melihat yang bisa ia buka (S-2)
   if (daftar.length < 2) return "";
   return `<nav class="jm-subnav" id="subnav" aria-label="${esc(t("ps.subnav", { grup: t("ps.s." + kini.sub) }))}">${tabTautan(daftar.map((x) => ({ href: x.jalur, ikon: x.ikon, label: t("ps.h." + kodeHal(x.jalur)), aktif: x === kini })))}</nav>`;
 }
@@ -254,6 +254,11 @@ if (typeof document !== "undefined" && !window.__jmBagi) {
   });
 }
 
+/** Umur data di balik beberapa angka sekaligus: tanggal data tertua sampai termuda (B.katalog.tanggal), bukan tanggal berkas ringkasannya dibuat. */
+export const rentangTeks = (tgl, kunci) => {
+  const x = kunci.map((k) => tgl?.[k]).filter(Boolean).sort(), a = x[0], b = x.at(-1);
+  return !a ? "" : a === b ? t("bd.baru.s", { tanggal: tanggal(a) }) : t("bd.rentang", { awal: tanggal(a), akhir: tanggal(b) });
+};
 /* "Lihat semua": pil lembut brand di kanan bawah kartu, tanpa panah (pemilik 8 Nov 2026). href kosong = penanda (span) untuk dipakai di dalam kartu bertaut.
    Pakai sebagai kakiHtml exHtml: lihatSemuaHtml("/proyek?teknologi=bayu", t("tk.lihat.proyek", { n })). */
 export const lihatSemuaHtml = (href, label, n) => {

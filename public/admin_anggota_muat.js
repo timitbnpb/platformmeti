@@ -8,9 +8,12 @@ import { unggahHtml } from "/inti/unggah.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { kepalaTab, keadaan as keadaanHtml, detik } from "/admin_umum.js";
 import { tombolHtml } from "/keanggotaan_umum.js";
-import { bacaXlsx, kenali, rakitAnggota, rakitCalon, potong } from "/inti/xlsx_anggota.js";
+import { bacaXlsx, kenali, kenaliTempelan, rakitAnggota, rakitCalon, potong } from "/inti/xlsx_anggota.js";
+import { uraiTempelan } from "/inti/tempel_tabel.js";
 
 const MAKS_BERKAS = 20 * 1024 * 1024, PER_RAGU = 10;
+// baris kepala templat; nama kolomnya yang dikenali pembaca (inti/xlsx_anggota.js), jadi tidak diterjemahkan
+const KEPALA_TEMPLAT = ["No Anggota", "Nama", "Kategori", "Instansi", "Email", "HP", String(new Date().getFullYear())];
 const GUNA = ["anggota", "calon", "lewati"], JENIS = ["individu", "utama", "perusahaan", "organisasi", "koperasi", "baru-registrasi"];
 const heksa = async (buf) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", buf))].map((b) => b.toString(16).padStart(2, "0")).join("");
 const label = (awalan, v) => (ada(awalan + v) ? t(awalan + v) : v);
@@ -30,6 +33,8 @@ export function panelMuat(panel) {
   panel.innerHTML = `${kepalaTab("unggah", "akg.m.ey", "akg.m.j", "akg.m.d")}<div class="kg-papan">
     <section class="jm-kartu kg-blok" aria-labelledby="akgMuatJ"><h3 class="jm-ex-hd" id="akgMuatJ">${ikon("xlsx", 20)}<span>${esc(t("akg.m.berkas"))}</span></h3>
       ${unggahHtml({ id: "akgBerkas", terima: ".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", maks: MAKS_BERKAS, bantu: t("akg.m.bantu"), ikon: "xlsx" })}
+      <div class="jm-medan"><label for="akgTempel">${esc(t("akg.m.tempel"))}</label><textarea class="jm-isian" id="akgTempel" rows="4" spellcheck="false" autocomplete="off" aria-describedby="akgTempelB"></textarea><p class="jm-bantu" id="akgTempelB">${esc(t("akg.m.tempel_b"))}</p></div>
+      <div class="jm-aksi">${tombolHtml({ tempel: "" }, "cari", "akg.m.tempel_baca", "")}${tombolHtml({ templat: "" }, "salin", "akg.m.templat", "")}</div>
       <div data-status aria-live="polite"></div></section>
     <div data-peta></div><div data-hasil class="kg-kisi"></div>
     <section class="jm-kartu kg-blok" aria-labelledby="akgRiwJ"><h3 class="jm-ex-hd" id="akgRiwJ">${ikon("jejak", 20)}<span>${esc(t("akg.m.riwayat"))}</span></h3><div data-riwayat>${hantuHtml(2)}</div></section></div>`;
@@ -38,8 +43,7 @@ export function panelMuat(panel) {
 
   /* ---------- 1. baca berkas ---------- */
   async function baca(f) {
-    Object.assign(S, { berkas: null, lembar: null, kenal: [], rakit: {}, hasil: {}, padan: {}, halRagu: 1 });
-    peta.innerHTML = ""; hasil.innerHTML = "";
+    kosongkan();
     if (!f) return kabari("ok", "");
     status.innerHTML = `<p class="kg-kemajuan" role="status">${esc(t("akg.m.membaca"))}</p>`;
     await new Promise((ok) => nanti(ok)); // kabar tercat dulu, baru berkas diurai
@@ -48,7 +52,19 @@ export function panelMuat(panel) {
       S.lembar = await bacaXlsx(buf);
       S.berkas = { nama: f.name.slice(0, 160), sha256: await heksa(buf) };
     } catch (e) { return kabari("galat", t(ada("akg.g." + e.kode) ? "akg.g." + e.kode : "akg.g.zip_rusak")); }
-    S.kenal = S.lembar.map(kenali);
+    pakai(S.lembar.map(kenali));
+  }
+  const kosongkan = () => { Object.assign(S, { berkas: null, lembar: null, kenal: [], rakit: {}, hasil: {}, padan: {}, halRagu: 1 }); peta.innerHTML = ""; hasil.innerHTML = ""; };
+  async function bacaTempelan(isi) {
+    const baris = uraiTempelan(isi);
+    kosongkan();
+    if (baris.length < 2) return kabari("galat", t("akg.m.tempel_kurang"));
+    S.lembar = [{ nama: t("akg.m.tempel_lembar"), baris }];
+    S.berkas = { nama: t("akg.m.tempel_lembar"), sha256: await heksa(new TextEncoder().encode(isi)) };
+    pakai(S.lembar.map(kenaliTempelan));
+  }
+  function pakai(kenal) {
+    S.kenal = kenal;
     if (!S.kenal.some((k) => k.guna !== "lewati")) kabari("galat", t("akg.m.tak_dikenal")); else kabari("ok", "");
     rakit(); gambarPeta(); gambarHasil();
   }
@@ -197,7 +213,9 @@ export function panelMuat(panel) {
     const b = e.target.closest("button");
     if (!b) return;
     const d = b.dataset;
-    if (d.periksa) periksa(d.periksa, b);
+    if ("tempel" in d) bacaTempelan(q("#akgTempel").value);
+    else if ("templat" in d) navigator.clipboard.writeText(KEPALA_TEMPLAT.join("\t")).then(() => kabari("ok", t("akg.tautan.tersalin")), () => kabari("galat", t("akg.tautan.salin_gagal")));
+    else if (d.periksa) periksa(d.periksa, b);
     else if (d.simpan) simpan(d.simpan, b);
     else if (d.raguSemua) { for (const r of S.hasil.anggota.ragu) S.padan[r.kunci] ??= d.raguSemua; nanti(gambarHasil); }
     else if (d.hal && !b.disabled && b.closest("[data-ragu-wadah]")) { S.halRagu = Number(d.hal); sorotHalaman(b, S.halRagu); nanti(gambarHasil); }

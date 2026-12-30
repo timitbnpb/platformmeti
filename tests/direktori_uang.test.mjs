@@ -31,10 +31,14 @@ const dengar = () => ({ addEventListener(n, f) { this["on" + n] = f; } });
 /* Panel tiruan: isi asli tetap, galat disisipkan di depannya (seperti insertAdjacentHTML "afterbegin"). */
 const panel = (isi) => {
   const p = {
-    isi, galat: null, hidden: false, setAttribute() {},
+    isi, galat: null, hidden: false, setAttribute() {}, kerangka: 0, previousElementSibling: null,
+    get textContent() { return p.isi.replace(/<[^>]*>/g, ""); },
     querySelectorAll: () => (p.isi.includes("jm-hantu") ? [{ remove() { p.isi = ""; } }] : []),
     querySelector: (s) => (s === ":scope > .jm-galat-tab" ? p.galat : null),
-    insertAdjacentHTML(di, html) { const tombol = dengar(); p.galat = { html, classList: { add() {} }, tombol, querySelector: () => tombol, remove() { p.galat = null; } }; },
+    insertAdjacentHTML(di, html) {
+      if (di === "beforebegin") { p.kerangka++; p.previousElementSibling = { remove() { p.previousElementSibling = null; } }; return; }
+      const tombol = dengar(); p.galat = { html, classList: { add() {} }, tombol, querySelector: () => tombol, remove() { p.galat = null; } };
+    },
     get firstElementChild() { return p.galat; },
   };
   return p;
@@ -63,6 +67,17 @@ test("tab: muat ditolak menampilkan galat, juga di pembungkus kosong; Ulang memu
   pn.p2.galat.tombol.onclick();
   assert.equal(hash, "/x#b"); // halaman dimuat ulang di tab yang gagal
   assert.equal(ulang, 1);
+  // kerangka: tampil di panel kosong selama memuat, hilang sesudahnya; panel yang sudah berisi tidak diberi kerangka
+  let lepas; const tunggu = new Promise((r) => { lepas = r; });
+  Object.assign(pn, { p3: panel("<div></div>"), p4: panel("<p>isi</p>") });
+  const dua = tabHalaman(wadah, { label: "x", tab: [{ k: "c", ikon: "cari", teks: "y", panel: "p3", muat: () => tunggu }, { k: "d", ikon: "cari", teks: "y", panel: "p4", muat: async () => {} }] });
+  const jalan = dua.buka("c");
+  await new Promise((r) => setTimeout(r, 50));
+  assert.ok(pn.p3.previousElementSibling);
+  lepas(); await jalan;
+  assert.equal(pn.p3.previousElementSibling, null);
+  await dua.buka("d");
+  assert.equal(pn.p4.kerangka, 0);
   console.error = galatAsli;
 });
 

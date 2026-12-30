@@ -16,12 +16,11 @@ export function ringkasMinggu(d) {
   return { dari, sampai, butir, jenis, lama };
 }
 
-/** Jumlah baris baru, berubah, hilang dan kumpulan yang berubah (terbanyak dulu). Murni; null bila berkas tak berbentuk. */
+/** Kumpulan yang bertambah isinya (terbanyak dulu) dan jumlahnya. Baris yang berubah atau hilang ada di /baru. Murni; null bila berkas tak berbentuk. */
 export function ringkasPotret(d) {
   if (!Array.isArray(d?.kumpulan) || !d.acuan?.tanggal) return null;
-  const n = (k) => (k.baru || 0) + (k.berubah || 0) + (k.hilang || 0), kumpulan = d.kumpulan.filter((k) => n(k) > 0).sort((a, b) => n(b) - n(a));
-  const total = (f) => kumpulan.reduce((s, k) => s + (k[f] || 0), 0);
-  return { acuan: d.acuan.tanggal, potret: d.dibangun_pada, kumpulan, baru: total("baru"), berubah: total("berubah"), hilang: total("hilang") };
+  const kumpulan = d.kumpulan.filter((k) => k.baru > 0).sort((a, b) => b.baru - a.baru);
+  return { acuan: d.acuan.tanggal, kumpulan, baru: kumpulan.reduce((s, k) => s + k.baru, 0) };
 }
 
 const aman = (u) => (typeof u === "string" && /^(\/(?![/\\])\S*|https:\/\/\S+)$/.test(u) ? u : "");
@@ -33,10 +32,9 @@ function kartuHtml(r) {
 }
 
 function potretHtml(r) {
-  const cacahHtml = (x) => esc(t("syr.cacah", { baru: angka(x.baru || 0), berubah: angka(x.berubah || 0), hilang: angka(x.hilang || 0) }));
   const judul = (k) => { const f = "br2.kp." + String(k.berkas).replace(/\.json$/, ""); return ada(f) ? t(f) : k.judul?.[bahasaData()] || k.judul?.id || k.id; };   // sama dengan /baru
-  const barisHtml = (k) => `<li><span class="sy-tgl">${ikon("tabel", 14)}</span><span class="sy-baru-tx"><b>${esc(judul(k))}</b><span>${cacahHtml(k)}</span></span></li>`;
-  return exHtml({ id: "syMinggu", ikon: "linimasa", topik: t("syr.p.topik"), judulHtml: esc(t("syr.p.judul", { n: angka(r.kumpulan.length) })), subHtml: `${esc(t("syr.p.sub", { acuan: tanggal(r.acuan), potret: tanggal(r.potret) }))} ${cacahHtml(r)}`,
+  const barisHtml = (k) => `<li><span class="sy-tgl">${ikon("tabel", 14)}</span><span class="sy-baru-tx"><b>${esc(judul(k))}</b><span>${esc(t("syr.p.judul", { n: angka(k.baru) }))}</span></span></li>`;
+  return exHtml({ id: "syMinggu", ikon: "linimasa", topik: t("syr.p.topik"), judulHtml: esc(t("syr.p.judul", { n: angka(r.baru) })), subHtml: esc(t("syr.p.sub", { acuan: tanggal(r.acuan) })),
     aksiHtml: `<a class="jm-tbl jm-tbl-kecil" href="/baru">${esc(t("syr.p.semua"))}</a>`, isiHtml: r.kumpulan.length ? `<ul class="sy-baru">${r.kumpulan.slice(0, 5).map((k) => barisHtml(k)).join("")}</ul>` : `<p>${esc(t("syr.p.kosong"))}</p>` });
 }
 

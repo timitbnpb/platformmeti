@@ -6,7 +6,7 @@
    INP: tab dan tombol berubah seketika; isi panel digambar saat tab pertama dibuka; tabel berpaginasi (admin_tabel.js). */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka, tanggal, tanggalDariUnix } from "/i18n.js";
-import { api, esc, ikon, hantuHtml, kosongHtml, galatTeks, pesanHtml, rupiah } from "/inti/umum.js";
+import { api, esc, ikon, hantuHtml, kosongHtml, galatTeks, pesanHtml, rupiah, kodeTiket } from "/inti/umum.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
 import { khSisi } from "/inti/kh.js";
 import { exHtml } from "/inti/komponen.js";
@@ -314,7 +314,7 @@ function gambarKelola(p) {
     + kartu("acTim", "orang", "acr.j.tim", `${bantuHtml("acr.tim_ket")}<div data-tabel="tim"></div>`, adm ? tbl("tambah:tim", "tambah", "acr.tambah") : "")
     + (punya("tugas") ? kartu("acTugas", "daftar", "acr.j.tugas", `${bantuHtml("acr.tugas_ket")}<div data-tabel="tugas"></div>`, kel ? tbl("tambah:tugas", "tambah", "acr.tambah") : "") : "")
     + (kel && punya("peserta") ? kartu("acHadir", "qr", "acr.j.hadir", `${bantuHtml("acr.hadir_ket")}
-        <form class="ac-hadir" id="acHadirForm" novalidate><div class="jm-medan"><label for="acKode">${esc(t("acr.hadir_kode"))}</label><input class="jm-isian" id="acKode" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" enterkeyhint="send"></div>
+        <form class="ac-hadir" id="acHadirForm" novalidate><div class="jm-medan"><label for="acKode">${esc(t("acr.hadir_kode"))}</label><input class="jm-isian" id="acKode" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="300" enterkeyhint="send"></div>
           <button type="submit" class="jm-tbl jm-tbl-utama">${ikon("centang", 16)}<span>${esc(t("acr.hadir_catat"))}</span></button></form>
         <div id="acHadirHasil" class="bo-status" aria-live="polite"></div><p class="jm-bantu">${esc(t("acr.hadir_n", { n: angka(D.hitung.hadir_tercatat) }))}</p>
         ${adm ? `<div class="ac-blok"><h3>${esc(t("acr.saya.pendaftaran"))}</h3><p class="un-pils">${atur?.terbuka ? `<span class="jm-pil jm-pil-ok">${esc(t("acr.daftar_buka"))}</span>` : `<span class="jm-pil jm-pil-warn">${esc(t("acr.daftar_tutup"))}</span>`}<span>${esc(t("acr.daftar_n", { n: angka(atur?.terdaftar ?? 0) }))}</span></p>
@@ -333,7 +333,7 @@ function gambarKelola(p) {
 }
 async function catatHadir(e) {
   e.preventDefault();
-  const inp = $("acKode"), out = $("acHadirHasil"), kode = inp.value.trim();
+  const inp = $("acKode"), out = $("acHadirHasil"), kode = kodeTiket(inp.value);
   if (!kode) return;
   try {
     const r = await api(`/api/event/${EV_ID}/hadir`, { metode: "POST", badan: { kode } });

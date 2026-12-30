@@ -32,9 +32,9 @@ export async function berhentiIngat(env, token) {
 }
 
 const TEKS = {
-  id: { subjek: "Pembaruan yang Anda ikuti di Direktori METI", buka: "Halo {nama},\n\nAda {n} pembaruan pada hal yang Anda pilih untuk dikirimi surel:", tutup: "Lihat semuanya: {asal}/diikuti\n\nBerhenti menerima pengingat ini (satu klik): {asal}/berhenti?t={token}",
+  id: { subjek: "Pembaruan yang Anda ikuti di Direktori METI", buka: "Halo {nama},\n\nAda {n} pembaruan pada hal yang Anda pilih untuk dikirimi surel:", tutup: "Lihat semuanya: {asal}/saya#diikuti\n\nBerhenti menerima pengingat ini (satu klik): {asal}/berhenti?t={token}",
     tipe: { portal: "Pembaruan dari lembaga", koreksi: "Koreksi data disetujui", berita: "Berita", regulasi: "Regulasi baru", topik: "Topik diperbarui", konsultasi: "Konsultasi naskah", tender: "Pembaruan tender" } },
-  en: { subjek: "Updates you follow on the METI Directory", buka: "Hello {nama},\n\nThere are {n} updates on items you chose to be emailed about:", tutup: "See all: {asal}/diikuti\n\nStop these reminders (one click): {asal}/berhenti?t={token}",
+  en: { subjek: "Updates you follow on the METI Directory", buka: "Hello {nama},\n\nThere are {n} updates on items you chose to be emailed about:", tutup: "See all: {asal}/saya#diikuti\n\nStop these reminders (one click): {asal}/berhenti?t={token}",
     tipe: { portal: "Update from the organization", koreksi: "Data correction approved", berita: "News", regulasi: "New regulation", topik: "Topic updated", konsultasi: "Draft consultation", tender: "Tender update" } },
 };
 const isi = (s, p) => s.replace(/\{(\w+)\}/g, (_, k) => p[k] ?? "");

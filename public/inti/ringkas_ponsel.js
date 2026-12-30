@@ -48,8 +48,9 @@ export function ringkasPonsel({ buka = 1, per = 6, daftar = "" } = {}) {
     const baris = [...wadah.children].filter((x) => !x.hidden);
     const tempat = wadah.closest("table") ? wadah.closest(".jm-gulir") || wadah.closest("table") : wadah;
     let nav = halaman.get(wadah);
-    // daftar yang sudah punya paginasi sendiri dibiarkan
-    const punya = [...(tempat.parentElement?.children || [])].some((x) => !x.classList.contains("rk-pag") && (x.matches(".jm-pag") || x.querySelector(":scope>.jm-pag")));
+    // daftar yang sudah punya paginasi sendiri dibiarkan, juga bila tabelnya dibungkus satu wadah dan paginasinya di sebelah wadah itu
+    const wadahLuar = tempat.parentElement?.children.length === 1 ? tempat.parentElement : tempat;
+    const punya = [tempat, wadahLuar].some((e) => [...(e.parentElement?.children || [])].some((x) => !x.classList.contains("rk-pag") && (x.matches(".jm-pag") || x.querySelector(":scope>.jm-pag"))));
     const total = baris.length;
     if (total <= per || punya) {
       for (const r of baris) r.classList.remove("rk-luar");

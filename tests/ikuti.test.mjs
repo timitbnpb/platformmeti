@@ -95,6 +95,7 @@ test("ringkasanMingguan: berita 7 hari, regulasi, portal dan koreksi disetujui; 
   assert.deepEqual(tipe("koreksi").map((x) => x.ref), ["pj_0001"]);
   assert.equal(r.baru, r.item.length, "belum pernah dilihat: semua baru");
   assert.equal((await minta("/api/ikuti", { nama: "dodi" })).j.baru, 2, "lonceng: hanya yang dari D1");
+  assert.equal((await hak.pemberitahuan(E, akun)).butir.find((x) => x.jenis === "ikuti")?.tautan, "/saya#diikuti", "butir lonceng membuka tab Diikuti, bukan halaman lama");
   assert.equal((await minta("/api/ikuti/ringkasan", { nama: "dodi" })).j.item.length, r.item.length);
   assert.equal((await minta("/api/ikuti/lihat", { metode: "POST", nama: "dodi" })).status, 200);
   assert.equal((await minta("/api/ikuti", { nama: "dodi" })).j.baru, 0, "sesudah dilihat lonceng nol");

@@ -45,7 +45,7 @@ test("jelaskan grafik: terbesar, terkecil, selisih, tren; kosong bukan 0", () =>
 
 test("ringkasan tujuh hari: jendela dari tanggal potret; kosong menampilkan yang terbaru sebelumnya", async () => {
   const src = readFileSync(new URL("saya_ringkas.js", PUB), "utf8");
-  const badan = src.slice(src.indexOf("export function ringkasMinggu"), src.indexOf("/** Jumlah baris")).replace("export ", "");
+  const badan = src.slice(src.indexOf("export function ringkasMinggu"), src.indexOf("/** Kumpulan yang bertambah")).replace("export ", "");
   const ringkas = new Function(badan + "return ringkasMinggu;")();
   const b = (tanggal, jenis = "berita") => ({ tanggal, jenis });
   const r = ringkas({ dibangun_pada: "2026-11-10", minggu: [b("2026-11-04"), b("2026-11-03"), b("2026-11-09", "regulasi"), b("2026-11-11")] });
@@ -54,12 +54,12 @@ test("ringkasan tujuh hari: jendela dari tanggal potret; kosong menampilkan yang
   assert.equal(ringkas({}), null);
 });
 
-test("ringkasan potret: jumlah per kumpulan, yang tak berubah dibuang", () => {
+test("ringkasan potret: hanya kumpulan yang bertambah, terbanyak dulu", () => {
   const src = readFileSync(new URL("saya_ringkas.js", PUB), "utf8");
   const badan = src.slice(src.indexOf("export function ringkasPotret"), src.indexOf("const aman")).replace("export ", "");
   const ringkas = new Function(badan + "return ringkasPotret;")();
-  const r = ringkas({ acuan: { tanggal: "2026-12-17" }, dibangun_pada: "2026-12-24", kumpulan: [{ id: "a", baru: 1 }, { id: "b", berubah: 5 }, { id: "c", baru: 0 }] });
-  assert.deepEqual([r.kumpulan.map((k) => k.id), r.baru, r.berubah, r.hilang], [["b", "a"], 1, 5, 0]);
+  const r = ringkas({ acuan: { tanggal: "2026-12-17" }, dibangun_pada: "2026-12-24", kumpulan: [{ id: "a", baru: 1 }, { id: "b", berubah: 5 }, { id: "c", baru: 7 }, { id: "d", baru: 0 }] });
+  assert.deepEqual([r.kumpulan.map((k) => k.id), r.baru], [["c", "a"], 8]);
   assert.equal(ringkas(null), null);
 });
 

@@ -5,17 +5,17 @@ import { t, angka, tanggal, tanggalDariUnix } from "/i18n.js";
 import { api, esc, ikon, nanti, hantuHtml, galatHtml, pesanHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
-import { exHtml } from "/inti/komponen.js";
-import { jendelaBorang } from "/inti/borang.js";
+import { exHtml, cariHtml } from "/inti/komponen.js";
+import { jendelaBorang, pasangDraf } from "/inti/borang.js";
 import { pasangTabel } from "/admin_tabel.js";
-import { SPEK, KELOMPOK } from "/inti/isian/spek.js";
+import { SPEK, KELOMPOK, cariJenis, jenisTerakhir, catatJenis } from "/inti/isian/spek.js";
 import { pasangBorangIsian, kirimIsian, nilaiSekarang, barisJenis, labelJenis, labelMedan, galatKirimTeks } from "/inti/isian/borang_isian.js";
 
 const saya = await mulaiHalaman();
 const $ = (id) => document.getElementById(id);
 const isi = $("idIsi"), ADMIN = ["admin", "super"].includes(saya.peran);
 const PIL = { menunggu: "jm-pil-warn", terbit: "jm-pil-ok", ditolak: "jm-pil-bad", ditarik: "" };
-let kelompok = KELOMPOK[0].kode, usulan = null, kotor = false;
+let kelompok = KELOMPOK[0].kode, cari = "", usulan = null, kotor = false;
 
 const alamat = (jenis, lain = "") => "/isi-data" + (jenis ? `?jenis=${encodeURIComponent(jenis)}${lain}` : "");
 const baca = () => { const p = new URLSearchParams(location.search), jenis = p.get("jenis"); return SPEK.has(jenis) ? { jenis, ubah: p.get("ubah") || "", baru: p.has("baru") && !SPEK.get(jenis).hanyaUbah } : { jenis: "" }; };
@@ -28,16 +28,23 @@ function ubin() {
 }
 
 /* ---------- langkah 1: pilih jenis ---------- */
-const jenisHtml = () => [...SPEK.values()].filter((s) => s.kelompok === kelompok).map((s) => `<a class="isd-jenis" href="${esc(alamat(s.kode))}">${ikon(s.ikon, 22)}<span>${esc(labelJenis(s.kode))}</span></a>`).join("");
+const jenisTautHtml = (kode) => `<a class="isd-jenis" href="${esc(alamat(kode))}">${ikon(SPEK.get(kode).ikon, 22)}<span>${esc(labelJenis(kode))}</span></a>`;
+// mencari melintasi semua kelompok; tanpa kata kunci hanya kelompok terpilih
+const jenisHtml = () => (cari ? cariJenis(cari, labelJenis) : [...SPEK.keys()].filter((k) => SPEK.get(k).kelompok === kelompok)).map(jenisTautHtml).join("") || `<p class="jm-bantu">${esc(t("jm.kosong.cocok"))}</p>`;
 function pilihJenis() {
+  const terakhir = jenisTerakhir(localStorage);
   isi.innerHTML = exHtml({ ikon: "tambah", topik: t("isd.pilih.ey"), judulHtml: esc(t("isd.pilih.judul")), subHtml: esc(t("isd.pilih.sub")),
-    isiHtml: `<div class="jm-seg" role="group" aria-label="${esc(t("isd.pilih.kelompok"))}">${KELOMPOK.map((k) => `<button type="button" data-kelompok="${esc(k.kode)}" aria-pressed="${k.kode === kelompok ? "true" : "false"}">${ikon(k.ikon, 18)}<span>${esc(t("is.k." + k.kode))}</span></button>`).join("")}</div>
+    isiHtml: `${cariHtml({ id: "idCari", label: t("isd.cari_jenis") })}
+      ${terakhir.length ? `<h3 class="jm-bantu">${esc(t("isd.terakhir"))}</h3><nav class="isd-ubin" aria-label="${esc(t("isd.terakhir"))}">${terakhir.map((k) => jenisTautHtml(k)).join("")}</nav>` : ""}
+      <div class="jm-seg" role="group" aria-label="${esc(t("isd.pilih.kelompok"))}">${KELOMPOK.map((k) => `<button type="button" data-kelompok="${esc(k.kode)}" aria-pressed="${k.kode === kelompok ? "true" : "false"}">${ikon(k.ikon, 18)}<span>${esc(t("is.k." + k.kode))}</span></button>`).join("")}</div>
       <nav class="isd-ubin" id="idJenis" aria-label="${esc(t("isd.pilih.judul"))}">${jenisHtml()}</nav>` });
+  $("idCari").value = cari;
 }
 
 /* ---------- langkah 2: cari dulu ---------- */
 const betulkanHtml = (jenis, r) => `<a class="jm-tbl jm-tbl-kecil" href="${esc(alamat(jenis, "&ubah=" + encodeURIComponent(r.id)))}">${ikon("ubah", 16)}<span>${esc(t("is.betulkan"))}</span></a>`;
 function cariDulu(jenis) {
+  catatJenis(localStorage, jenis);
   isi.innerHTML = exHtml({ ikon: SPEK.get(jenis).ikon, topik: labelJenis(jenis), judulHtml: esc(t("isd.cari.judul")), subHtml: esc(t("isd.cari.sub")),
     aksiHtml: tautHtml(alamat(), "isd.ganti", "panah-kiri") + (SPEK.get(jenis).hanyaUbah ? "" : tautHtml(alamat(jenis, "&baru=1"), "isd.tambah", "tambah", true)), isiHtml: `<div id="idAda">${hantuHtml(5)}</div>` });
   nanti(async () => {
@@ -51,9 +58,12 @@ function cariDulu(jenis) {
 }
 
 /* ---------- langkah 3: formulir ---------- */
+/* Isian awal dari alamat (?i.nomor=14&i.judul=...), dipakai antrean peraturan di /admin. Hanya medan sederhana milik spek; tetap diperiksa orang sebelum dikirim. */
+const BISA_DARI_ALAMAT = new Set(["teks", "panjang", "angka", "tanggal", "tautan", "pilih"]);
+const isianAlamat = (spek) => { const p = new URLSearchParams(location.search); return Object.fromEntries([...spek.medan.filter((m) => BISA_DARI_ALAMAT.has(m.jenis)).map((m) => m.nama), "_sumber_url"].map((k) => [k, p.get("i." + k)]).filter(([, v]) => v)); };
 async function formulir({ jenis, ubah }) {
   const spek = SPEK.get(jenis), cara = ubah ? "ubah" : "baru", kembali = tautHtml(alamat(jenis), "isd.kembali", "panah-kiri");
-  let nilai = {};
+  let nilai = ubah ? {} : isianAlamat(spek);
   if (ubah) {
     isi.innerHTML = hantuHtml(6);
     try { nilai = await nilaiSekarang(jenis, ubah); } catch (e) { isi.innerHTML = galatHtml(e.kode || "umum"); return; }
@@ -72,14 +82,17 @@ async function formulir({ jenis, ubah }) {
       <div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama" id="idKirim">${ikon("centang", 16)}<span>${esc(t(ADMIN ? "isd.kirim_admin" : "isd.kirim"))}</span></button>${tautHtml(alamat(jenis), "jm.batal", "silang")}</div>
       <p class="jm-bantu">${esc(t("isd.turunan"))}</p></form>` });
   const borang = pasangBorangIsian($("idMedan"), jenis, { cara, nilai }), st = $("idStatus"), tombol = $("idKirim");
+  const draf = pasangDraf($("idForm"), `isd:${jenis}:${ubah}`);
+  if (draf.pulih) { kotor = true; st.innerHTML = pesanHtml("info", t("bo.draf_pulih")); }
   $("idForm").addEventListener("input", () => { kotor = true; });
+  $("idForm").addEventListener("click", (e) => { if (e.target.closest('a[href^="/isi-data"]')) draf.buang(); }); // tautan Batal
   $("idForm").addEventListener("submit", async (e) => {
     e.preventDefault();
     const d = borang.baca();
     if (!d) { st.innerHTML = pesanHtml("galat", borang.umum().join(" ") || t("is.g.periksa")); return; }
     const { berkas, ...badan } = d;
     tombol.disabled = true; tombol.setAttribute("aria-busy", "true"); st.innerHTML = "";
-    try { selesai(jenis, await kirimIsian({ jenis, cara, sasaran: ubah || undefined, ...badan, terbit: $("idTerbit")?.checked || undefined }, berkas)); }
+    try { const r = await kirimIsian({ jenis, cara, sasaran: ubah || undefined, ...badan, terbit: $("idTerbit")?.checked || undefined }, berkas); draf.buang(); selesai(jenis, r); }
     catch (g) {
       const lain = g.rinci?.length ? borang.tandai(g.rinci) : [];
       st.innerHTML = pesanHtml("galat", lain.join(" ") || galatKirimTeks(g));
@@ -135,10 +148,12 @@ async function gambar(pindah = false) {
   if (!s.jenis) pilihJenis(); else if (s.ubah || s.baru) await formulir(s); else cariDulu(s.jenis);
   if (pindah) fokusJudul();
 }
+isi.addEventListener("input", (e) => { if (e.target.id !== "idCari") return; cari = e.target.value.trim(); $("idJenis").innerHTML = jenisHtml(); });
 isi.addEventListener("click", (e) => {
   const k = e.target.closest("[data-kelompok]"), a = e.target.closest('a[href^="/isi-data"]');
   if (k) {
     kelompok = k.dataset.kelompok;
+    cari = $("idCari").value = "";
     for (const x of isi.querySelectorAll("[data-kelompok]")) x.setAttribute("aria-pressed", String(x === k));
     $("idJenis").innerHTML = jenisHtml();
   } else if (e.target.closest("[data-aksi=ulang]")) gambar();

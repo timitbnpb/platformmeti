@@ -61,7 +61,7 @@ export const SITUS = [
   { k: "akun", ikon: "kunci", sub: [
     { k: "sesi", hal: [["/masuk", "masuk", { menu: 0, publik: 1 }], ["/daftar", "daftar", { menu: 0, publik: 1 }], ["/aktivasi", "kunci", { menu: 0, publik: 1 }], ["/ganti-sandi", "kunci", { menu: 0, publik: 1 }], ["/langganan", "surel", { menu: 0, publik: 1 }]] },
     { k: "anggota", hal: [["/saya", "orang", TAB], ["/kta", "kartu", TAB], ["/ruang-kerja", "koper", TAB], ["/pemungutan-suara", "survei", TAB], ["/direktori-anggota", "direktori", TAB], ["/saran", "kutip", TAB],
-      ["/profil-saya", "orang", X], ["/diikuti", "lonceng", X], ["/kotak-masuk", "surel", X], ["/pokja", "sambung", X], ["/buat-event", "tiket", X], ["/manfaat", "tag", X], ["/calon-pengurus", "piala", X], ["/isi-data", "ubah", X]] },
+      ["/profil-saya", "orang", X], ["/kotak-masuk", "surel", X], ["/buat-event", "tiket", X], ["/manfaat", "tag", X], ["/calon-pengurus", "piala", X], ["/isi-data", "ubah", X]] },
     { k: "verifikasi", hal: [["/kta_v", "qr", { menu: 0, publik: 1 }], ["/sertifikat_v", "qr", { menu: 0, publik: 1 }], ["/surat_v", "qr", { menu: 0, publik: 1 }]] },
     { k: "internal", hal: [["/admin", "kunci", X], ["/otorisasi", "centang", X], ["/portal", "presentasi", X], ["/meti-wilayah-kelola", "ubah", X], ["/kelola-halaman", "ubah", X], ["/persuratan", "surel", X], ["/sekretariat", "koper", X]] },
     { k: "sistemhal", hal: [["/404", "tanya", { menu: 0, publik: 1 }], ["/offline", "info", X], ["/gangguan", "peringatan", X]] },

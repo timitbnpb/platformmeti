@@ -1,9 +1,9 @@
 /* Tempelan dari Excel, Google Sheets, atau CSV menjadi baris sel. Murni: tanpa DOM, dipakai layar anggota, akun, jabatan, dan isian. */
 
-/** Pemisah ditebak dari baris pertama: tab bila ada, lalu titik koma, lalu koma. Kutip ganda gaya CSV dihormati, jadi sel boleh memuat baris baru. Baris kosong dibuang. */
+/** Pemisah ditebak dari baris pertama: tab bila ada, lalu titik koma, lalu koma; tanpa ketiganya tempelan satu kolom, jadi koma di nama bergelar bukan pemisah. Kutip ganda gaya CSV dihormati, jadi sel boleh memuat baris baru. Baris kosong dibuang. */
 export function uraiTempelan(teks) {
   const s = String(teks ?? "").replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
-  const awal = s.split("\n", 1)[0], pemisah = awal.includes("\t") ? "\t" : awal.includes(";") ? ";" : ",";
+  const awal = s.split("\n", 1)[0], pemisah = awal.includes("\t") ? "\t" : awal.includes(";") ? ";" : awal.includes(",") ? "," : "\n";
   const baris = [[]];
   let sel = "", kutip = false;
   for (let i = 0; i < s.length; i++) {

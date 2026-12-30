@@ -4,6 +4,8 @@ import { t, angka, tanggal } from "/i18n.js";
 import { cariHtml, pilihHtml, hitungHtml } from "/inti/komponen.js";
 import { esc, api, nanti, debounce, hantuHtml, kosongHtml, galatHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
 import { konfirmasiHapus, kirimBerkas, galatBerkas } from "/admin_konten.js";
+import { pasangDraf } from "/inti/borang.js";
+import { hariIni } from "/inti/umur.js";
 
 const JENIS = ["liputan_media", "liputan_kegiatan", "siaran_pers"];
 const IKON_JENIS = { siaran_pers: "siaran", liputan_media: "berita", liputan_kegiatan: "kalender" };
@@ -14,7 +16,7 @@ const pilOtor = (o) => (o ? ` <span class="jm-pil ${o === "disahkan" ? "jm-pil-o
 const isiNol = (v) => (v == null ? "" : String(v));
 
 export function panelBeritaMeti(el) {
-  const S = { baris: null, cari: "", jenis: "", ref: "", foto: null, ctl: null };
+  const S = { baris: null, cari: "", jenis: "", ref: "", foto: null, ctl: null, draf: null };
   const $ = (id) => el.querySelector("#" + id);
   const kabar = (jenis, teks) => { const s = $("bmStatus"); if (s) s.innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
 
@@ -102,7 +104,7 @@ export function panelBeritaMeti(el) {
       <form class="jm-adm-isi jm-form" id="bmForm" novalidate>
         <div class="jm-medan"><label for="bmJenis">${esc(t("adm.bm.f.jenis"))}</label>${pilihHtml({ id: "bmJenis", ikon: "jenis", label: t("adm.bm.f.jenis"), opsi: JENIS.map((j) => [j, t("sp.jenis." + j), IKON_JENIS[j]]), nilai: jenis })}</div>
         <div class="jm-medan"><label for="bmJudul">${esc(t("adm.bm.f.judul"))}</label><input class="jm-isian" id="bmJudul" maxlength="300" autocomplete="off" required value="${esc(isiNol(b && b.judul))}"></div>
-        <div class="jm-ag-dua"><div class="jm-medan"><label for="bmTgl">${esc(t("adm.bm.f.tgl"))}</label><input class="jm-isian" id="bmTgl" type="date" required value="${esc(isiNol(b && b.tanggal))}"></div>
+        <div class="jm-ag-dua"><div class="jm-medan"><label for="bmTgl">${esc(t("adm.bm.f.tgl"))}</label><input class="jm-isian" id="bmTgl" type="date" required value="${esc(b ? isiNol(b.tanggal) : hariIni())}"></div>
         <div class="jm-medan"><label for="bmKota">${esc(t("adm.bm.f.kota"))}</label><input class="jm-isian" id="bmKota" maxlength="120" autocomplete="off" value="${esc(isiNol(b && b.kota))}"></div></div>
         <div class="jm-ag-dua"><div class="jm-medan"><label for="bmMedia" id="bmMediaL">${esc(t(jenis === "liputan_media" ? "adm.bm.f.media_wajib" : "adm.bm.f.media"))}</label><input class="jm-isian" id="bmMedia" maxlength="160" autocomplete="off" value="${esc(isiNol(b && b.media))}"></div>
         <div class="jm-medan"><label for="bmUrl" id="bmUrlL">${esc(t(jenis === "liputan_media" ? "adm.bm.f.url_wajib" : "adm.bm.f.url"))}</label><input class="jm-isian" id="bmUrl" type="url" inputmode="url" maxlength="600" autocomplete="off" placeholder="${esc(t("adm.bm.url_ph"))}" value="${esc(isiNol(b && b.url))}"></div></div>
@@ -118,6 +120,8 @@ export function panelBeritaMeti(el) {
           <button type="submit" class="jm-tbl jm-tbl-utama" id="bmSimpan">${ikon("centang", 18)}${esc(t("jm.simpan"))}</button>
           ${baru ? "" : `<button type="button" class="jm-tbl jm-tbl-bahaya" data-m="hapus">${ikon("silang", 18)}${esc(t("adm.bm.hapus"))}</button>`}</div>
       </form></section>`;
+    S.draf = pasangDraf($("bmForm"), "berita:" + (b ? S.ref : "baru"));
+    if (S.draf.pulih) { kabar("info", t("bo.draf_pulih")); labelWajib($("bmJenis").value); }
   }
 
   function badanForm() {
@@ -146,6 +150,7 @@ export function panelBeritaMeti(el) {
     try {
       if (ref) await api("/api/berita-meti/" + encodeURIComponent(ref), { metode: "PATCH", badan });
       else ref = (await api("/api/berita-meti", { metode: "POST", badan })).ref;
+      S.draf.buang();
     } catch (e) { tbl.disabled = false; kabar("galat", e.status === 422 ? t("adm.bm.g_422") : galatTeks(e.kode || "umum")); return; }
     if (S.foto) {
       try { await unggahFoto(ref, S.foto); }
@@ -194,14 +199,16 @@ export function panelBeritaMeti(el) {
     kabar("ok", ""); S.foto = f; nama.textContent = t("adm.bm.foto_dipilih", { nama: f.name });
   }
   function masuk(e) { if (e.target.id === "bmCari") { S.cari = e.target.value.trim(); cariTunda(); } }
+  function labelWajib(jenis) {
+    const m = jenis === "liputan_media";
+    $("bmMediaL").textContent = t(m ? "adm.bm.f.media_wajib" : "adm.bm.f.media");
+    $("bmUrlL").textContent = t(m ? "adm.bm.f.url_wajib" : "adm.bm.f.url");
+  }
   function ubah(e) {
     const x = e.target;
     if (x.id === "bmJenisF") { S.jenis = x.value; nanti(isiTabel); }
-    else if (x.id === "bmJenis") { // chrome seketika: label wajib berubah menurut jenis
-      const m = x.value === "liputan_media";
-      $("bmMediaL").textContent = t(m ? "adm.bm.f.media_wajib" : "adm.bm.f.media");
-      $("bmUrlL").textContent = t(m ? "adm.bm.f.url_wajib" : "adm.bm.f.url");
-    } else if (x.id === "bmFoto") pilihFoto(x.files[0]);
+    else if (x.id === "bmJenis") labelWajib(x.value); // chrome seketika: label wajib berubah menurut jenis
+    else if (x.id === "bmFoto") pilihFoto(x.files[0]);
   }
   function klik(e) {
     const b = e.target.closest("button");

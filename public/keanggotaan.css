@@ -37,6 +37,8 @@
 .kg-pilihan:has(input:focus-visible){outline:2px solid var(--fokus);outline-offset:2px}
 .kg-pilihan input{flex:none;width:18px;height:18px;accent-color:var(--accent)}
 /* tautan sekali pakai dan pesan siap salin */
+.kg-antre{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none;max-height:30dvh;overflow:auto}
+.kg-antre [aria-current]{border-color:var(--accent)}
 .kg-tautan{display:grid;gap:8px;margin:0;padding:0;list-style:none}
 .kg-tautan>li{display:grid;gap:8px;padding:12px;border:1px solid var(--line-cell);border-radius:var(--r-sm);min-width:0}
 .kg-kode{display:block;padding:8px 10px;border-radius:var(--r-sm);background:var(--surface);font:400 var(--t-kecil)/1.5 ui-monospace,monospace;color:var(--ink);overflow-wrap:anywhere;user-select:all}
@@ -63,5 +65,8 @@ dialog.kg-dlg[open]{display:grid;gap:12px}
 [data-akg-host],[data-akg-host]>div,[data-itg-host],[data-itg-host]>div{min-width:0;max-width:100%}
 /* daftar anggota: satu kolom yang boleh menyusut, supaya tabel bergulir di dalam wadahnya dan halaman tidak melebar di layar sempit */
 #mHost{grid-template-columns:minmax(0,1fr)}
-/* kartu peran di dalam kartu profil: garis tepi saja, tanpa bayangan kedua */
-:is(.jm-kartu,.jm-ex) .jm-kartu.kg-blok{box-shadow:none}
+/* peran saya: pilihan berupa kotak centang, rinciannya tampil sesudah dicentang */
+#aprForm .kg-papan{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px}
+#aprForm .kg-blok{padding:8px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+#aprForm .kg-blok:has(>:first-child :checked){grid-column:1/-1;padding-block:12px 16px}
+#aprForm .kg-blok:not(:has(>:first-child :checked))>:not(:first-child){display:none}

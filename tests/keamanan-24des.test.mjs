@@ -133,6 +133,14 @@ test("retensi: hanya pendaftaran ditolak lebih dari 90 hari yang dihapus, besert
   await tambah("d@contoh.id", "menunggu", null);
   await BERKAS.put("daftar/bayangan/lama.json", "{}"); R2.get("daftar/bayangan/lama.json").uploaded = new Date(lama * 1000);
   await BERKAS.put("daftar/bayangan/baru.json", "{}");
+  // catatan tua yang punya bukti bayar: yang ditolak ikut dibuang beserta berkasnya, yang menunggu atau diterima tetap ada
+  const TH = { ditolak: "1".repeat(64), menunggu: "2".repeat(64), diterima: "3".repeat(64) };
+  for (const [st, th] of Object.entries(TH)) {
+    await BERKAS.put(`daftar/bayangan/${th}.json`, "{}"); R2.get(`daftar/bayangan/${th}.json`).uploaded = new Date(lama * 1000);
+    await BERKAS.put(`daftar/bukti-bayangan/${th}/a.png`, "x");
+    await hak.jejakTulis({ DB: E.DB }, { aksi: "kirim", tabel: "bukti_bayangan", barisId: th + "-1", ringkas: "bukti iuran masuk" });
+    if (st !== "menunggu") await hak.jejakTulis({ DB: E.DB }, { aksi: "tinjau", tabel: "bukti_bayangan", barisId: th + "-1", ringkas: `bukti iuran ${st === "ditolak" ? "tolak" : "terima"}` });
+  }
   assert.equal((await hak.sistem.sapu({ DB: E.DB, BERKAS })).daftar.hapus, 0, "bawaan mati: tidak ada pendaftaran yang dihapus");
   assert.ok(R2.has("daftar/foto/a@contoh.id"));
   const r = await hak.sistem.sapu({ DB: E.DB, BERKAS, RETENSI_DAFTAR: "1" });
@@ -140,6 +148,7 @@ test("retensi: hanya pendaftaran ditolak lebih dari 90 hari yang dihapus, besert
   const sisa = (await E.DB.prepare("SELECT surel FROM pendaftaran WHERE surel LIKE '_@contoh.id' ORDER BY surel").all()).results.map((x) => x.surel);
   assert.deepEqual(sisa, ["b@contoh.id", "c@contoh.id", "d@contoh.id"]);
   assert.equal((await E.DB.prepare("SELECT COUNT(*) AS n FROM pendaftaran_bukti WHERE kunci_r2 = 'daftar/bukti/a@contoh.id'").first()).n, 0);
-  assert.deepEqual([...R2.keys()].filter((k) => k.includes("a@") || k.includes("bayangan")), ["daftar/bayangan/baru.json"]);
-  assert.equal(R2.size, 7);
+  assert.deepEqual([...R2.keys()].filter((k) => k.includes("a@") || k.includes("bayangan")).sort(), ["daftar/bayangan/baru.json",
+    ...[TH.menunggu, TH.diterima].flatMap((th) => [`daftar/bayangan/${th}.json`, `daftar/bukti-bayangan/${th}/a.png`])].sort());
+  assert.equal(R2.size, 11);
 });

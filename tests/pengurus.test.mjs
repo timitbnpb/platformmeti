@@ -56,7 +56,8 @@ test("nonaktif: tenggat keberatan, hanya pemiliknya yang melihat dan berkeberata
   const id = (await api(P.admin, "/admin/anggota-putusan", "POST", badan)).json.id;
   assert.equal((await api(P.admin, "/admin/anggota-putusan", "POST", badan)).status, 409);
   assert.equal((await api(P.admin, "/admin/anggota-putusan/" + id, "PATCH", { status: "ditetapkan", putusan: "Ditetapkan karangan." })).status, 409, "masih masa keberatan");
-  assert.equal((await api(LAIN, "/keanggotaan/keputusan-saya")).json.baris.length, 0);
+  assert.deepEqual((await api(LAIN, "/keanggotaan/keputusan-saya")).json, { baris: [], anggota: false }); // tanpa keanggotaan: layar tidak menawarkan berhenti
+  assert.equal((await api(P.anggota, "/keanggotaan/keputusan-saya")).json.anggota, true);
   assert.equal((await api(LAIN, `/keanggotaan/keputusan/${id}/keberatan`, "POST", { keberatan: "Bukan milik saya sama sekali." })).status, 409);
   assert.equal((await api(P.anggota, `/keanggotaan/keputusan/${id}/keberatan`, "POST", { keberatan: "Saya keberatan karena karangan." })).status, 200);
   assert.equal((await api(P.admin, "/admin/anggota-putusan/" + id, "PATCH", { status: "ditetapkan", putusan: "Ditetapkan karangan." })).status, 200);
