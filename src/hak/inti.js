@@ -682,7 +682,7 @@ async function sentuhSesi(env, idHash) {
   try { await env.DB.prepare("INSERT INTO sesi_aktif (id_hash, terakhir) VALUES (?, ?) ON CONFLICT (id_hash) DO UPDATE SET terakhir = excluded.terakhir").bind(idHash, kini()).run(); } catch { /* abaikan */ }
 }
 /** bacaSesi dengan batas waktu dan pemutus arus (src/tahan.js): D1 mati tidak menahan semua permintaan. */
-export const bacaSesiTahan = (env, idHash) => lewatPutus(env.DB, () => bacaSesi(env, idHash));
+export const bacaSesiTahan = (env, idHash) => lewatPutus(env.DB, () => bacaSesi(env, idHash), { batas: env.D1_BATAS_MS }); // tidak dipasang = 4 detik (tahan.js)
 export async function bacaSesi(env, idHash) {
   if (typeof idHash !== "string" || idHash.length !== 64) return null;
   const r = (await env.DB.prepare(
@@ -837,7 +837,8 @@ export async function sapu(env, sekarang = kini()) {
 }
 
 // Retensi: hanya bila pemilik memasang RETENSI_DAFTAR="1" (bawaan mati, belum diputuskan pemilik). Pendaftaran DITOLAK lebih dari 90 hari dihapus permanen bersama objek R2-nya; bukti dan pembayaran ikut lewat ON DELETE CASCADE.
-// Catatan bayangan (surel sudah terdaftar, daftar.js) berumur sama. Maksimal 100 baris per sapuan.
+// Catatan bayangan (surel sudah terdaftar, daftar.js) berumur sama, KECUALI yang punya bukti bayar belum ditolak: menyangkut uang, sama dengan
+// baris D1 yang tidak pernah disapu. Maksimal 100 baris per sapuan.
 export async function pendaftaranSapu(env, sekarang = kini()) {
   const batas = sekarang - 90 * 86400;
   const { results } = env.RETENSI_DAFTAR !== "1" ? { results: [] } : await env.DB.prepare("SELECT id, foto_kunci FROM pendaftaran WHERE status = 'ditolak' AND diputus_pada < ? ORDER BY id LIMIT 100").bind(batas).all();
@@ -853,7 +854,13 @@ export async function pendaftaranSapu(env, sekarang = kini()) {
     hapus = results.length; // meta.changes D1 ikut menghitung baris cascade
   }
   const lama = (await env.BERKAS?.list?.({ prefix: "daftar/bayangan/", limit: 1000 }))?.objects?.filter((o) => o.uploaded.getTime() / 1000 < batas) ?? [];
-  if (lama.length) await env.BERKAS.delete(lama.map((o) => o.key));
+  if (lama.length) {
+    const tahan = new Set((await env.DB.prepare("SELECT substr(baris_id, 1, 64) AS th FROM jejak WHERE tabel = 'bukti_bayangan' GROUP BY th HAVING SUM(aksi = 'kirim') > SUM(aksi = 'tinjau' AND json_extract(ke, '$.ringkas') LIKE '%tolak%')").all()).results.map((r) => r.th));
+    const buang = new Set(lama.map((o) => o.key.slice("daftar/bayangan/".length, -".json".length)).filter((th) => !tahan.has(th)));
+    const bukti = (await env.BERKAS.list({ prefix: "daftar/bukti-bayangan/", limit: 1000 })).objects.map((o) => o.key).filter((k) => buang.has(k.split("/")[2]));
+    if (bukti.length) await env.BERKAS.delete(bukti);   // berkasnya dulu: bila gagal, catatannya masih ada dan dicoba lagi besok
+    if (buang.size) await env.BERKAS.delete([...buang].map((th) => `daftar/bayangan/${th}.json`));
+  }
   return { hapus };
 }
 // Rehash diam-diam ke iterasi lebih tinggi saat masuk: sandi sama, TANPA mencabut sesi atau menyentuh status (dipakai sesi.js).

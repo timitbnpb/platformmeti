@@ -54,6 +54,7 @@ Gejala bertanda *risiko* belum pernah terjadi di repo ini. Asalnya pelajaran pan
 | R-08 | *Risiko.* `Push dibatalkan: ada yang mirip rahasia` | Kunci atau token ikut ter-commit. Repo ini publik | Hapus dari commit, simpan sebagai secret, **cabut kuncinya** | `.githooks/pindai-rahasia`, `tests/dorong.test.mjs` |
 | R-09 | *Risiko.* Layar baru menjawab 500 sesudah tayang, `no such column` | Kode tayang satu menit sesudah push, migrasi tidak ikut | Terapkan migrasi dulu: `docs/perencanaan/OPERASIONAL.md` bagian (d) | `scripts/agents/dorong.sh`, `tests/dorong.test.mjs` |
 | R-27 | Push tampak diam lama, terutama dari GitHub Desktop | Pengaman sedang menguji. Push pertama menguji semuanya karena catatan ujinya belum ada, begitu juga sesudah `package.json` atau pengamannya sendiri berubah | Tunggu. Kemajuannya ada di berkas log yang disebut di baris pertama. Push berikutnya hanya menguji yang terdampak | `.githooks/pre-push`, `tests/dorong.test.mjs` |
+| R-29 | Uji yang sama gagal lalu lulus saat diulang: `fetch failed`, `ECONNRESET`, atau `503` di tempat yang seharusnya `403` | Laptop sedang padat. Dua sebab: sambungan ke D1 lokal dipakai ulang padahal workerd sudah menutupnya sesudah 5 detik, dan kode produksi menganggap D1 mati sesudah 4 detik | Tidak perlu diulang tangan. Uji membuka sambungan baru tiap permintaan, memakai batas 60 detik, dan menyalin basis yang sudah dimigrasi sehingga tidak lagi menjalankan semua migrasi per berkas | `tests/_bantu.mjs`, `tests/bantu-basis.test.mjs` |
 
 ### 3.2 CI merah
 
@@ -122,6 +123,7 @@ Baris pertama harus `.githooks`. Kosong berarti R-02.
 
 ## 7. Riwayat
 
+- 30 Des 2026: R-29 ditemukan saat laptop dipakai beberapa sesi sekaligus (beban di atas 300): uji hak akses dan uang gagal bergantian tanpa ada kode yang salah.
 - 30 Des 2026: R-26 ditutup. 13 berkas data yang tertinggal dibangun ulang, dan `npm run turunan` memakai daftar resmi yang sama dengan bot.
 - 30 Des 2026: `npm run dorong` tidak lagi membaca kegagalan build cabang sebagai hasil `main`, dan tidak mengulang uji yang gagal.
 - 30 Des 2026: hook diberi izin jalan, mencari `node` untuk GitHub Desktop, mengambil alih kunci yang mati, dan tahan disunting selagi jalan. R-12 ditangkap hook itu pada putaran pertamanya.
