@@ -43,7 +43,7 @@ export function tabHalaman(wadah, { label, tab, judul: kunciJudul }) {
     panel.firstElementChild.classList.add("jm-galat-tab"); // galat milik modul sendiri tidak ikut dibuang
     panel.firstElementChild.querySelector("[data-aksi=ulang]").addEventListener("click", () => { if (dariHash() !== d) tulisHash(d); location.reload(); });
   };
-  let hantu; // kerangka di atas panel yang masih kosong; di luar panel supaya tidak mengganggu modul yang mengisinya
+  let hantu; // kerangka di atas panel yang masih kosong dan belum membawa kerangka sendiri; di luar panel supaya tidak mengganggu modul yang mengisinya
   const awal = document.title, dasar = () => (kunciJudul ? t(kunciJudul) : awal);
   const buka = (k) => {
     const d = tab.find((x) => x.k === k) || tab[0];
@@ -55,7 +55,7 @@ export function tabHalaman(wadah, { label, tab, judul: kunciJudul }) {
       const panel = document.getElementById(d.panel);
       panel?.querySelector(":scope > .jm-galat-tab")?.remove(); // panel bisa dipakai dua tab
       hantu?.remove(); hantu = null;
-      if (panel && !panel.textContent.trim() && !gagal.has(d.k)) { panel.insertAdjacentHTML("beforebegin", hantuHtml(3)); hantu = panel.previousElementSibling; }
+      if (panel && !panel.textContent.trim() && !panel.querySelector(".jm-hantu") && !gagal.has(d.k)) { panel.insertAdjacentHTML("beforebegin", hantuHtml(3)); hantu = panel.previousElementSibling; }
       const ini = hantu;
       try { if (!gagal.has(d.k)) await d.muat(); } catch (e) { console.error(e); gagal.add(d.k); }
       ini?.remove();

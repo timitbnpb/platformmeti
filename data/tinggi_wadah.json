@@ -88,7 +88,7 @@
 "pasar-listrik-hijau":{"hp":{"#isi-utama":1000,"#ubin":139,"#isi":1000,"#ipp":362,"#psFab":48,".jm-kh":395,".jm-kh-teks":207},"lebar":{"#isi-utama":1000,"#isi":1000,"#psFab":48,".jm-kh":214,".jm-kh-teks":172}},
 "pemda":{"hp":{"#isi-utama":1000,"#ubin":116,"#isi":1000,"#s-indeks":1000,"#psFab":48,".jm-kh":372,".jm-kh-teks":207},"lebar":{"#isi-utama":1000,"#isi":1000,"#s-indeks":1000,"#psFab":48,".jm-kh":214,".jm-kh-teks":172}},
 "pemungutan-suara":{"hp":{"#psFab":48,"kepala":34,"kaki":1},"lebar":{"#psFab":48,"kepala":38,"kaki":1}},
-"penerapan":{"hp":{"#isi-utama":1000,"#pnrUbin":65,"#pnrTabI":113,"#pnrIndeks":1000,"#psFab":48,".jm-kh":293},"lebar":{"#isi-utama":1000,"#pnrTabI":44,"#pnrIndeks":1000,"#psFab":48}},
+"penerapan":{"hp":{"#isi-utama":1000,"#pnrUbin":65,"#pnrTabI":71,"#pnrIndeks":1000,"#psFab":48,".jm-kh":293},"lebar":{"#isi-utama":1000,"#pnrTabI":44,"#pnrIndeks":1000,"#psFab":48}},
 "pengetahuan":{"hp":{"#isi-utama":1000,"#isi":1000,"#pgBuku":1000,"#psFab":48,".jm-kh":270,".jm-kh-teks":236,"kepala":87},"lebar":{"#isi-utama":1000,"#isi":1000,"#pgBuku":1000,"#pgTab":1000,"#pgDaftar":1000,"#psFab":48,".jm-kh":214,".jm-kh-teks":172,"kepala":91}},
 "perizinan":{"hp":{"#isi-utama":1000,"#tabHal":44,"#pnUtama":1000,"#ubin":104,"#isi":1000,"#s-peta":512,"#psFab":48,".jm-kh":395,".jm-kh-teks":242,"kaki":1},"lebar":{"#isi-utama":1000,"#tabHal":44,"#pnUtama":1000,"#isi":1000,"#s-peta":754,"#psFab":48,".jm-kh":252,".jm-kh-teks":210,"kaki":1}},
 "persuratan":{"hp":{"#isi-utama":619,"#psFab":48,".jm-kh":403,"kepala":34,"kaki":1},"lebar":{"#isi-utama":374,"#psFab":48,".jm-kh":158,".jm-kh-teks":116,"kepala":38,"kaki":1}},
