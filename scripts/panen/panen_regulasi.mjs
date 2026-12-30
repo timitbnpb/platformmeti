@@ -6,6 +6,8 @@
 //   node panen_regulasi.mjs --selftest  uji parser tanpa jaringan
 // Etika: robots.txt dicek (Disallow: /Admin/ /Identity/ /Account/ /Manage/ /health /Error), UA jujur,
 // 1 permintaan serentak, jeda >= 2 dtk, 429/403 berulang = berhenti. Tidak menyentuh CAPTCHA.
+import { RELEVAN } from '../../src/panen_murni.js';
+export { RELEVAN };
 import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -36,7 +38,6 @@ const KATA = [
   'perizinan berusaha berbasis risiko', 'sistem registri unit karbon', 'bahan bakar minyak biodiesel',
 ];
 // relevansi judul (lebih ketat dari kata kunci pencarian)
-export const RELEVAN = /energi (baru|terbarukan)|panas ?bumi|surya|bayu|tenaga angin|tenaga air|hidro|bio ?(energi|diesel|etanol|massa|gas|fuel)|nabati|hidrogen|ketenagalistrikan|tenaga listrik|ketenaganukliran|nuklir|pembangkit|kelistrikan|\blistrik\b|konservasi energi|efisiensi energi|kebijakan energi|rencana umum energi|\benergi\b.*(nasional|daerah)|karbon|gas rumah kaca|emisi|perubahan iklim|komponen dalam negeri|tkdn|baterai|penyimpanan energi|taksonomi|keuangan berkelanjutan|cipta kerja|berbasis risiko|transisi energi|energi laut|sampah.*(energi|listrik)|\bplt[a-z]{0,2}\b|konversi|bidang energi dan sumber daya mineral|perlindungan dan pengelolaan lingkungan hidup/i;
 export const STRIKTIF = /energi|listrik|panas ?bumi|surya|\bbayu\b(?! asih)|tenaga angin|hidro(?!logi|meteo|geo|grafi)|bio ?(diesel|etanol|massa|gas|fuel)|nabati|hidrogen|nuklir|karbon|iklim|emisi|pembangkit|ketenaga|gas rumah kaca|baterai|komponen dalam negeri|taksonomi|keuangan berkelanjutan|pengadaan.*(pembangkit|energi)/i;
 export const NEGATIF = /rumah sakit|uang rupiah|krimer|perlindungan dan pengelolaan lingkungan hidup|batas wilayah|pajak (barang|air)|hidrologi|dokter|pendelegasian|pengawasan intern|ozon|perizinan berusaha berbasis risiko subsektor kebudayaan|bantuan pendidikan|beasiswa|listrik dan air bagi rumah ibadah|perusahaan efek|pelaporan insidental|areal bernilai konservasi|pemilihan mitra kerja|barang hasil pekerjaan/i;
 const TOPIK = [

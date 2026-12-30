@@ -728,6 +728,19 @@
    "satuan": "aturan",
    "sumber": "Daftar regulasi METI",
    "url": "/data/regulasi.json"
+  },
+  {
+   "id": "regulasi_berlaku",
+   "nama": {
+    "id": "Regulasi berlaku tercatat",
+    "en": "Regulations in force on record"
+   },
+   "tanggal": "2026-12-30",
+   "nilai": 324,
+   "tahun": 2026,
+   "satuan": "aturan",
+   "sumber": "Daftar regulasi METI",
+   "url": "/data/regulasi.json"
   }
  ]
 }

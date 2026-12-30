@@ -151,6 +151,8 @@ Satu berkas satu urusan. Modul rute mengekspor `rute` lalu digabung di `src/work
 | `src/mitra.js` | Register mitra, hubungan, logo berizin, permintaan kerja sama masuk, dan muat massalnya |
 | `src/isian.js` | Isian data berskema dan peninjauannya |
 | `src/isian_saji.js` | Menggabungkan isian terbit ke JSON saat disajikan |
+| `src/kabar_langsung.js` | Mengambil berita energi, berita situs METI, rilis kementerian, peraturan baru, dan kurs tiap jam; disimpan di R2, digabung saat disajikan |
+| `src/panen_murni.js` | Pengurai umpan dan penyaring judul, dipakai Worker dan `scripts/panen` |
 | `src/arsip.js` | Arsip dokumen internal dan berkas resmi |
 | `src/kotak_aman.js` | Kotak aman: berkas identitas terenkripsi, catatan akses, hapus otomatis harian |
 | `src/galeri_album.js` | Album foto per acara |
@@ -291,6 +293,12 @@ Arti kolom Gerbang:
 | POST | `/api/otorisasi/:sumber/:ref/revisi` | pengurus, super |
 | POST | `/api/otorisasi/:sumber/:ref/catatan` | pengurus, super |
 
+### `src/kabar_langsung.js`
+
+| Metode | Rute | Peran |
+| --- | --- | --- |
+| GET | `/api/kabar-langsung` | masuk; status tiap sumber hanya untuk pengurus, admin, super |
+
 ### `src/sosmed.js`
 
 | Metode | Jalur | Gerbang |
@@ -363,6 +371,8 @@ Arti kolom Gerbang:
 | GET | `/api/konten-beranda` | masuk |
 | PUT | `/api/admin/konten-beranda` | admin, super |
 | GET | `/api/admin/ringkas` | admin, super |
+| GET | `/api/admin/persiapan` | admin, super |
+| POST | `/api/admin/akun-massal/pengurus` | admin, super |
 | GET | `/api/admin/kotak` | admin, super |
 | PUT | `/api/admin/kotak/tugas` | admin, super |
 | DELETE | `/api/admin/kotak/tugas` | admin, super |
@@ -456,6 +466,7 @@ Arti kolom Gerbang:
 | GET | `/api/admin/kta` | admin, super |
 | POST | `/api/admin/kta` | admin, super |
 | POST | `/api/admin/kta/masa` | admin, super |
+| POST | `/api/admin/kta/banyak` | admin, super |
 | PATCH | `/api/admin/kta/:id` | admin, super |
 | GET | `/api/admin/kta/:id/bukti` | admin, super |
 
@@ -529,6 +540,7 @@ Provinsi admin wilayah selalu dibaca `lingkupWilayah()`; kode di alamat hanya me
 | GET | `/api/admin/pendaftaran/:id` | pengurus, admin, super |
 | POST | `/api/admin/pendaftaran/:id/setujui` | pengurus, admin, super |
 | POST | `/api/admin/pendaftaran/:id/tolak` | pengurus, admin, super |
+| POST | `/api/admin/pendaftaran/:id/tautan-lacak` | pengurus, admin, super |
 | GET | `/api/admin/pendaftaran/bukti/:bid` | pengurus, admin, super |
 | GET | `/api/admin/pendaftaran/:id/foto` | pengurus, admin, super |
 | POST | `/api/admin/pendaftaran/bukti/:bid` | pengurus, admin, super |
@@ -1231,6 +1243,7 @@ Folder lain: `scripts/panen/` (pengambil data per sumber), `scripts/pipa/` (bang
 | `rentang-ip` | ambil rentang IP operator AI dan mesin pencari |
 | `regulasi-status` | catat status regulasi yang diikuti |
 | `sosmed` | tarik feed media sosial |
+| `kabar-langsung` | tiap jam, bukan harian: dua sumber yang paling lama tidak dicek (berita, rilis, peraturan, kurs) |
 | `pengingat` | hanya mengantrekan pengingat |
 | `buletin` | Senin merakit draf buletin |
 

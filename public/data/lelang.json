@@ -274,6 +274,14 @@
    "terbit": "2026-12-06"
   },
   {
+   "tanggal_ambil": "2026-12-30",
+   "id": "s-ebtke-sepa",
+   "judul": "Pengumuman calon pelaksana penugasan survei pendahuluan dan eksplorasi panas bumi di daerah Banda Baru Sepa (15.Pm/EK.04/DEP/2026)",
+   "penerbit": "Ditjen EBTKE Kementerian ESDM",
+   "url": "https://ebtke.esdm.go.id/artikel/pengumuman/pengumuman-calon-pelaksana-penugasan-survei-pendahuluan-dan-eksplorasi-panas-bumi-di-daerah-banda-baru-sepa-kabupaten-maluku-tengah-provinsi-maluku",
+   "terbit": "2026-12-15"
+  },
+  {
    "tanggal_ambil": "2026-12-25",
    "id": "s-rmol-ranau",
    "judul": "Mangkrak sejak 2011, proyek panas bumi Danau Ranau kembali dilelang",
@@ -401,6 +409,68 @@
    "sumber_isian": {
     "peserta": "https://bcasekuritas.co.id/latest-news/news/pge-siap-dorong-pengembangan-panas-bumi-nasional"
    },
+   "tanggal_cek": "2026-12-29"
+  },
+  {
+   "id": "lel_tdw_pspe_bandar_baru_sepa",
+   "nama": "Lelang PSPE panas bumi Banda Baru Sepa",
+   "kategori": "pemerintah",
+   "penyelenggara": {
+    "nama": "Kementerian ESDM",
+    "org_id": null
+   },
+   "teknologi": "panas-bumi",
+   "kapasitas_mw": 40,
+   "kapasitas_satuan": "MW",
+   "lokasi": {
+    "teks": "Maluku Tengah, Maluku",
+    "kode_bps": [
+     "81"
+    ]
+   },
+   "skema": "lelang_pemerintah",
+   "tahap": "pemenang",
+   "tahun": 2025,
+   "riwayat": [
+    {
+     "tahap": "pengumuman",
+     "tanggal": "2025-09-17",
+     "presisi": "hari",
+     "catatan": "Masuk daftar lelang panas bumi 2025.",
+     "sumber_id": "s-cnbc-lelang-2025"
+    },
+    {
+     "tahap": "pemenang",
+     "tanggal": "2026-12-15",
+     "presisi": "hari",
+     "catatan": "PT Cakrawala Banda Baru Geothermal ditetapkan sebagai calon pelaksana PSPE, nilai 83,8. Wajib menempatkan 5 persen komitmen eksplorasi paling lambat 22 hari kerja sejak pengumuman.",
+     "sumber_id": "s-ebtke-sepa"
+    }
+   ],
+   "peserta_jumlah": 1,
+   "peserta": [
+    {
+     "nama": "PT Cakrawala Banda Baru Geothermal",
+     "org_id": null,
+     "negara": "id",
+     "peran": "calon pelaksana"
+    }
+   ],
+   "pemenang": [
+    {
+     "nama": "PT Cakrawala Banda Baru Geothermal",
+     "org_id": null
+    }
+   ],
+   "harga": null,
+   "investasi_usd_juta": null,
+   "proyek_id": [],
+   "program_id": [],
+   "regulasi_id": [],
+   "sumber_id": "s-ebtke-sepa",
+   "tingkat_bukti": "resmi",
+   "catatan": "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi.",
+   "tanggal": "2026-12-15",
    "tanggal_cek": "2026-12-29"
   },
   {
@@ -1700,49 +1770,6 @@
    "tingkat_bukti": "media",
    "catatan": "Cirata dan Jatigede dalam daftar ini juga disebut dalam perjanjian PLN-Masdar April 2025; hubungannya belum diumumkan. Jumlah paket dijumlah dari daftar sumber: 4.666 MWp. Madura, Gilimanuk, dan Buleleng tidak dirinci jenis PLTS-nya; provinsi Madura dan Bali diambil dari nama lokasi. Pembanding: Kontan (20 Oktober 2026) menyebut enam proyek siap ditenderkan, total 4.548,92 MWp, tanpa Buleleng.",
    "tanggal": "2026-08-26",
-   "tanggal_cek": "2026-12-29"
-  },
-  {
-   "id": "lel_tdw_pspe_bandar_baru_sepa",
-   "nama": "Lelang PSPE panas bumi Bandar Baru Sepa",
-   "kategori": "pemerintah",
-   "penyelenggara": {
-    "nama": "Kementerian ESDM",
-    "org_id": null
-   },
-   "teknologi": "panas-bumi",
-   "kapasitas_mw": 40,
-   "kapasitas_satuan": "MW",
-   "lokasi": {
-    "teks": "Maluku",
-    "kode_bps": [
-     "81"
-    ]
-   },
-   "skema": "lelang_pemerintah",
-   "tahap": "pengumuman",
-   "tahun": 2025,
-   "riwayat": [
-    {
-     "tahap": "pengumuman",
-     "tanggal": "2025-09-17",
-     "presisi": "hari",
-     "catatan": "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.",
-     "sumber_id": "s-cnbc-lelang-2025"
-    }
-   ],
-   "peserta_jumlah": null,
-   "peserta": [],
-   "pemenang": [],
-   "harga": null,
-   "investasi_usd_juta": null,
-   "proyek_id": [],
-   "program_id": [],
-   "regulasi_id": [],
-   "sumber_id": "s-cnbc-lelang-2025",
-   "tingkat_bukti": "media",
-   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17",
    "tanggal_cek": "2026-12-29"
   },
   {

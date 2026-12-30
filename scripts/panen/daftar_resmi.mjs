@@ -8,39 +8,17 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { buatBot, GalatBot } from './_bot.mjs';
-import { RELEVAN } from './panen_regulasi.mjs';
+import { RELEVAN, aturanDariJudul, bersih, larik, tglAwal, uraiResmi } from '../../src/panen_murni.js';
+export { aturanDariJudul };
 import { tanggalIso } from '../pipa/tkdn_produk.mjs';
 import { parseGaruda, GARUDA_TOPIK } from '../pipa/riset_ebt.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const bersih = (s) => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
-const larik = (teks) => { const d = JSON.parse(teks).data; if (!Array.isArray(d)) throw new Error('format berubah: data bukan larik'); return d; };
-const tglAwal = (s) => (/^\d{4}-\d{2}-\d{2}/.test(s || '') ? s.slice(0, 10) : null);
-const jenisAturan = (j) => ({ 'undang-undang': 'uu', 'peraturan pemerintah': 'pp', 'peraturan presiden': 'perpres', 'instruksi presiden': 'inpres', 'keputusan presiden': 'keppres', 'peraturan menteri': 'permen', 'keputusan menteri': 'kepmen' })[String(j).toLowerCase()] || null;
-export const aturanDariJudul = (judul) => {
-  const m = judul.match(/^(Undang-Undang|Peraturan Pemerintah|Peraturan Presiden|Instruksi Presiden|Keputusan Presiden|Peraturan Menteri|Keputusan Menteri)\b.*?\bNomor:? +(\S+) Tahun (\d{4})/i);
-  return m ? { jenis: jenisAturan(m[1]), nomor: m[2], tahun: +m[3] } : {};
-};
 
 export const urai = {
-  ebtke(t) {
-    return larik(t).map((x) => ({ id: 'ebtke-' + x.id, judul: bersih(x.judul), tanggal: tglAwal(x.tgl_upload), url: `https://ebtke.esdm.go.id/artikel/${x.kategori_artikel?.slug || 'berita'}/${x.slug}` })).filter((x) => !x.url.endsWith('/undefined'));
-  },
-  gatrik_siaran(t) {
-    return larik(t).map((x) => ({ id: 'gatrik-siaran-' + x.id, jenis: 'siaran_pers', judul: bersih(x.judul), tanggal: tglAwal(x.tgl_upload), url: x.slug && 'https://gatrik.esdm.go.id/siaran-pers/' + x.slug }));
-  },
+  ...uraiResmi,
   gatrik_statistik(t) {
     return larik(t).filter((x) => /statistik ketenagalistrikan/i.test(x.judul)).map((x) => ({ id: 'gatrik-statistik-' + x.id, jenis: 'statistik', judul: bersih(x.judul), tanggal: tglAwal(x.tgl_upload), url: x.slug && 'https://gatrik.esdm.go.id/download-index/' + x.slug }));
-  },
-  jdih_esdm(t) {
-    return [...t.matchAll(/href="(\/dokumen\/view\?id=(\d+))" title="lihat detail">([\s\S]*?)<\/a>/g)].map((m) => ({ id: 'jdih-esdm-' + m[2], judul: bersih(m[3]), tanggal: null, instansi: 'Kementerian ESDM', url: 'https://jdih.esdm.go.id' + m[1], ...aturanDariJudul(bersih(m[3])) }));
-  },
-  peraturan_go_id(t) {
-    return [...t.matchAll(/<p[^>]*>([^<]*Nomor[^<]*Tahun \d{4})<\/p>\s*<p><a href="(\/id\/[^"]+)" title="lihat detail"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => ({ id: 'ppid-' + m[2].slice(4), judul: `${bersih(m[1])} tentang ${bersih(m[3])}`, tanggal: null, url: 'https://peraturan.go.id' + m[2], ...aturanDariJudul(bersih(m[1])) }));
-  },
-  jdih_setneg(t) {
-    return larik(t).map((x) => ({ id: 'setneg-' + x.idperaturan, jenis: jenisAturan(x.nama_jenis), nomor: x.no_peraturan, tahun: +x.tahun, judul: `${x.nama_jenis} Nomor ${x.no_peraturan} Tahun ${x.tahun} tentang ${bersih(x.tentang)}`, tanggal: tglAwal(x.diundangkan), status_di_sumber: x.status_hukum || null,
-      url: `https://jdih.setneg.go.id/detailperaturan?jns=${encodeURIComponent(x.jns)}&no=${encodeURIComponent(x.no_peraturan)}&thn=${x.tahun}` }));
   },
   migas_icp(t) {
     const BLN = 'Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember'.split(' ');

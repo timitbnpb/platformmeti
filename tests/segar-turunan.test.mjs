@@ -44,7 +44,7 @@ test("langkah yang dilewati turunan beralasan tetap", () => {
 });
 
 // D25: berita digabung otomatis tanpa turunannya (hanya BERITA_BOLEH), jadi berkas ini boleh menunggu PR data berikutnya. Berlaku hanya bila berita.json memang lebih baru dari bangun penuh terakhir.
-const KABAR = /^public\/data\/(angka_bicara|apa_baru_data|beranda|beranda_rinci|cari\/berita|indeks|analisis_siap|investasi|katalog_data|kesegaran|kesegaran_publik|konsistensi|lokasi_hijau|perizinan_provinsi|program_analisis|ringkas|isu|kuadran|ringkasan_eksekutif|target_realisasi|topik\/(dasar-[a-z-]+|indeks))\.json$/;
+const KABAR = /^public\/data\/(angka_bicara|apa_baru_data|beranda|beranda_rinci|cari\/berita|indeks|analisis_siap|investasi|katalog_data|kesegaran|kesegaran_publik|konsistensi|lokasi_hijau|perizinan_provinsi|program_analisis|rapor\/[0-9T-]+|ringkas|isu|kuadran|ringkasan_eksekutif|target_realisasi|topik\/(dasar-[a-z-]+|indeks))\.json$/;
 test("R-26: tidak ada turunan yang tertinggal dari sumbernya", { skip: !process.env.CI && "hanya di CI; di komputer sendiri: npm run turunan", timeout: 900e3 }, () => {
   const d = mkdtempSync(join(tmpdir(), "segar-")), T = J("public/data/kesegaran.json").dibangun_pada;
   const kabarBaru = J("public/data/katalog_data.json").berkas.find((b) => b.berkas === "berita.json").ukuran !== statSync("public/data/berita.json").size;

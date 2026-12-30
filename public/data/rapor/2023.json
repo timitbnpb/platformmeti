@@ -1,7 +1,7 @@
 {
  "jenis": "tahunan",
  "periode": "2023",
- "dibekukan": "2026-12-29",
+ "dibekukan": "2026-12-30",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
@@ -20,7 +20,7 @@
   ],
   "regulasi": [
    29,
-   20
+   21
   ],
   "tender": [
    3,

@@ -38,6 +38,7 @@ export const SUMBER = [
   { id: "s-kontan-telaga", judul: "Kementerian ESDM tetapkan Ormat Geothermal pemenang WK panas bumi di Halmahera", penerbit: "Kontan", url: "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera", terbit: "2026-02-18" },
   { id: "s-petro-cubadak", judul: "PGE wins Cubadak Panti geothermal PSPE mandate in West Sumatra", penerbit: "Petromindo", url: "https://www.petromindo.com/news/article/pge-wins-cubadak-panti-geothermal-pspe-mandate-in-west-sumatra", terbit: null, tanggal_ambil: "2026-12-25" },
   { id: "s-rmol-sulsel", judul: "PLN teken PPA dua proyek PLTB berkapasitas 130 MW di Sulsel", penerbit: "RMOL", url: "https://rmol.id/read/2026/12/06/730873/pln-teken-ppa-dua-proyek-pltb-berkapasitas-130-mw-di-sulsel", terbit: "2026-12-06", tanggal_ambil: "2026-12-25" },
+  { id: "s-ebtke-sepa", judul: "Pengumuman calon pelaksana penugasan survei pendahuluan dan eksplorasi panas bumi di daerah Banda Baru Sepa (15.Pm/EK.04/DEP/2026)", penerbit: "Ditjen EBTKE Kementerian ESDM", url: "https://ebtke.esdm.go.id/artikel/pengumuman/pengumuman-calon-pelaksana-penugasan-survei-pendahuluan-dan-eksplorasi-panas-bumi-di-daerah-banda-baru-sepa-kabupaten-maluku-tengah-provinsi-maluku", terbit: "2026-12-15", tanggal_ambil: "2026-12-30" },
   { id: "s-rmol-ranau", judul: "Mangkrak sejak 2011, proyek panas bumi Danau Ranau kembali dilelang", penerbit: "RMOL", url: "https://rmol.id/read/2026/12/22/732665/mangkrak-sejak-2011-proyek-panas-bumi-danau-ranau-kembali-dilelang", terbit: "2026-12-22", tanggal_ambil: "2026-12-25" },
 ];
 
@@ -86,6 +87,12 @@ export const PUTARAN = [
       { tahap: "pemenang", tanggal: "2026-01", presisi: "bulan", catatan: "PT Pertamina Geothermal Energy Tbk diumumkan sebagai calon pelaksana PSPE.", sumber_id: "s-petro-cubadak" },
     ],
     peserta_jumlah: null, peserta: [], pemenang: [{ nama: "PT Pertamina Geothermal Energy Tbk", org_id: "p_dda1e51dae" }], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: "s-petro-cubadak", tingkat_bukti: "media", catatan: "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi." },
+  { id: "lel_tdw_pspe_bandar_baru_sepa", nama: "Lelang PSPE panas bumi Banda Baru Sepa", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Maluku Tengah, Maluku", ["81"]), skema: "lelang_pemerintah", tahap: "pemenang", tahun: 2025,
+    riwayat: [
+      { tahap: "pengumuman", tanggal: "2025-09-17", presisi: "hari", catatan: "Masuk daftar lelang panas bumi 2025.", sumber_id: "s-cnbc-lelang-2025" },
+      { tahap: "pemenang", tanggal: "2026-12-15", presisi: "hari", catatan: "PT Cakrawala Banda Baru Geothermal ditetapkan sebagai calon pelaksana PSPE, nilai 83,8. Wajib menempatkan 5 persen komitmen eksplorasi paling lambat 22 hari kerja sejak pengumuman.", sumber_id: "s-ebtke-sepa" },
+    ],
+    peserta_jumlah: 1, peserta: [{ nama: "PT Cakrawala Banda Baru Geothermal", org_id: null, negara: "id", peran: "calon pelaksana" }], pemenang: [{ nama: "PT Cakrawala Banda Baru Geothermal", org_id: null }], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: "s-ebtke-sepa", tingkat_bukti: "resmi", catatan: "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi." },
   { id: "lel_tdw_wkp_danau_ranau", nama: "Lelang WKP panas bumi Danau Ranau", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Lampung", ["18"]), skema: "lelang_pemerintah", tahap: "pengumuman", tahun: 2026,
     riwayat: [
       { tahap: "pengumuman", tanggal: "2025-09-17", presisi: "hari", catatan: "Masuk daftar lelang panas bumi 2025.", sumber_id: "s-cnbc-lelang-2025" },

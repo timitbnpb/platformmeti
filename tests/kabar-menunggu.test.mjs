@@ -125,6 +125,13 @@ test("53: 'yang menunggu' hanya milik sendiri; tanpa butir kosong", async () => 
   assert.equal((await api(null, "/api/beranda/saya")).status, 401);
 });
 
+test("balasan pesan menaut ke panel pesan, bukan /saya polos", async () => {
+  const a = await buatAkun(E, "anggota"); a.cookie = await buatSesi(E, a);
+  await isi("INSERT INTO pesan_utas (id, akun_id, topik, dibaca_akun) VALUES ('00000000000000ab', ?, 'umum', 0)", a.id);
+  const r = await api(a, "/api/pemberitahuan");
+  assert.equal(r.butir?.find((x) => x.jenis === "pesan_balasan")?.tautan, "/saya#pesan", r.teks);
+});
+
 test("57: batal atau geser jadwal = satu kabar per peserta, tanpa dobel; ICS memuat STATUS:CANCELLED", async () => {
   const hadir = await buatAkun(E, "anggota"), tidak = await buatAkun(E, "anggota");
   for (const x of [hadir, tidak]) x.cookie = await buatSesi(E, x);

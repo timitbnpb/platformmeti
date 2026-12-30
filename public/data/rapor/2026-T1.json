@@ -3,7 +3,7 @@
  "periode": "2026-T1",
  "mulai": "2026-01-01",
  "akhir": "2026-03-31",
- "dibekukan": "2026-12-29",
+ "dibekukan": "2026-12-30",
  "berjalan": false,
  "sebelumnya": "2025-T4",
  "ambang": {
@@ -203,7 +203,7 @@
     "sumber": {
      "judul": null,
      "url": "/regulasi",
-     "tanggal": "2026-12-25"
+     "tanggal": "2026-12-30"
     }
    },
    "arah": "turun",

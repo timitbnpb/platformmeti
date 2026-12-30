@@ -37,6 +37,21 @@
    "ganti": [
     "nama"
    ]
+  },
+  {
+   "id": "pspe_bandar_baru_sepa",
+   "isi": {
+    "nama": "Banda Baru Sepa",
+    "status_asli": "Calon pelaksana PSPE: PT Cakrawala Banda Baru Geothermal (15.Pm/EK.04/DEP/2026)"
+   },
+   "sumber": {
+    "nama": "https://ebtke.esdm.go.id/artikel/pengumuman/pengumuman-calon-pelaksana-penugasan-survei-pendahuluan-dan-eksplorasi-panas-bumi-di-daerah-banda-baru-sepa-kabupaten-maluku-tengah-provinsi-maluku",
+    "status_asli": "https://ebtke.esdm.go.id/artikel/pengumuman/pengumuman-calon-pelaksana-penugasan-survei-pendahuluan-dan-eksplorasi-panas-bumi-di-daerah-banda-baru-sepa-kabupaten-maluku-tengah-provinsi-maluku"
+   },
+   "ganti": [
+    "nama",
+    "status_asli"
+   ]
   }
  ]
 }

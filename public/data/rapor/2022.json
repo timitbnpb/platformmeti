@@ -1,14 +1,14 @@
 {
  "jenis": "tahunan",
  "periode": "2022",
- "dibekukan": "2026-12-29",
+ "dibekukan": "2026-12-30",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
  "ubin": {
   "mw_baru": 223.9,
   "proyek_cod": 11,
-  "regulasi": 20,
+  "regulasi": 21,
   "berita": 0
  },
  "alasan": {},
@@ -19,7 +19,7 @@
    0
   ],
   "regulasi": [
-   20,
+   21,
    20
   ],
   "tender": [

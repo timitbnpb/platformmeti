@@ -1,7 +1,7 @@
 {
  "jenis": "tahunan",
  "periode": "2025",
- "dibekukan": "2026-12-29",
+ "dibekukan": "2026-12-30",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
@@ -23,7 +23,7 @@
    14
   ],
   "tender": [
-   9,
+   8,
    2
   ],
   "mw_baru": [
@@ -134,13 +134,6 @@
    "tahap": "pengumuman",
    "tanggal": "2025-04-14",
    "mw": 500
-  },
-  {
-   "id": "lel_tdw_pspe_bandar_baru_sepa",
-   "judul": "Lelang PSPE panas bumi Bandar Baru Sepa",
-   "tahap": "pengumuman",
-   "tanggal": "2025-09-17",
-   "mw": 40
   },
   {
    "id": "lel_tdw_pspe_gunung_tampomas",

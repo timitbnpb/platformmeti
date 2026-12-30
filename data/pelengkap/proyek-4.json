@@ -281,6 +281,18 @@
    "sumber": {
     "mw": "https://keuangan.kontan.co.id/news/danamart-bidik-pendanaan-rp-10-miliar-untuk-proyek-plts-di-asmat"
    }
+  },
+  {
+   "id": "wkp25_bandar_baru_sepa",
+   "isi": {
+    "nama": "PSPE panas bumi Banda Baru Sepa"
+   },
+   "sumber": {
+    "nama": "https://ebtke.esdm.go.id/artikel/pengumuman/pengumuman-calon-pelaksana-penugasan-survei-pendahuluan-dan-eksplorasi-panas-bumi-di-daerah-banda-baru-sepa-kabupaten-maluku-tengah-provinsi-maluku"
+   },
+   "ganti": [
+    "nama"
+   ]
   }
  ]
 }

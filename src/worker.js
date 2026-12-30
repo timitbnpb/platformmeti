@@ -83,7 +83,8 @@ import { rute as ruteAcaraSponsor } from "./acara_sponsor.js";
 import { rute as ruteIklan } from "./iklan.js";
 import { rute as ruteBacaArtikel } from "./baca_artikel.js";
 import { jalankanPengingatAcara, rute as rutePengingat } from "./pengingat.js";
-import { BERKAS_ISIAN, sajiData } from "./isian_saji.js";
+import { BERKAS_SAJI, sajiData } from "./isian_saji.js";
+import { jalankanKabar, rute as ruteKabarLangsung } from "./kabar_langsung.js";
 import { icsLengkap } from "./kalender_ics.js";
 import { rute as ruteSurelKeluar, jalankanPengingat, buletinTerjadwal } from "./surel_keluar.js";
 import { catatHit, perbaruiRentang } from "./lalin.js";
@@ -124,7 +125,7 @@ const rutePemilik = {
 };
 
 // Tabel rute dikompilasi sekali: { metode, bagian[], fn }.
-const DAFTAR = Object.entries({ ...rutePersuratan, ...ruteSekretariat, ...rutePengurus, ...ruteIklan, ...ruteBacaArtikel, ...ruteSesi, ...ruteGoogle, ...ruteTotp, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteWilayahAdmin, ...ruteWilayahLengkap, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteWa, ...ruteKeyakinan, ...ruteSurvei, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteSetoran, ...ruteHalamanLembaga, ...ruteSurat, ...ruteDiskusi, ...rutePengumuman, ...ruteSuara, ...ruteRuangKerja, ...ruteSaran, ...ruteTrafik, ...rutePokja, ...ruteKas, ...ruteAcaraMateri, ...ruteDirektoriAnggota, ...ruteEventUsul, ...ruteIuranIngat, ...ruteBeranda, ...ruteRilis, ...ruteTulisan, ...ruteIsian, ...ruteSponsor, ...ruteUnit, ...ruteProker, ...ruteTindakLanjut, ...ruteAdart, ...ruteKalenderGabungan, ...ruteAnggotaBasis, ...ruteAnggotaLayanan, ...ruteArsip, ...ruteKotakAman, ...ruteNaskahKebijakan, ...ruteMitra, ...ruteGaleriAlbum, ...ruteRuangAcara, ...ruteAcaraSponsor, ...rutePengingat, ...ruteSurelKeluar, ...ruteDaftar, ...rutePantau, ...rutePemilik }).map(([k, fn]) => {
+const DAFTAR = Object.entries({ ...rutePersuratan, ...ruteSekretariat, ...rutePengurus, ...ruteIklan, ...ruteBacaArtikel, ...ruteSesi, ...ruteGoogle, ...ruteTotp, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteKabarLangsung, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteWilayahAdmin, ...ruteWilayahLengkap, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteWa, ...ruteKeyakinan, ...ruteSurvei, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteSetoran, ...ruteHalamanLembaga, ...ruteSurat, ...ruteDiskusi, ...rutePengumuman, ...ruteSuara, ...ruteRuangKerja, ...ruteSaran, ...ruteTrafik, ...rutePokja, ...ruteKas, ...ruteAcaraMateri, ...ruteDirektoriAnggota, ...ruteEventUsul, ...ruteIuranIngat, ...ruteBeranda, ...ruteRilis, ...ruteTulisan, ...ruteIsian, ...ruteSponsor, ...ruteUnit, ...ruteProker, ...ruteTindakLanjut, ...ruteAdart, ...ruteKalenderGabungan, ...ruteAnggotaBasis, ...ruteAnggotaLayanan, ...ruteArsip, ...ruteKotakAman, ...ruteNaskahKebijakan, ...ruteMitra, ...ruteGaleriAlbum, ...ruteRuangAcara, ...ruteAcaraSponsor, ...rutePengingat, ...ruteSurelKeluar, ...ruteDaftar, ...rutePantau, ...rutePemilik }).map(([k, fn]) => {
   const [metode, jalur] = k.split(" ");
   return { metode, bagian: jalur.split("/").slice(1), fn };
 });
@@ -237,7 +238,7 @@ async function tidakAdaHalaman(env, url) {
 const LANGSUNG_404 = /^\/(direktori|admin)\.html$/;
 // Halaman yang digabung (Peluang+Kelayakan, Kalender+Event, Galeri+Video+Podcast): tautan lama dialihkan 301 ke tab barunya, query dipertahankan.
 // Tujuan ?tab= (bukan #) dipakai bila halaman lama punya jangkar sendiri (#lahan, #<besaran>): peramban membawanya ke alamat baru.
-const ALIH_GABUNG = { "/kelayakan": "/investasi#hitung", "/event": "/kalender#daftar", "/video": "/galeri#video", "/podcast": "/galeri#sosmed", "/tender": "/lelang#putaran", "/data/tender.json": "/data/lelang.json", "/psn": "/program#psn", "/hukum": "/regulasi#hukum", "/pelacak-proyek": "/proyek#terpadu", "/proyek-besar": "/proyek#besar", "/proyek-berhenti": "/proyek#henti", "/energi-baru": "/transisi-pltu?tab=enb", "/transisi": "/target#transisi", "/strategi": "/target#strategi", "/rapor": "/target#rapor", "/ringkasan": "/insight#ringkasan", "/rantai": "/rantai-global?tab=tkdn", "/akademi": "/panduan#akademi", "/istilah": "/panduan#istilah", "/peluang": "/investasi#peluang", "/model-keuangan": "/investasi#model", "/keuangan-hijau": "/investasi#pembiayaan", "/harga-komponen": "/investasi#harga-komponen", "/biaya-listrik": "/investasi#biaya", "/lokasi-hijau": "/cek-lokasi#kawasan-hijau", "/indeks-keyakinan": "/indeks?tab=keyakinan", "/asean": "/banding?tab=asean", "/lembar": "/data?tab=lembar", "/rekonsiliasi": "/data?tab=rekonsiliasi", "/izin-kontrak": "/perizinan?tab=izin", "/kuadran": "/sektor?tab=kuadran", "/pelacak": "/teknologi?tab=pelacak" };
+const ALIH_GABUNG = { "/kelayakan": "/investasi#hitung", "/event": "/kalender#daftar", "/video": "/galeri#video", "/podcast": "/galeri#sosmed", "/tender": "/lelang#putaran", "/data/tender.json": "/data/lelang.json", "/psn": "/program#psn", "/hukum": "/regulasi#hukum", "/pelacak-proyek": "/proyek#terpadu", "/proyek-besar": "/proyek#besar", "/proyek-berhenti": "/proyek#henti", "/energi-baru": "/transisi-pltu?tab=enb", "/transisi": "/target#transisi", "/strategi": "/target#strategi", "/rapor": "/target#rapor", "/ringkasan": "/insight#ringkasan", "/rantai": "/rantai-global?tab=tkdn", "/akademi": "/panduan#akademi", "/istilah": "/panduan#istilah", "/peluang": "/investasi#peluang", "/model-keuangan": "/investasi#model", "/keuangan-hijau": "/investasi#pembiayaan", "/harga-komponen": "/investasi#harga-komponen", "/biaya-listrik": "/investasi#biaya", "/lokasi-hijau": "/cek-lokasi#kawasan-hijau", "/indeks-keyakinan": "/indeks?tab=keyakinan", "/asean": "/banding?tab=asean", "/lembar": "/data?tab=lembar", "/rekonsiliasi": "/data?tab=rekonsiliasi", "/izin-kontrak": "/perizinan?tab=izin", "/kuadran": "/sektor?tab=kuadran", "/pelacak": "/teknologi?tab=pelacak", "/diikuti": "/saya#diikuti", "/pokja": "/ruang-kerja#pokja" };
 
 function halamanPrivat(res) {
   const r = new Response(res.body, res);
@@ -365,7 +366,7 @@ async function halaman(req, env, url, akun, ctx) {
   // /sistem/<id> dan /kawasan/<id>: cangkang statis, <title> diisi dari potret; id tak dikenal = 404.
   if ((m = path.match(/^\/(sistem|kawasan)\/([a-z0-9_.-]{1,80})$/)) && (req.method === "GET" || req.method === "HEAD")) return halamanSistemKawasan(req, env, url, m[1], m[2]);
   // Data yang menerima isian (0092): digabung dengan isian terbit dan tidak pernah immutable.
-  if ((m = path.match(/^\/data\/([\w/-]+)\.json$/)) && BERKAS_ISIAN.has(m[1]) && (req.method === "GET" || req.method === "HEAD")) return sajiData(req, env, ctx, url, m[1]);
+  if ((m = path.match(/^\/data\/([\w/-]+)\.json$/)) && BERKAS_SAJI.has(m[1]) && (req.method === "GET" || req.method === "HEAD")) return sajiData(req, env, ctx, url, m[1]);
   const aset = await env.ASSETS.fetch(req);
   // /a/* disimpan peramban setahun (_headers); saat versi berganti, berkas yang belum atau sudah tidak ada jangan ikut tersimpan sebagai 404
   if (path.startsWith("/a/") && !aset.ok && aset.status !== 304) { const h = new Headers(aset.headers); h.set("Cache-Control", "no-store"); return new Response(aset.body, { status: aset.status, headers: h }); }
@@ -475,6 +476,7 @@ export default {
     const tugas = (nama, fn) => ctx?.waitUntil?.(catatTugas(env, nama, fn));
     // R-9: jadwal tiap jam hanya pengingat acara (idempoten, aman bila bertumpuk dengan jadwal harian); tugas harian tidak ikut.
     tugas("pengingat-acara", () => jalankanPengingatAcara(env));
+    if (ev?.cron !== "0 18 * * *") tugas("kabar-langsung", () => jalankanKabar(env)); // jam 18 UTC kedua jadwal menyala bersamaan: cukup satu yang menulis R2
     if (ev?.cron === "0 * * * *") return;
     tugas("sapu", async () => { await hak.sistem.sapu(env); });
     tugas("sapu-kotak-aman", () => sapuKotakAman(env));

@@ -101,8 +101,8 @@ function katalog(d, rows) {
     rantai: { mwp: rt.ringkas.total_mwp, lokal: rt.ringkas.lokal_mwp, ekspor: rt.ringkas.ekspor_mwp },
     lewat: { n: lewat.length, tek: turun(hitungPer(lewat, (r) => r.tek), 2) },
     dokumen: { n: d.pustaka.baris.length, jenis: turun(hitungPer(d.pustaka.baris, (x) => x.jenis), 2) },
-    // tanggal tiap kumpulan data, untuk kisi "Data yang tersedia"
-    tanggal: { proyek: d.proyek_terpadu.dibangun_pada, organisasi: d.organisasi.dibangun_pada, orang: d.orang.dibangun_pada, regulasi: d.regulasi.dibangun_pada, dokumen: d.pustaka.dibangun_pada, berita: d.berita.dibangun_pada,
+    // tanggal tiap kumpulan data, untuk kisi "Data yang tersedia" dan rentang di strip angka; proyek memakai berkas dasarnya, sebab proyek_terpadu ikut hari bangun ulang
+    tanggal: { proyek: d.proyek.dibangun_pada, organisasi: d.organisasi.dibangun_pada, orang: d.orang.dibangun_pada, regulasi: d.regulasi.dibangun_pada, dokumen: d.pustaka.dibangun_pada, berita: d.berita.dibangun_pada,
       agenda: d.kalender.dibangun_pada, lelang: d.lelang.dibangun_pada, wilayah: d.wilayah.dibangun_pada, rantai: rt.dibangun_pada, topik: d['topik/indeks'].dibangun_pada, analisis: d.ruang_analisis.dibangun_pada, dataset: d.katalog_data.dibangun_pada },
     jumlah: { berita: d.berita.baris.length, agenda: d.kalender.baris.length, lelang: d.lelang.putaran.length },
   };

@@ -7,29 +7,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { bukanAntara, kepakaranDari, norm } from '../panen/berita.mjs';
+import { bukanAntara, kepakaranDari } from '../panen/berita.mjs';
+import { relevan } from '../../src/panen_murni.js';
+export { relevan };
 import { beritaRelevan } from '../../public/inti/berita_saring.js';
 import { wilayahDari } from '../panen/berita_wilayah.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const BERKAS = path.join(ROOT, 'public/data/berita.json'), JSONL = path.join(ROOT, 'data-panen/berita/berita.jsonl');
-
-/* Judul harus menyebut energi (topik lintas bidang seperti pembiayaan atau kebijakan saja tidak cukup). GDELT mencocokkan isi artikel,
-   jadi berita luar negeri dari sana baru diterima bila judulnya menyebut Indonesia. */
-const UMUM = new Set(['pembiayaan', 'industri', 'kebijakan', 'transisi-adil']);
-const ENERGI = /\b(energi|energy|listrik|kelistrikan|electricity|power|pln|ruptl|spklu|pltu|ebt|ebtke|emisi|emission|karbon|carbon)\b/;
-// Harga dan antrean BBM bukan berita energi terbarukan kecuali menyebut bahan bakar nabati; berita perang yang kebetulan menyebut energi juga bukan.
-const BBM = /\b(bbm|pertalite|pertamax|spbu|harga minyak)\b/, BERSIH = /\b(plts|pltb|pltp|plta|pltsa|pltu|surya|panas bumi|sampah|energi (terbarukan|bersih)|(mobil|motor|kendaraan) listrik)\b/;
-// "Solar" di judul berbahasa Indonesia yang bicara harga atau kuota berarti minyak solar, bukan energi surya.
-const SOLAR = (j) => /\bsolar\b/.test(j) && /\b(harga|kuota|konsumsi|subsidi|liter|antrean)\b/.test(j);
-const NABATI = /\b(biodiesel|bioetanol|bioethanol|bioavtur|b[1-9]0|b100|e5|e10|e20)\b/;
-const PERANG = /\b(rudal|missile|serangan|perang(?! dagang| harga| tarif)|militer|military|jet tempur|fighter jets?|defense|defence)\b/;
-export function relevan(a) {
-  const j = norm(a.judul);
-  if (((BBM.test(j) || (a.bahasa !== 'en' && SOLAR(j))) && !NABATI.test(j) && !BERSIH.test(j)) || PERANG.test(j)) return false;
-  if (/^gdelt/.test(a.sumber_panen || '') && a.bahasa === 'en' && !/\bindonesian?\b/.test(j)) return false;
-  return kepakaranDari(a.judul).some((k) => !UMUM.has(k)) || ENERGI.test(j);
-}
 
 export function gabung(lama, baruMentah, kini) {
   const ada = new Set(lama.baris.map((b) => b.id)), tambah = [];

@@ -1,16 +1,16 @@
 {
  "jenis": "bulanan",
  "periode": "2026-12",
- "dibekukan": "2026-12-29",
+ "dibekukan": "2026-12-30",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
  "ubin": {
   "mw_baru": null,
   "proyek_cod": null,
-  "regulasi": 0,
-  "berita": 82,
-  "tender": 2
+  "regulasi": 1,
+  "berita": 92,
+  "tender": 3
  },
  "alasan": {
   "mw_baru": "COD proyek di data hanya per tahun, tidak per bulan; lihat rapor tahunan."
@@ -18,66 +18,80 @@
  "banding": {
   "periode_lalu": "2026-11",
   "berita": [
-   82,
+   92,
    65
   ],
   "regulasi": [
-   0,
+   1,
    1
   ],
   "tender": [
-   2,
+   3,
    0
   ],
   "mw_baru": null
  },
  "kapasitas_baru": null,
- "regulasi": [],
+ "regulasi": [
+  {
+   "id": "permen-esdm-14-2026",
+   "judul": "Penyediaan Listrik Perdesaan dan Bantuan Pasang Baru Listrik",
+   "tanggal": "2026-12-15",
+   "jenis": "permen"
+  }
+ ],
  "berita": [
   {
-   "id": "9fa3036a63",
-   "judul": "Pertama di Dunia! RI Resmi Jalankan Mandatori Biodiesel B50",
-   "media": "CNBC Indonesia",
-   "tanggal": "2026-12-24",
-   "url": "https://www.cnbcindonesia.com/news/20261224182017-4-797067/pertama-di-dunia-ri-resmi-jalankan-mandatori-biodiesel-b50"
-  },
-  {
-   "id": "8d44a6de1b",
-   "judul": "PLN Teken 11 Kontrak Jual Beli EBT-Jaringan Listrik",
-   "media": "Detik Finance",
-   "tanggal": "2026-12-24",
-   "url": "https://finance.detik.com/energi/d-8812277/pln-teken-11-kontrak-jual-beli-ebt-jaringan-listrik"
-  },
-  {
-   "id": "1b92b114ae",
-   "judul": "Permudah Pengguna Mobil Listrik, SPKLU Beroperasi 24 jam di Sumbar",
-   "media": "CNBC Indonesia",
-   "tanggal": "2026-12-24",
-   "url": "https://www.cnbcindonesia.com/news/20261224200351-4-797093/permudah-pengguna-mobil-listrik-spklu-beroperasi-24-jam-di-sumbar"
-  },
-  {
-   "id": "437b17d0f2",
-   "judul": "Video: Bantu Efisiensi Perusahaan Lewat Solusi Listrik Hemat Energi",
-   "media": "CNBC Indonesia",
-   "tanggal": "2026-12-24",
-   "url": "https://www.cnbcindonesia.com/market/20261214150209-19-794035/video-bantu-efisiensi-perusahaan-lewat-solusi-listrik-hemat-energi"
-  },
-  {
-   "id": "cc46893622",
-   "judul": "PGE–PLN Teken PJBL 45 MW, Perkuat Kolaborasi Panas Bumi di Ulubelu dan Lahendong",
-   "media": "Ruang Energi",
-   "tanggal": "2026-12-24",
-   "url": "https://www.ruangenergi.com/pge-pln-teken-pjbl-45-mw-perkuat-kolaborasi-panas-bumi-di-ulubelu-dan-lahendong/"
-  },
-  {
-   "id": "afca242d9d",
-   "judul": "Jabar Jadi Jalur Strategis Perjalanan EV Saat Nataru, PLN Siagakan 717 SPKLU di 366 Lokasi",
+   "id": "fceb870f2c",
+   "judul": "BRIN Kembangkan Ekstraksi Litium dari Panas Bumi untuk Bahan Baku Baterai",
    "media": "Republika",
-   "tanggal": "2026-12-24",
-   "url": "https://ekonomi.republika.co.id/berita/tqjkc4522/jabar-jadi-jalur-strategis-perjalanan-ev-saat-nataru-pln-siagakan-717-spklu-di-366-lokasi"
+   "tanggal": "2026-12-29",
+   "url": "https://ekonomi.republika.co.id/berita/tqtd3c348/brin-kembangkan-ekstraksi-litium-dari-panas-bumi-untuk-bahan-baku-baterai"
+  },
+  {
+   "id": "42fc14fb01",
+   "judul": "Libur Akhir Tahun, Pengguna Mobil Listrik Perlu Cermat Rencanakan Perjalanan Jauh",
+   "media": "Republika",
+   "tanggal": "2026-12-29",
+   "url": "https://ekonomi.republika.co.id/berita/tqtc9f348/libur-akhir-tahun-pengguna-mobil-listrik-perlu-cermat-rencanakan-perjalanan-jauh"
+  },
+  {
+   "id": "e1d6dc39cb",
+   "judul": "PLN Nusantara Power Garap PLTA Wado 50 MW di Sumedang, Target Beroperasi 2031",
+   "media": "Katadata",
+   "tanggal": "2026-12-29",
+   "url": "https://katadata.co.id/berita/energi/6b33bfa193cc1/pln-nusantara-power-garap-plta-wado-50-mw-di-sumedang-target-beroperasi-2031"
+  },
+  {
+   "id": "54dd8e1cf9",
+   "judul": "Perkuat Portofolio Energi Terbarukan, PLN Nusantara Power Kembangkan PLTA Wado di Sumedang",
+   "media": "Ruang Energi",
+   "tanggal": "2026-12-29",
+   "url": "https://www.ruangenergi.com/perkuat-portofolio-energi-terbarukan-pln-nusantara-power-kembangkan-plta-wado-di-sumedang/"
+  },
+  {
+   "id": "5d981e32c5",
+   "judul": "Pertagas OSSA Dorong Energi Terbarukan, Hadirkan Sistem Air Komunal Bertenaga Surya untuk Kebun Lansia Desa Pangkul",
+   "media": "Ruang Energi",
+   "tanggal": "2026-12-29",
+   "url": "https://www.ruangenergi.com/pertagas-ossa-dorong-energi-terbarukan-hadirkan-sistem-air-komunal-bertenaga-surya-untuk-kebun-lansia-desa-pangkul/"
+  },
+  {
+   "id": "84baf5aefa",
+   "judul": "Kejar Target E20, Pemerintah Bidik Sagu Papua sebagai Bahan Baku Bioetanol",
+   "media": "Katadata",
+   "tanggal": "2026-12-29",
+   "url": "https://katadata.co.id/berita/industri/6b33755ba06c9/kejar-target-e20-pemerintah-bidik-sagu-papua-sebagai-bahan-baku-bioetanol"
   }
  ],
  "tender": [
+  {
+   "id": "lel_tdw_pspe_bandar_baru_sepa",
+   "judul": "Lelang PSPE panas bumi Banda Baru Sepa",
+   "tahap": "pemenang",
+   "tanggal": "2026-12-15",
+   "mw": 40
+  },
   {
    "id": "lel_tdw_wkp_danau_ranau",
    "judul": "Lelang WKP panas bumi Danau Ranau",

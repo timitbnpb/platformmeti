@@ -68,15 +68,15 @@
   {
    "kode": "regulasi",
    "ikon": "regulasi",
-   "nilai": 16,
+   "nilai": 17,
    "satuan": "aturan",
    "tahun": 2026,
    "tingkat": "resmi",
    "tambahan": {
-    "bulan_ini": 0
+    "bulan_ini": 1
    },
    "sumber": {
-    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 492 aturan tercatat (BPK JDIH dan sumber resmi lain)",
+    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 494 aturan tercatat (BPK JDIH dan sumber resmi lain)",
     "penerbit": "Direktori METI",
     "url": "/regulasi",
     "tingkat_bukti": "resmi"
@@ -149,15 +149,15 @@
    "periode": "2026-12",
    "lalu": "2026-11",
    "berita": [
-    82,
+    92,
     65
    ],
    "regulasi": [
-    0,
+    1,
     1
    ],
    "tender": [
-    2,
+    3,
     0
    ]
   }

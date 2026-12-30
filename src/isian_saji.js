@@ -3,8 +3,10 @@
 import * as hak from "./hak.js";
 import { bacaPotret, sha } from "./util.js";
 import { BERKAS_ISIAN, gabungIsian } from "../public/inti/isian/spek.js";
+import { bacaKabar, LANGSUNG } from "./kabar_langsung.js";
 
-export { BERKAS_ISIAN };
+/** Berkas yang isinya bisa lebih baru dari yang terbit: dari isian D1, atau berita yang diambil Worker tiap jam. */
+export const BERKAS_SAJI = new Set([...BERKAS_ISIAN.keys(), ...Object.keys(LANGSUNG)]);
 const INGAT = 30_000; // ms per isolat
 const CC = "private, max-age=300, must-revalidate";
 const ingatan = new WeakMap(); // kunci ASSETS (satu per isolat) -> { sampai, versi: Promise<{jenis: penanda}>, daftar: Map nama -> { versi, isi } }
@@ -21,12 +23,14 @@ function ingat(env) {
 }
 /** Penanda versi isian untuk satu berkas; "" = tidak ada yang digabung. */
 export async function versiBerkas(env, nama) {
+  if (LANGSUNG[nama]) return (await bacaKabar(env))?.[LANGSUNG[nama][0]] ?? "";
   const jenis = BERKAS_ISIAN.get(nama);
   if (!jenis || !env.ASSETS) return "";
   const v = await ingat(env).versi;
   return jenis.filter((j) => v[j]).map((j) => `${j}-${v[j]}`).join("_");
 }
 async function gabung(env, nama, data, versi) {
+  if (LANGSUNG[nama]) return LANGSUNG[nama][1](data, await bacaKabar(env));
   const { daftar } = ingat(env);
   if (daftar.get(nama)?.versi !== versi) daftar.set(nama, { versi, isi: await hak.isianTerbit(env, BERKAS_ISIAN.get(nama)) });
   return gabungIsian(nama, data, daftar.get(nama).isi);

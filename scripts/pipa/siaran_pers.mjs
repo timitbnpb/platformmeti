@@ -11,7 +11,9 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
-import { UA, robotsBolehkan, urlKanon, ATURAN } from "../panen/berita.mjs";
+import { UA, robotsBolehkan, urlKanon } from "../panen/berita.mjs";
+import { barisTanggal, bersihTeks as bersih, lepasTeks as lepas, paragraf, slugId, topikDari } from "../../src/panen_murni.js";
+export { barisTanggal, bersih, lepas, paragraf, slugId, topikDari };
 
 const AKAR = fileURLToPath(new URL("../..", import.meta.url));
 const KELUAR = AKAR + "public/data/siaran_pers.json", FOTO = AKAR + "public/data/berita_foto.json";
@@ -22,34 +24,11 @@ const JENIS = ["siaran_pers", "liputan_media", "liputan_kegiatan"];
 const METI_JEPANG = new Set("441727bb7c 676fadd140 0302b3d84e a035b0113a 0863118e31 778769e9ef 5a87f4f7ce e24dc96556 dceb6a6986 f7d855c140 cb71982277".split(" "));
 export const metiJepang = (x) => x.jenis === "liputan_media" && (METI_JEPANG.has(x.id) || (/jepang|japan|nishimura/i.test(`${x.judul} ${x.ringkasan}`) && !/Masyarakat Energi Terbarukan|EBTKE/i.test(`${x.judul} ${x.ringkasan}`)));
 const RE_METI = /\bMETI\b|Masyarakat Energi Terbarukan Indonesia|Indonesia Renewable Energy Society/;
-const BULAN = { januari: 1, februari: 2, maret: 3, april: 4, mei: 5, juni: 6, juli: 7, agustus: 8, september: 9, oktober: 10, november: 11, desember: 12 };
 
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
 export const idMedia = (url) => createHash("sha1").update(urlKanon(url)).digest("hex").slice(0, 10);
-export const slugId = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60).replace(/-$/, "");
 
-const ENT = { "&amp;": "&", "&quot;": '"', "&#39;": "'", "&#x27;": "'", "&lt;": "<", "&gt;": ">", "&nbsp;": " ", "&#8217;": "’", "&#8220;": "“", "&#8221;": "”", "&#8211;": "-", "&#8212;": "-" };
-export const lepas = (s) => String(s ?? "").replace(/&(?:amp|quot|lt|gt|nbsp|#39|#x27|#8217|#8220|#8221|#8211|#8212);/g, (m) => ENT[m]).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/\s+/g, " ").trim();
-// Tanpa em dash dan en dash di keluaran (aturan pemilik L1).
-export const bersih = (s) => lepas(s).replace(/[–—]/g, "-");
 const kataN = (s) => s.split(/\s+/).filter(Boolean).length;
-
-/** "Jakarta, 21 Oktober 2026 - isi ..." -> { kota, tanggal, sisa } */
-export function barisTanggal(teks) {
-  const m = /^\s*([A-Z][A-Za-z .]{2,30}),\s*(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})\s*[-–—]\s*/.exec(teks);
-  if (!m || !BULAN[m[3].toLowerCase()]) return { kota: "", tanggal: "", sisa: teks };
-  return { kota: m[1].trim(), tanggal: `${m[4]}-${String(BULAN[m[3].toLowerCase()]).padStart(2, "0")}-${m[2].padStart(2, "0")}`, sisa: teks.slice(m[0].length) };
-}
-/** Paragraf bertanda: kutipan (diawali tanda petik kiri) dan subjudul (pendek, tanpa titik akhir). */
-export function paragraf(teks) {
-  return teks.split(/\n\s*\n|\n/).map((p) => bersih(p)).filter(Boolean).map((p) => {
-    if (/^“|^"/.test(p) && /[”"]/.test(p) && p.length > 60) return { k: p };
-    if (p.length <= 100 && !/[.:;,!?”"]$/.test(p)) return { h: p };
-    return { p };
-  });
-}
-const TOPIK_SAH = new Set(["bayu", "bioenergi", "biomassa-sampah", "efisiensi", "elektrifikasi", "hidro", "industri", "jaringan", "karbon", "kebijakan", "nuklir", "panas-bumi", "pembiayaan", "penyimpanan", "surya", "transisi-adil"]); // sama dengan kamus brt.tek.*
-export const topikDari = (teks) => Object.entries(ATURAN).filter(([k, re]) => TOPIK_SAH.has(k) && re.test(teks.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " "))).map(([k]) => k).slice(0, 5);
 
 /** Kutipan pendek (<= 25 kata) dari teks halaman media: kalimat berpetik dalam paragraf yang menyebut METI/ketua. */
 export function kutipanPendek(teks) {

@@ -106,6 +106,16 @@ Diuji di salinan bersih (tanpa data-panen, tanpa jaringan).
 | desa_listrik, statistik_pln, emisi_provinsi, keandalan_ruptl, transisi | butuh PDF atau teks di luar repo |
 | potret, potret_wilayah, pustaka, rantai_dunia | butuh `data-panen` atau mentah di luar repo |
 
+## Pengambil di server (tanpa GitHub)
+
+`src/kabar_langsung.js`, dijalankan jadwal tiap jam di Worker, tidak bergantung pada `BOT_AKTIF`.
+
+- Sumber: tujuh umpan berita (Dunia Energi, Ruang Energi, Katadata, CNBC, CNN, Detik, Republika), API berita metiires.or.id, Ditjen EBTKE, Ditjen Ketenagalistrikan, JDIH ESDM, peraturan.go.id (permen dan perpres), kurs Frankfurter.
+- Tiap jam dua sumber yang paling lama tidak dicek dan sudah waktunya. robots.txt dibaca sehari sekali; larangan, 403, dan 429 berarti berhenti sehari.
+- Hasil di R2 (`langsung/kabar.json`), digabung ke `/data/berita.json` dan `/data/siaran_pers.json` saat disajikan. Terbitan resmi tampil di `/berita`, `/lelang`, `/regulasi`; antrean peraturan dan status sumber di `/admin#kesegaran`.
+- Sumber yang gagal tidak menghapus isi lama. Tiga hari tanpa satu pun umpan berita yang menjawab membuat tugasnya tercatat gagal, dan `pantau.yml` mengirim surel.
+- Menambah sumber: satu baris di `SUMBER`, pengurainya di `src/panen_murni.js`, dan ujinya di `tests/kabar-langsung.test.mjs`. Jangan menambah jadwal cron.
+
 ## Kunci yang perlu dipasang pemilik
 
 Pasang di GitHub: Settings, Secrets and variables, Actions, tab Secrets.

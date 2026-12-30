@@ -22,7 +22,7 @@ export const apiAman = (tsv) => { const b = tsv.split('\n').filter(Boolean).map(
 export const beritaBoleh = (p) => BERITA_BOLEH.some((r) => r.test(p));
 export const PUTIH = ['public/data/', 'public/kalender.ics', 'data/direktori/', 'data/bot/', 'data/riwayat_angka_kunci.json', 'hukum/'];
 export const jalurBoleh = (p) => !p.includes('..') && !path.isAbsolute(p) && PUTIH.some((x) => p.startsWith(x));
-const CAP = ['dibangun_pada'], CAP_BOT = ['dibangun_pada', 'dicek', 'tanggal', 'rinci'];
+const CAP = ['dibangun_pada', 'umur', 'umur_hari'], CAP_BOT = [...CAP, 'dicek', 'diambil', 'tanggal', 'rinci']; // umur dihitung ulang tiap hari; bila hanya itu yang berubah, tidak perlu PR
 
 // Isi JSON tanpa cap waktu, agar tulis-ulang tanpa perubahan nyata tidak membuat commit (riwayat git tidak bengkak).
 export function tanpaCap(teks, jalur = '') {

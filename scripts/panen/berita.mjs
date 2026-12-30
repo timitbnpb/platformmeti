@@ -10,34 +10,13 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, rename
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ATURAN, bukanAntara, kepakaranDari, lepas, norm, robotsBolehkan, urai, urlKanon } from '../../src/panen_murni.js';
+export { ANTARA, ATURAN, bukanAntara, kepakaranDari, norm, robotsBolehkan, urai, urlKanon } from '../../src/panen_murni.js'; // dipakai juga oleh Worker (src/kabar_langsung.js)
 
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const JEDA_MS = 2100, ANGGARAN_GDELT_MS = 15 * 60e3;
 const EDISI = { id: { hl: 'id', gl: 'ID', ceid: 'ID:id' }, en: { hl: 'en-US', gl: 'US', ceid: 'US:en' } };
-
-// Aturan kata kunci K16 sumbu 1 (judul dinormalisasi: huruf kecil, tanpa tanda baca). Satu artikel boleh banyak kode.
-export const ATURAN = {
-  surya: /\b(plts|surya|solar|photovoltaic|fotovoltaik|pv)\b/,
-  bayu: /\b(pltb|bayu|angin|wind|offshore wind)\b/,
-  hidro: /\b(plta|pltm|pltmh|hidro|hydro|hydropower|tenaga air|mikrohidro)\b/,
-  'panas-bumi': /\b(panas bumi|geothermal|geotermal|pltp|wkp)\b/,
-  bioenergi: /\b(biodiesel|bioetanol|bioethanol|bioavtur|saf|biogas|biometana|biofuel|b40|b50|bahan bakar nabati|minyak jelantah|sustainable aviation fuel)\b/,
-  'biomassa-sampah': /\b(biomassa|biomass|co firing|cofiring|pltsa|waste to energy|sampah jadi listrik|psel)\b/,
-  nuklir: /\b(nuklir|nuclear|pltn|smr|thorium|bapeten)\b/,
-  hidrogen: /\b(hidrogen|hydrogen|amonia hijau|green ammonia)\b/,
-  laut: /\b(arus laut|gelombang laut|otec|energi laut|ocean energy|tidal|wave energy)\b/,
-  penyimpanan: /\b(bess|baterai|battery|pumped storage|penyimpanan energi|energy storage)\b/,
-  jaringan: /\b(transmisi|smart grid|mikrogrid|microgrid|jaringan listrik|listrik desa|supergrid|grid)\b/,
-  efisiensi: /\b(efisiensi energi|konservasi energi|energy efficiency|data center|hemat energi|green building)\b/,
-  elektrifikasi: /\b(kendaraan listrik|mobil listrik|motor listrik|electric vehicle|ev|spklu|kompor induksi|kompor listrik)\b/,
-  karbon: /\b(pasar karbon|bursa karbon|carbon|karbon|ccs|ccus|ndc|mrv|net zero|emisi)\b/,
-  pembiayaan: /\b(pembiayaan|green finance|blended finance|obligasi hijau|green bond|investasi hijau|pendanaan)\b/,
-  kebijakan: /\b(regulasi|peraturan|permen|perpres|ruu|undang undang|perizinan|ruptl|ruen|rukn|kebijakan energi|uu ebt)\b/,
-  industri: /\b(tkdn|manufaktur|rantai pasok|supply chain|hilirisasi|smelter|industri hijau)\b/,
-  'transisi-adil': /\b(jetp|transisi energi|transisi berkeadilan|just energy transition|pensiun dini|phase out|energy transition)\b/,
-  'riset-data': /\b(pemodelan|model energi|statistik energi|outlook energi|energy outlook|data energi|riset energi)\b/,
-};
 
 // Kueri: daftar istilah (ATAU) per kode, ID dan EN, + METI, EBTKE, lembaga kunci. Istilah >= 3 huruf (syarat GDELT).
 // Dirakit jadi sintaks GDELT (utama) atau Google News (cadangan, hanya --sumber=google).
@@ -75,10 +54,6 @@ const frasa = (t) => (/\s/.test(t) ? `"${t}"` : t);
 export const kueriGdelt = (terms, ed) => (terms.length > 1 ? `(${terms.map(frasa).join(" OR ")})` : frasa(terms[0])) + (ed === 'en' ? ' Indonesia sourcelang:english' : ' sourcelang:indonesian');
 export const kueriGoogle = (terms) => terms.map(frasa).join(' OR ');
 
-// K21/JM-S04: Antara dilarang dipanen (feed, hasil GDELT/Google, arsip lama). Penyaring dipasang di main() sebelum dedup().
-export const ANTARA = /(^|[./@])antaranews\.com|^antara( news)?$/i;
-export const bukanAntara = (a) => !ANTARA.test(String(a.media || '')) && !ANTARA.test(String(a.url || '').replace(/^https?:\/\//, ''));
-
 // RSS langsung media (bukan feed pencarian: disaring dengan aturan K16). Yang tidak ada di sini gagal diperiksa 7 Nov 2026:
 // Kompas, Kontan, The Jakarta Post, ESDM (tidak ada feed publik, 404 atau HTML); Bisnis (robots melarang /rss/ dan /feed/, 403).
 export const FEEDS = [
@@ -90,31 +65,6 @@ export const FEEDS = [
 ];
 
 // ---------------------------------------------------------------- teks
-export const norm = (s) => String(s ?? '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^0-9a-z]+/g, ' ').trim();
-const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
-const lepas = (s) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-  .replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => e[0] === '#' ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1)) : (ENT[e.toLowerCase()] ?? m))
-  .replace(/\s+/g, ' ').trim();
-const etiket = (blok, nama) => { const m = blok.match(new RegExp(`<${nama}(?:\\s[^>]*)?>([\\s\\S]*?)</${nama}>`, 'i')); return m ? lepas(m[1]) : ''; };
-
-// Parser RSS tulisan tangan: item -> {judul, url, media, terbit}. Isi <description> dibuang sengaja.
-// Feed Google News menaruh " - Media" di judul; feed langsung memakai { media } tetap dan judulnya tidak disentuh.
-export function urai(xml, { media: tetap } = {}) {
-  const out = [];
-  for (const m of String(xml).matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)) {
-    const b = m[1];
-    let judul = etiket(b, 'title'); const url = etiket(b, 'link'); let media = tetap || etiket(b, 'source');
-    if (!judul || !url) continue;
-    if (tetap) { /* judul apa adanya */ }
-    else if (media && judul.endsWith(' - ' + media)) judul = judul.slice(0, -media.length - 3).trim();
-    else if (!media && judul.includes(' - ')) { const i = judul.lastIndexOf(' - '); if (judul.length - i - 3 <= 40) { media = judul.slice(i + 3).trim(); judul = judul.slice(0, i).trim(); } }
-    const t = new Date(etiket(b, 'pubDate') || etiket(b, 'dc:date'));
-    if (!judul || Number.isNaN(t.getTime())) continue;
-    out.push({ judul, url, media, terbit: t.toISOString() });
-  }
-  return out;
-}
-
 // GDELT DOC 2.0 ArtList: {articles:[{url,title,seendate:"20261106T030000Z",domain,language}]} -> bentuk yang sama dengan urai().
 const BAHASA_GDELT = { indonesian: 'id', english: 'en' };
 export function uraiGdelt(teks) {
@@ -131,11 +81,6 @@ export function uraiGdelt(teks) {
 }
 
 // ---------------------------------------------------------------- olah
-export function kepakaranDari(judul) {
-  const n = norm(judul);
-  return Object.keys(ATURAN).filter((k) => ATURAN[k].test(n));
-}
-
 // Kandidat orang: nama persis (batas kata, tanpa diakritik/kapital), minimal dua kata (nama satu kata terlalu ambigu).
 export function bangunPencocok(orang) {
   const per = orang.map((o) => ({ ...o, n: norm(o.nama) })).filter((o) => o.n.split(' ').length >= 2);
@@ -144,9 +89,6 @@ export function bangunPencocok(orang) {
     return per.filter((o) => n.includes(` ${o.n} `)).map((o) => ({ orang_id: o.orang_id, nama: o.nama, jenis: 'kandidat-rujukan' }));
   };
 }
-
-// URL kanonik: tanpa skema, www, query, fragmen, garis miring akhir.
-export const urlKanon = (u) => String(u).toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/+$/, '');
 
 // Dedup lintas sumber: satu artikel bila judul ternormalisasi SAMA atau URL kanonik SAMA; kepakaran dan kueri digabung, yang pertama menang.
 export function dedup(artikel) {
@@ -171,23 +113,6 @@ export function jadikanBaris(mentah, { bahasa, kueri, tanggal_ambil, sumber_pane
 }
 
 // ---------------------------------------------------------------- robots + jaringan
-// Longest-match, grup "*" saja (cukup untuk Google News). Pola mendukung $ di akhir.
-export function robotsBolehkan(txt, jalur) {
-  const aturan = []; let bintang = false, barisUA = false;
-  for (const g of String(txt).split(/\r?\n/)) {
-    const l = g.replace(/#.*/, '').trim(); const i = l.indexOf(':'); if (i < 0) continue;
-    const k = l.slice(0, i).trim().toLowerCase(), v = l.slice(i + 1).trim();
-    if (k === 'user-agent') { bintang = (barisUA ? bintang : false) || v === '*'; barisUA = true; }
-    else { barisUA = false; if (bintang && (k === 'allow' || k === 'disallow') && v) aturan.push([k, v]); }
-  }
-  let terbaik = ['allow', ''];
-  for (const [k, p] of aturan) {
-    const re = new RegExp('^' + p.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\\$$/, '$'));
-    if (re.test(jalur) && p.length >= terbaik[1].length) terbaik = [k, p];
-  }
-  return terbaik[0] === 'allow';
-}
-
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
 const terakhir = new Map();
 // Jeda per host: GDELT minta <= 1 permintaan per 5 detik, lainnya >= 2 detik. 403 = berhenti total; 429 = tunggu lalu coba lagi.

@@ -18,21 +18,21 @@ Katalog ini menjawab, untuk tiap alamat di situs: pertanyaan apa yang dijawab, i
 
 ## Jumlah per kelompok
 
-Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir: tampil di menu (`menu` tidak 0).
+Dihitung 30 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir: tampil di menu (`menu` tidak 0).
 
 | Kelompok | Subkelompok | Halaman | Di menu |
 | --- | --- | --- | --- |
 | Beranda | Beranda, Cari dan tanya | 4 | 1 |
-| Teknologi | Semua teknologi, Energi terbarukan, Energi baru dan transisi | 14 | 14 |
-| Wilayah | Peta dan daerah, Sistem kelistrikan, Akses dan tapak | 16 | 16 |
-| Proyek | Proyek dan pengadaan, Investasi dan pasar, Industri dan pasokan | 10 | 9 |
+| Teknologi | Semua teknologi, Energi terbarukan, Energi baru dan transisi | 16 | 16 |
+| Wilayah | Peta dan daerah, Sistem kelistrikan, Akses dan tapak | 14 | 14 |
+| Proyek | Proyek dan pengadaan, Investasi dan pasar, Industri dan pasokan | 13 | 12 |
 | Kebijakan | Aturan dan izin, Target dan program, Isu dan politik | 11 | 11 |
 | Pelaku | Direktori, Peta pelaku, Tenaga kerja | 8 | 6 |
-| Data | Temuan dan indeks, Data dan metode, Terbitan dan rujukan, Belajar dan alat | 25 | 24 |
+| Data | Temuan dan indeks, Data dan metode, Terbitan dan rujukan, Belajar dan alat | 22 | 21 |
 | Kabar | Kabar, Agenda, Dokumentasi | 13 | 7 |
-| METI | Profil dan arah, Kerja organisasi | 12 | 11 |
-| Akun | Masuk dan daftar, Ruang anggota, Verifikasi, Kerja internal, Halaman sistem | 31 | 0 |
-| Total |  | 144 | 99 |
+| METI | Profil dan arah, Kerja organisasi | 11 | 10 |
+| Akun | Masuk dan daftar, Ruang anggota, Verifikasi, Kerja internal, Halaman sistem | 30 | 0 |
+| Total |  | 142 | 98 |
 
 ## Menambah halaman
 
@@ -1421,13 +1421,13 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/saya` Ruang saya
 
 - Pertanyaan: Apa yang relevan untuk saya hari ini?
-- Isi dan tab: Dasbor anggota: ringkasan, yang diikuti, lowongan, konsultasi, KTA, iuran, pencocokan, pendana
-- Data: `/api/profil/saya`, `/api/ikuti`, `/api/kerja`, `/api/konsultasi`, `/api/kta/saya`, `/api/iuran`, `beranda_rinci.json`, `perubahan_data.json`, `proyek.json`
+- Isi dan tab: "Yang menunggu Anda" di puncak, lalu tiga tab. Untuk saya: daftar periksa, keanggotaan, koreksi, surel, perkenalan. Diikuti: daftar ikutan dan ringkasan 7 hari. Peluang: pencocokan, lowongan, pendana
+- Data: `/api/profil/saya`, `/api/ikuti`, `/api/ikuti/ringkasan|lihat|surel`, `/api/pemberitahuan`, `/api/kerja`, `/api/konsultasi`, `/api/kta/saya`, `/api/iuran`, `beranda_rinci.json`, `perubahan_data.json`, `proyek.json`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; hak akhir diputus server; tidak tampil di menu
-- Aksi: tandai dilihat, buka tugas
-- Terkait: `/profil-saya`, `/kta`, `/diikuti`
-- Berkas: `public/saya.html`, `public/saya.js`, `public/saya_cocok.js`, `public/saya_ringkas.js`, `public/saya_pendana.js`
-- Uji: `tests/saya.test.mjs`, `tests/cocok_rumus.test.mjs`, `tests/cocok_pendana.test.mjs`
+- Aksi: buka tugas, berhenti mengikuti, atur surel ikutan
+- Terkait: `/profil-saya`, `/kta`
+- Berkas: `public/saya.html`, `public/saya.js`, `public/diikuti.js`, `public/saya_cocok.js`, `public/saya_ringkas.js`, `public/saya_pendana.js`
+- Uji: `tests/saya.test.mjs`, `tests/ikuti.test.mjs`, `tests/lonceng.test.mjs`, `tests/cocok_rumus.test.mjs`, `tests/cocok_pendana.test.mjs`
 
 ### `/profil-saya` Profil saya
 
@@ -1439,17 +1439,6 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Terkait: `/anggota/<id>`, `/saya`, `/kta`
 - Berkas: `public/profil-saya.html`, `public/profil-saya.js`, `public/profil_totp.js`, `public/profil_survei.js`
 - Uji: `tests/profil-saya.test.mjs`, `tests/keamanan-24des.test.mjs`, `tests/sesi-info.test.mjs`, `tests/orang-klaim.test.mjs`
-
-### `/diikuti` Yang diikuti
-
-- Pertanyaan: Apa yang saya ikuti dan apa yang berubah seminggu ini?
-- Isi dan tab: Daftar ikutan dan ringkasan 7 hari; membuka menandai dilihat
-- Data: `/api/ikuti`, `/api/ikuti/ringkasan|lihat|surel`
-- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; hak akhir diputus server; tidak tampil di menu
-- Aksi: berhenti mengikuti, atur surel
-- Terkait: `/saya`
-- Berkas: `public/diikuti.html`, `public/diikuti.js`
-- Uji: `tests/ikuti.test.mjs`, `tests/lonceng.test.mjs`
 
 ### `/kotak-masuk` Kotak masuk
 
@@ -1476,24 +1465,13 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/ruang-kerja` Ruang kerja
 
 - Pertanyaan: Tugas, KPI, linimasa, pendataan, dan verifikasi saya?
-- Isi dan tab: Tugas, KPI, linimasa, pendataan, verifikasi; tombol hanya yang boleh
-- Data: `/api/ruang-kerja`, `/api/ruang-kerja/data/<id>/isian`, `/api/ruang-kerja/tugas/`
+- Isi dan tab: Tugas, KPI, linimasa, pendataan, verifikasi, dan Kelompok kerja (`?id=N#pokja`: anggota, dokumen, notulen rapat, pengesahan); tombol hanya yang boleh
+- Data: `/api/ruang-kerja`, `/api/ruang-kerja/data/<id>/isian`, `/api/ruang-kerja/tugas/`, `/api/pokja`, `/api/pokja/<id>/dokumen|gabung|anggota|rapat`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; hak akhir diputus server; tidak tampil di menu
-- Aksi: isi data, ubah tugas
-- Terkait: `/pokja`
-- Berkas: `public/ruang-kerja.html`, `public/ruang-kerja.js`
-- Uji: `tests/ruang-kerja.test.mjs`
-
-### `/pokja` Kelompok kerja
-
-- Pertanyaan: Kelompok kerja apa yang ada dan apa dokumennya?
-- Isi dan tab: Daftar; `?id=N` anggota, dokumen, notulen rapat, pengesahan
-- Data: `/api/pokja`, `/api/pokja/<id>/dokumen|gabung|anggota|rapat`
-- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; hak akhir diputus server (anggota vs ketua, `src/pokja.js`); tidak tampil di menu
-- Aksi: gabung, unggah dokumen, sahkan notulen
-- Terkait: `/ruang-kerja`
-- Berkas: `public/pokja.html`, `public/pokja.js`
-- Uji: `tests/pokja-kas.test.mjs`
+- Aksi: isi data, ubah tugas, gabung kelompok, unggah dokumen, sahkan notulen
+- Terkait: `/saya`
+- Berkas: `public/ruang-kerja.html`, `public/ruang-kerja.js`, `public/pokja.js`
+- Uji: `tests/ruang-kerja.test.mjs`, `tests/pokja-kas.test.mjs`
 
 ### `/direktori-anggota` Direktori anggota
 

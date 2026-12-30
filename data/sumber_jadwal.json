@@ -181,8 +181,8 @@
       "url_sinyal": null,
       "jenis_sinyal": "tanpa",
       "frekuensi": "harian",
-      "jadwal": "harian",
-      "mode": "otomatis",
+      "jadwal": "manual",
+      "mode": "semi_manual",
       "jenis_waktu": "aliran",
       "jeda_rilis_hari": 0,
       "dataset": [],
@@ -194,7 +194,8 @@
       "catatan_akses": {
         "dicek": "2026-12-25",
         "sebab": "web.pln.co.id tidak ada di DNS; eproc.pln.co.id tidak menjawab dalam 30 detik"
-      }
+      },
+      "catatan": "Cek 2026-12-29: daftar lelang dimuat JavaScript, jawaban tanpa peramban kosong. Dibaca orang; pengumuman ESDM diambil server tiap jam (src/kabar_langsung.js)."
     },
     {
       "kode": "bps_api",
@@ -371,8 +372,8 @@
       "url_sinyal": "https://idxcarbon.co.id/",
       "jenis_sinyal": "hash",
       "frekuensi": "harian",
-      "jadwal": "harian",
-      "mode": "otomatis",
+      "jadwal": "manual",
+      "mode": "semi_manual",
       "jenis_waktu": "aliran",
       "jeda_rilis_hari": 0,
       "dataset": [],
@@ -380,7 +381,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Cek 2026-12-29: angka di beranda dibulatkan dan tidak ada halaman data. Laporan bulanan dibaca orang."
     },
     {
       "kode": "srn_ppi",
@@ -473,7 +475,7 @@
       "url_sinyal": null,
       "jenis_sinyal": "tanpa",
       "frekuensi": "mingguan",
-      "jadwal": "mingguan",
+      "jadwal": "manual",
       "mode": "semi_manual",
       "jenis_waktu": "rilisan",
       "jeda_rilis_hari": 3,
@@ -481,8 +483,9 @@
       "utama": false,
       "skrip": "scripts/pipa/data_tender.mjs",
       "butuh_kunci": null,
-      "robots_boleh": true,
-      "status": "basi"
+      "robots_boleh": false,
+      "status": "blokir",
+      "catatan": "robots.txt melarang agen otomatis (cek 2026-12-29). Hanya ekspor yang diunduh orang."
     },
     {
       "kode": "ember",
@@ -1222,7 +1225,7 @@
       "url_sinyal": null,
       "jenis_sinyal": "tanpa",
       "frekuensi": "mingguan",
-      "jadwal": "mingguan",
+      "jadwal": "manual",
       "mode": "otomatis",
       "jenis_waktu": "rilisan",
       "jeda_rilis_hari": 3,
