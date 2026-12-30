@@ -69,11 +69,12 @@ export function jalankanPr({ jadwal, kini, jalan = sh, log = console.log, gabung
   if (luar.length) throw new Error('berkas di luar putih-daftar, ditolak:\n' + luar.join('\n'));
   const bukanBiasa = baris.filter((p) => { try { return !fs.lstatSync(p).isFile(); } catch { return false; } }); // symlink, direktori, perangkat; berkas terhapus lolos
   if (bukanBiasa.length) throw new Error('bukan berkas biasa (symlink dll), ditolak:\n' + bukanBiasa.join('\n'));
-  for (const p of baris) {
-    if (!p.endsWith('.json')) continue;
-    const lama = jalan('git', ['show', 'HEAD:' + p], { toleran: true });
-    const kini = fs.existsSync(p) ? fs.readFileSync(p, 'utf-8') : '';
-    if (lama && tanpaCap(lama, p) === tanpaCap(kini, p)) jalan('git', ['checkout', 'HEAD', '--', p]);
+  const isi = new Map(baris.filter((p) => p.endsWith('.json')).map((p) => [p, [jalan('git', ['show', 'HEAD:' + p], { toleran: true }), fs.existsSync(p) ? fs.readFileSync(p, 'utf-8') : '']]));
+  const capSaja = (p) => isi.has(p) && !!isi.get(p)[0] && tanpaCap(isi.get(p)[0], p) === tanpaCap(isi.get(p)[1], p), data = (p) => p.startsWith('public/data/');
+  // Cap saja tidak membuat PR. Bila ada data yang isinya berubah, cap turunannya diwarisi dari sumber itu (cap jam sudah dibuang npm run turunan): mengembalikannya memerahkan uji kesegaran sesudah PR digabung.
+  const adaIsi = baris.some((p) => data(p) && !capSaja(p));
+  for (const [p, [lama, kini]] of isi) {
+    if (capSaja(p)) { if (!(adaIsi && data(p))) jalan('git', ['checkout', 'HEAD', '--', p]); }
     else if (hitungIsian(kini) < hitungIsian(lama)) { log(`${p}: isian bersumber berkurang, versi lama dipertahankan`); jalan('git', ['checkout', 'HEAD', '--', p]); }
   }
   const berubah = jalan('git', ['status', '--porcelain', '-uall']).split('\n').filter(Boolean).map((l) => l.slice(3).replace(/^"|"$/g, ''));

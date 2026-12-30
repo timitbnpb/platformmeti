@@ -25,9 +25,11 @@ test("tiap set dari data nyata: baris pemerintah saja, terbaru dulu, bertanggal 
 
 test("tab: kelompok tanpa baris pemerintah tidak dirender, muncul lagi bila datanya ada, gagal muat tetap tampil", () => {
   const data = Object.fromEntries(Object.entries(SET).map(([k, s]) => [k, J(s.berkas)]));
-  assert.deepEqual(kelompok(data).kosong, ["lelang"]);
-  assert.deepEqual(kelompok(data).isi, ["regulasi", "amdal", "dpr", "esdm"]);
-  const lelang = { ...data.lelang, sumber: [...data.lelang.sumber, { id: "s-x", url: "https://lpse.esdm.go.id/x" }], putaran: [...data.lelang.putaran, { id: "x", nama: "x", penyelenggara: {}, riwayat: [{ tanggal: "2026-01-01", sumber_id: "s-x" }] }] };
+  assert.deepEqual(kelompok(data), { isi: Object.keys(SET), kosong: [] }, "lelang masuk sejak pengumuman ESDM 15 Desember 2026");
+  // lelang yang semua sumbernya media: kelompoknya tidak dirender
+  const media = { ...data.lelang, sumber: data.lelang.sumber.map((s) => ({ ...s, url: sumberPemerintah(s.url) ? "https://media.example/" + s.id : s.url })) };
+  assert.deepEqual(kelompok({ ...data, lelang: media }), { isi: ["regulasi", "amdal", "dpr", "esdm"], kosong: ["lelang"] });
+  const lelang = { ...media, sumber: [...media.sumber, { id: "s-x", url: "https://lpse.esdm.go.id/x" }], putaran: [...media.putaran, { id: "x", nama: "x", penyelenggara: {}, riwayat: [{ tanggal: "2026-01-01", sumber_id: "s-x" }] }] };
   assert.ok(kelompok({ ...data, lelang }).isi.includes("lelang"));
   assert.ok(kelompok({ ...data, lelang: null }).isi.includes("lelang"));
   for (const l of ["id", "en"]) assert.match(J("teks_kebijakan.json")[l]["pn.tanpa"], /\{daftar\}/);

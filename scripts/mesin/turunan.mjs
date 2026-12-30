@@ -23,7 +23,13 @@ const CAP = new Set(["dibangun_pada", "dibangun", "diperbarui", "dibekukan"]);
 const sama = (a, b, atas = true) => a === b || (!!a && !!b && typeof a === "object" && typeof b === "object" && Object.keys(a).length === Object.keys(b).length
   && Object.keys(b).every((k) => k in a && (((CAP.has(k) || (atas && k === "tanggal")) && b[k] === T && TGL.test(a[k])) || sama(a[k], b[k], false))));
 const hanyaCap = (a, b) => { try { return sama(JSON.parse(a), JSON.parse(b)); } catch { return false; } };
+// Yang dikembalikan hanya cap dari jam pembangunnya. Pembangun tanpa jam mewarisi cap sumbernya: itu isi, dan uji tiap turunan membandingkannya.
+const JAM_SENDIRI = /TANGGAL|new Date\(\)|Date\.now/, berjam = new Set();
 const berkas = () => ["data", "public/data"].flatMap((d) => fs.readdirSync(d, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => path.join(e.parentPath, e.name))).concat("public/kalender.ics");
+
+// Alur panen menulis cap hari ini sebelum langkah ini: berkas yang isinya masih sama dengan commit dikembalikan dulu.
+const git = (...a) => spawnSync("git", a, { maxBuffer: 1 << 28 }).stdout ?? "";
+if (!cek) for (const f of String(git("diff", "--name-only", "--diff-filter=M", "HEAD", "--", "data", "public/data")).split("\n").filter(Boolean)) { const h = git("show", "HEAD:" + f); if (hanyaCap(h, fs.readFileSync(f))) fs.writeFileSync(f, h); }
 
 // ponytail: seluruh data (sekitar 100 MB) disimpan di memori supaya berkas yang hanya berganti cap bisa dikembalikan
 const baca = () => new Map(berkas().map((f) => [f, fs.readFileSync(f)])), asal = baca();
@@ -32,14 +38,16 @@ const beda = (a, b) => [...new Set([...a.keys(), ...b.keys()])].filter((f) => !a
 let awal = asal, sisa = 1;
 for (let putaran = 1; sisa && putaran <= (cek ? 1 : 5); putaran++) {
   for (const k of langkah) {
-    const t0 = Date.now() - 1000, r = spawnSync(process.execPath, [k.skrip, ...(k.args ?? []).filter((a) => a !== "--kurs")], { env, encoding: "utf8", maxBuffer: 64e6 });
+    const t0 = Date.now(), cap0 = new Map(berkas().map((f) => [f, fs.statSync(f).mtimeMs])), r = spawnSync(process.execPath, [k.skrip, ...(k.args ?? []).filter((a) => a !== "--kurs")], { env, encoding: "utf8", maxBuffer: 64e6 });
     if (r.status !== 0) { console.error(`${r.stdout}${r.stderr}\nBerhenti di ${k.skrip}. Perbaiki, lalu ulangi.`); process.exit(1); }
-    if (process.env.RINCI) console.log(((Date.now() - 1000 - t0) / 1000).toFixed(1).padStart(6), k.skrip);
+    const jam = JAM_SENDIRI.test(fs.readFileSync(k.skrip, "utf8"));
+    if (process.env.RINCI) console.log(((Date.now() - t0) / 1000).toFixed(1).padStart(6), k.skrip);
     for (const f of berkas()) {
       const lama = awal.get(f);
-      if (!lama || fs.statSync(f).mtimeMs < t0) continue;
+      if (!lama || fs.statSync(f).mtimeMs === cap0.get(f)) continue; // ditulis langkah ini, bukan langkah sebelumnya di detik yang sama
+      if (jam) berjam.add(f);
       const kini = fs.readFileSync(f);
-      if (!lama.equals(kini) && hanyaCap(lama, kini)) fs.writeFileSync(f, lama);
+      if (berjam.has(f) && !lama.equals(kini) && hanyaCap(lama, kini)) fs.writeFileSync(f, lama);
     }
   }
   // dibandingkan di akhir putaran: sebagian berkas ditulis mentah dulu, lalu isian bersumbernya dipasang lagi oleh pelengkap.mjs

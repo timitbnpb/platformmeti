@@ -40,15 +40,16 @@ test("S4 perbandingan waktu tetap: samaTetap tanpa keluar awal, panjang beda fal
   assert.equal(samaTetap("abc", "abd"), false);
   assert.equal(samaTetap("abc", "abcd"), false);
   assert.equal(samaTetap("", ""), true);
-  // waktu: selisih awal-vs-akhir tidak berarti; 2000 putaran tiap sisi, rasio harus dekat 1
-  const A = "a".repeat(64), awal = "b" + "a".repeat(63), akhir = "a".repeat(63) + "b";
-  const ukur = (x) => { const t = process.hrtime.bigint(); for (let i = 0; i < 20000; i++) samaTetap(A, x); return Number(process.hrtime.bigint() - t); };
-  ukur(awal); ukur(akhir);
-  // minimum 9 putaran selang-seling: jeda penjadwal saat komputer sibuk hanya menambah waktu, tidak pernah menguranginya
-  let a = Infinity, b = Infinity;
-  for (let i = 0; i < 9; i++) { a = Math.min(a, ukur(awal)); b = Math.min(b, ukur(akhir)); }
-  const r = a / b;
-  assert.ok(r > 0.5 && r < 2, `rasio waktu ${r}`);
+  // Dihitung, bukan diukur dengan jam (rasio waktu berayun 0,38 sampai 2,5 di CI dan Mac sibuk): tiap byte kedua sisi harus dibaca, di mana pun bedanya. Keluar awal = bacaan lebih sedikit.
+  const Asli = globalThis.TextEncoder; let baca = 0;
+  const hitung = (x, y) => { baca = 0; const h = samaTetap(x, y); return [h, baca]; };
+  globalThis.TextEncoder = class { encode(s) { return new Proxy(new Asli().encode(s), { get(t, k) { if (typeof k === "string" && /^\d+$/.test(k)) baca++; return t[k]; } }); } };
+  try {
+    const A = "a".repeat(64);
+    assert.deepEqual(hitung(A, A), [true, 128], "sama: 64 byte x 2 sisi");
+    for (const i of [0, 1, 31, 62, 63]) assert.deepEqual(hitung(A, A.slice(0, i) + "b" + A.slice(i + 1)), [false, 128], `beda di byte ${i}: semua byte tetap dibaca`);
+    assert.deepEqual(hitung(A, "b"), [false, 128], "panjang beda: tetap sepanjang yang terpanjang");
+  } finally { globalThis.TextEncoder = Asli; }
 });
 
 test("S4b hashPalsu menghitung PBKDF2 penuh (bukan jalan pintas)", async () => {

@@ -32,6 +32,16 @@ test("turunan: diulang sampai stabil, cap tanggal saja dikembalikan, langkah ber
   const t = mini({ "s/c.mjs": 'import fs from "node:fs"; fs.writeFileSync("public/data/c.json", JSON.stringify({ dibangun_pada: "2026-01-01", n: 7, sumber: { tanggal: "2026-02-03" } }));', "public/data/c.json": '{"dibangun_pada":"2026-01-01","n":7,"sumber":{"tanggal":"2025-12-01"}}' });
   assert.match(lari(t.d, "2026-02-03").stdout, /public\/data\/c\.json/);
 });
+test("turunan: cap yang diwarisi dari sumber ikut berubah; cap dari jam pembangunnya tidak, termasuk yang ditulis langkah panen sebelum turunan", () => {
+  // "c" tanpa jam: isinya tetap 7, capnya cap "a". Bila capnya dikembalikan, uji yang membandingkan c.json dengan pembangunnya merah.
+  const waris = { "s/c.mjs": 'import fs from "node:fs"; const a = JSON.parse(fs.readFileSync("public/data/a.json", "utf8")); fs.writeFileSync("public/data/c.json", JSON.stringify({ dibangun_pada: a.dibangun_pada, n: 7 }));' };
+  const m = mini(waris); assert.equal(lari(m.d, "2026-02-03").status, 0);
+  assert.deepEqual(m.baca("c.json"), { dibangun_pada: "2026-02-03", n: 7 }); assert.equal(lari(m.d, "2026-02-04", "--cek").status, 0, "sumbernya tidak berubah: tidak ada cap baru");
+  const p = mini(), git = (...a) => spawnSync("git", ["-c", "user.name=u", "-c", "user.email=u@example.org", ...a], { cwd: p.d, encoding: "utf8" });
+  git("init", "-q"); git("add", "-A"); assert.equal(git("commit", "-qm", "awal").status, 0);
+  writeFileSync(join(p.d, "public/data/c.json"), '{"dibangun_pada":"2026-02-03","n":7}');
+  assert.equal(lari(p.d, "2026-02-03").status, 0); assert.deepEqual(p.baca("c.json"), { dibangun_pada: "2026-01-01", n: 7 });
+});
 test("turunan DITOLAK: --cek menyebut berkas yang tertinggal; pembangun yang gagal dan tanggal salah menghentikan putaran", () => {
   const r = lari(mini().d, "2026-02-03", "--cek"); assert.equal(r.status, 1); assert.match(r.stdout, /public\/data\/a\.json/);
   const g = lari(mini({ "s/c.mjs": 'console.error("sumber hilang"); process.exit(3);' }).d, "2026-02-03"); assert.equal(g.status, 1); assert.match(g.stderr, /sumber hilang[\s\S]*Berhenti di s\/c\.mjs/);

@@ -32,7 +32,7 @@ Status "basi" di registri tidak ditulis di sini; jadwal `manual` berarti tidak b
 | jdih_esdm | mingguan | panen/daftar_resmi.mjs |  |
 | pln_ruptl | manual | panen/keandalan_ruptl.mjs |  |
 | pln_statistik | manual | belum ada |  |
-| pln_eproc | harian | belum ada |  |
+| pln_eproc | manual | belum ada | dibaca orang: daftarnya kosong tanpa peramban |
 | bps_api | bulanan | belum ada | perlu BPS_KUNCI |
 | satudata_go_id | mingguan | panen/daftar_resmi.mjs |  |
 | satudata_kemendes | kuartalan | panen/daftar_resmi.mjs |  |
@@ -41,12 +41,12 @@ Status "basi" di registri tidak ditulis di sini; jadwal `manual` berarti tidak b
 | kemenperin_tkdn | mingguan | panen/kemenperin_tkdn.mjs |  |
 | bkpm_realisasi | kuartalan | panen/data_pemerintah_bkpm.mjs |  |
 | ojk_taksonomi_hijau | kuartalan | belum ada | `pipa/taksonomi_ojk.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
-| idxcarbon | harian | belum ada | `panen/registri_karbon.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
+| idxcarbon | manual | belum ada | dibaca orang: tidak ada halaman data. `panen/registri_karbon.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
 | srn_ppi | manual | belum ada |  |
 | amdalnet | mingguan | belum ada | `pipa/amdal.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
 | psn_kppip | kuartalan | belum ada | `panen/psn_permenko.mjs` dijalankan tangan (butuh berkas mentah atau argumen) |
 | jetp_sekretariat | kuartalan | panen/daftar_resmi.mjs |  |
-| open_tender | mingguan | pipa/data_tender.mjs |  |
+| open_tender | manual | pipa/data_tender.mjs | robots.txt melarang bot; hanya ekspor yang diunduh orang |
 | ember | bulanan | pipa/ember_bulanan.mjs | perlu EMBER_KUNCI |
 | irena_pxweb | bulanan | panen/daftar_resmi.mjs |  |
 | gem_tracker | bulanan | belum ada | `panen/gem_xlsx.py` dijalankan tangan (butuh berkas mentah atau argumen) |
@@ -83,7 +83,7 @@ Status "basi" di registri tidak ditulis di sini; jadwal `manual` berarti tidak b
 | pddikti | manual | belum ada |  |
 | ppi_worldbank | bulanan | panen/daftar_resmi.mjs |  |
 | aiddata | kuartalan | panen/daftar_resmi.mjs |  |
-| wikidata | mingguan | belum ada | blokir |
+| wikidata | manual | belum ada | robots.txt melarang bot |
 
 Sumber "belum ada" dan alasannya ada di `catatan` tiap sumber pada registri. Yang berskrip tetapi butuh berkas mentah atau argumen tidak dipanggil bot, supaya tidak tercatat "ok" atau "blokir" palsu. `ember_bulanan` menunggu kunci.
 

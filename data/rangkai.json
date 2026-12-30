@@ -147,6 +147,7 @@
  "pensiun": {
   "scripts/pipa/taksonomi_ojk.mjs": "tidak mengambil data baru; dijalankan tangan saat OJK menerbitkan versi baru",
   "scripts/panen/psn_permenko.mjs": "butuh berkas lampiran sebagai argumen; dijalankan tangan saat daftar PSN baru terbit",
+  "scripts/panen/panen_regulasi.mjs": "panen mendalam JDIH BPK (sekitar satu jam, mentah di luar repo), dijalankan tangan; peraturan baru dipantau daftar_resmi.mjs dan pemanen tiap jam di server",
   "scripts/panen/panen_wilayah.mjs": "butuh argumen folder mentah; tanpa argumen keluar 0 tanpa memanen, jadi dijalankan tangan",
   "scripts/mesin/bangun.mjs": "langkah terbit public/ ke dist/ (dijalankan wrangler), bukan pipa data",
   "scripts/mesin/buat_super.mjs": "alat membuat akun Super pertama, dijalankan tangan, bukan pipa data",

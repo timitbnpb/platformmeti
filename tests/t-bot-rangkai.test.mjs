@@ -58,6 +58,12 @@ test('T06 bot_pr: hanya cap dibangun_pada berubah = tidak ada commit dan tidak a
   assert.deepEqual(r.berubah, []); assert.equal(t.gh.filter((x) => x[0] === 'pr').length, 0);
   assert.equal(git(t.kerja, 'status', '--porcelain'), '');
 });
+test('T06 bot_pr: ada data yang isinya berubah = cap turunannya ikut masuk PR; tanpa itu cap dikembalikan walau status bot berubah', () => {
+  const t = siapkan(); fs.writeFileSync(path.join(t.kerja, 'public/data/a.json'), JSON.stringify({ dibangun_pada: '2026-11-11', baris: [1] })); fs.writeFileSync(path.join(t.kerja, 'public/data/sumber.json'), '{"baris":[9]}');
+  assert.deepEqual(dalam(t.kerja, () => jalankanPr({ jadwal: 'harian', kini: '2026-11-11', jalan: t.jalan, log: () => {} })).berubah.sort(), ['public/data/a.json', 'public/data/sumber.json']);
+  const s = siapkan(); fs.writeFileSync(path.join(s.kerja, 'public/data/a.json'), JSON.stringify({ dibangun_pada: '2026-11-11', baris: [1] })); fs.mkdirSync(path.join(s.kerja, 'data/bot'), { recursive: true }); fs.writeFileSync(path.join(s.kerja, 'data/bot/status.json'), '{"sumber":{}}');
+  assert.deepEqual(dalam(s.kerja, () => jalankanPr({ jadwal: 'harian', kini: '2026-11-11', jalan: s.jalan, log: () => {} })).berubah, ['data/bot/status.json']);
+});
 test('T06 bot_pr: berkas di luar putih-daftar menggagalkan, tanpa commit', () => {
   const t = siapkan(); fs.writeFileSync(path.join(t.kerja, 'src/kode.js'), 'jahat');
   assert.throws(() => dalam(t.kerja, () => jalankanPr({ jadwal: 'harian', kini: '2026-11-11', jalan: t.jalan, log: () => {} })), /luar putih-daftar/);

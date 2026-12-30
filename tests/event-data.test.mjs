@@ -15,7 +15,9 @@ test("kalender: slug acara unik, tanpa poster Antara, tanpa kontak pribadi", () 
   const teks = JSON.stringify(k) + readFileSync(new URL("../data/kalender_perkaya.json", import.meta.url), "utf8");
   assert.doesNotMatch(teks, /Novia|noviepgg|081290287703/);
   assert.ok(k.baris.some((b) => b.slug === "meti-challenge-trophy-golf-2026") && k.baris.some((b) => b.slug === "enlit-asia-2027"), "kandidat acara baru masuk");
-  assert.ok(k.baris.filter((b) => b.id.startsWith("ac_")).every((b, i, a) => i === 0 || b.id > a[i - 1].id), "nomor ac_ tidak bergeser oleh kandidat");
+  // nomor ac_ dikunci sejak terbit (tests/kalender-bangun.test.mjs), jadi tidak lagi urut tanggal; kandidat tidak boleh memakainya
+  const kandidat = new Set(baca("data/kalender_perkaya.json").kandidat.map((b) => b.slug).filter(Boolean)); assert.ok(kandidat.size); // sebagian kandidat dan semua acara regulasi memang tanpa slug
+  for (const b of k.baris.filter((x) => x.id.startsWith("ac_"))) { assert.ok(!kandidat.has(b.slug), b.id + " dipakai kandidat"); assert.ok(Number(b.id.slice(3)) <= k.nomor_terbesar, b.id); }
 });
 test("galeri: tiap foto berhak METI, berkas ada, bukan Antara", () => {
   const g = baca("public/data/galeri.json");
