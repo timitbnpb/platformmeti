@@ -704,3 +704,19 @@ Tandai sebelum bilang selesai; satu butir gagal berarti kembali ke pengerja.
 ## Nilai gaya D21 (11 Nov 2026)
 
 Konflik gaya diputus mengikuti ATURAN-PEMILIK bagian X dan kode berjalan (KEPUTUSAN-METI D21): header tabel tengah bergradien, tanpa kapital penuh; kolom label rata kiri; angka rata kanan dengan `tabular-nums`; tebal angka KPI, nav aktif, breakpoint hamburger, dan gutter mengikuti `public/inti/jm.css` dan `tema.css`. Bagian opsional yang gagal dimuat disembunyikan; kartu utama yang gagal menampilkan galat `role="alert"` dengan tombol Coba lagi. Tombol isi data dummy dibatalkan (K15): tidak ada `.ak-dummy` dan tidak ada kunci `jm.dummy.*`.
+
+## Panduan pakai komponen bersama (dipindah dari `public/inti/jm.css`, 30 Des 2026)
+
+Pakai class ini, jangan buat sendiri.
+
+```text
+   TABEL  : <div class="jm-gulir"><table class="jm-tabel"> thead hijau satu gradien, garis lime 2px, th tengah huruf kapital;
+            td angka: class "jm-num" (rata kanan, tabular); identitas dua baris: <span class="jm-id"><b>Nama</b><small>meta</small></span>;
+            urut: <th aria-sort="none|ascending|descending"><button class="jm-urut">Judul</button></th>; layar < 768: baris jadi kartu
+            bila td punya data-label="Kolom" (atau tambahkan class jm-tabel--kartu pada tabel).
+   FILTER : <div class="jm-saring"> berisi .jm-cari (2 kolom), .jm-pil-pilih (label.jm-pil-pilih > ikon + select), .jm-hapus (tautan teks, atribut hidden bila tak ada filter),
+            .jm-hitung (pil abu kecil di kanan). Helper: /inti/komponen.js (cariHtml, pilihHtml, hapusHtml, hitungHtml).
+   TAB    : <div class="jm-tab" role="tablist"><button role="tab" aria-selected>ikon + label</button></div> atau <a> untuk antarhalaman; aktif = garis hijau.
+   SUBNAV : <nav class="jm-subnav"> tautan antarhalaman satu bagian (Insight, Wilayah, Rantai, ASEAN); bangun dengan subnav() di /inti/komponen.js.
+   WADAH  : class jm-wadah (gaya.css).
+```

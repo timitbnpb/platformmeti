@@ -35,16 +35,7 @@ div.jm-taut{display:grid;gap:8px;padding:14px;border-radius:var(--r-sm);backgrou
 .jm-404 .jm-angka-404{font:700 var(--t-display)/1 var(--display);color:var(--head)}
 .jm-404 p{max-width:46ch;color:var(--ink2)}
 /* tabel menjadi kartu bertumpuk di layar sempit (tanpa gulir horizontal) */
-/* ===== KOMPONEN BERSAMA (pakai class ini, jangan buat sendiri) =====
-   TABEL  : <div class="jm-gulir"><table class="jm-tabel"> thead hijau satu gradien, garis lime 2px, th tengah huruf kapital;
-            td angka: class "jm-num" (rata kanan, tabular); identitas dua baris: <span class="jm-id"><b>Nama</b><small>meta</small></span>;
-            urut: <th aria-sort="none|ascending|descending"><button class="jm-urut">Judul</button></th>; layar < 768: baris jadi kartu
-            bila td punya data-label="Kolom" (atau tambahkan class jm-tabel--kartu pada tabel).
-   FILTER : <div class="jm-saring"> berisi .jm-cari (2 kolom), .jm-pil-pilih (label.jm-pil-pilih > ikon + select), .jm-hapus (tautan teks, atribut hidden bila tak ada filter),
-            .jm-hitung (pil abu kecil di kanan). Helper: /inti/komponen.js (cariHtml, pilihHtml, hapusHtml, hitungHtml).
-   TAB    : <div class="jm-tab" role="tablist"><button role="tab" aria-selected>ikon + label</button></div> atau <a> untuk antarhalaman; aktif = garis hijau.
-   SUBNAV : <nav class="jm-subnav"> tautan antarhalaman satu bagian (Insight, Wilayah, Rantai, ASEAN); bangun dengan subnav() di /inti/komponen.js.
-   WADAH  : class jm-wadah (gaya.css). */
+/* KOMPONEN BERSAMA: panduan pakai di docs/perencanaan/DESIGN-SYSTEM.md, bagian terakhir */
 /* ---- tabel ---- */
 .jm-gulir{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line-cell);border-radius:var(--r)}
 .jm-tabel{width:100%;border-collapse:separate;border-spacing:0;font-size:var(--t-body);font-variant-numeric:tabular-nums}
